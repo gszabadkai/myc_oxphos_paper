@@ -1,0 +1,23 @@
+Step 3 — build, 2026-11-14/16, one session
+Scripts transplanted:   48 analysis (13 V, 13 X, 22 M), 29 panel files plus scripts/fig3g_right.R,
+                        7 helpers; 46 analysis ran (X41 skipped by design, A04 fails on an
+                        undefined object), 27 of 30 panel files ran
+Not run:                fig4f, fig4g, edfig6c stop at the E49 guard: digests committed at a63ef6c
+                        predate adda767 (BID, BIK, BMF binding codes); the archived E49 object
+                        matches the guard, the regenerated one does not. Gate item 1.
+Data committed:         67 files, 33.2 MB; external downloads copied from the archive, verified;
+                        18 checkpoints (11 planned + 7 out-of-map objects)
+renv.lock:              DESeq2 1.52.0, fgsea 1.38.0, IHW 1.40.0, GSVA 2.6.2, msigdbr 26.1.0,
+                        org.Mm.eg.db 3.23.0 (R 4.6.1)
+Transplant notes:       420 line edits in 82 of 85 files; config.R dropped; one exception to
+                        rule 2 (E54 reads the frozen G2 copy)
+Fresh clone:            renv::hydrate() from the system library (restore from scratch fails on
+                        this Mac: no gfortran, cmake, gettext, mpfr, fontconfig, openssl headers;
+                        to be proven in a container at step 6). fetch_external.R exercised:
+                        20 open downloads fetched and verified; CollecTRI must ship or go, a
+                        fresh OmniPath query does not reproduce the pinned table.
+                        run_all.R: 30 of 33 CSVs, 26 of 29 PDFs; failures A04, fig4f, fig4g,
+                        edfig6c as in the session. Determinism: source_data regenerated from
+                        scratch matched the committed files byte for byte except edfig1c.csv,
+                        the one unseeded panel.
+Commits:                items 1–11 (849846b at the end); this closing commit

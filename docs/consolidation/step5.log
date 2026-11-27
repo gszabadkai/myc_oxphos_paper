@@ -1,0 +1,16 @@
+Step 5 — cut to the standard, 2026-11-16
+Lines:                  45,588 -> 10,502 (mouse 13,763 -> 2,122 / exploratory 13,092 -> 3,039 /
+                        validation 8,375 -> 1,484 / panels 10,108 -> 3,645; run_all.R and
+                        data/fetch_external.R 250 -> 212); helpers counted with their side
+renv.lock packages:     333 -> 187 (the namespaces the code loads, with X41's and the fetch mode's;
+                        every record kept unchanged)
+Seeds:                  ED1c seeded (set.seed(42) before each fgsea call); 54/56/43/52 reseeded
+                        before each draw with their own values (54: 54, 56: 56, 43: 1, 52: 1);
+                        the first draw of 43, 54 and 56 unchanged (nothing random ran before it)
+Tolerances (SD units):  1f -4.25 (1 of 17 beyond 3 SD, accepted), 1i -1.53, 3i left -1.94,
+                        ED1c median 1.23, max 15.97 (227 of 1,732 NES beyond 3 SD)
+Gate after step 5:      pass 29, with deviation 4 (1f, 1i, 3i left, ED1c), fail 0
+Reverted cuts:          5 (M42, V01, M48, V11, run_all.R's output/derived/docs), with reasons in
+                        docs/build/prune_notes.md; the helper cuts and fig4f's last cut reverted
+                        at the first stop and redone with their reruns
+Commits:                b057b12 (A), d02e7f7 (B), 84e7cbc and 2c553a1 (C), e04585b (D)

@@ -1,0 +1,870 @@
+"file","key","pos_shipped","pos_extended"
+"edfig2c","loadings | NA | TFT_GATA4_GRAY_BA_LE_MITO | NA",47,48
+"edfig2c","loadings | NA | TFT_FOXA1_GRAY_BA_LE_MITO | NA",48,49
+"edfig2c","loadings | NA | TFT_KLF1_GRAY_AP_LE_MITO | NA",49,47
+"edfig2c","loadings | NA | TFT_ZBTB33_GRAY_BA_LE_MITO | NA",51,52
+"edfig2c","loadings | NA | TFT_MYCN_GRAY_BA_LE_MITO | NA",52,55
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_BA_LE_MITO | NA",53,51
+"edfig2c","loadings | NA | TFT_MLX_GRAY_BA_LE_MITO | NA",54,57
+"edfig2c","loadings | NA | TFT_GATA1_GRAY_BA_LE_MITO | NA",55,56
+"edfig2c","loadings | NA | TFT_HMGN3_GRAY_BA_LE_MITO | NA",56,53
+"edfig2c","loadings | NA | MITOCARTA_MITOCHONDRIAL_RIBOSOME | NA",57,54
+"edfig2c","loadings | NA | MITOCARTA_PROTEIN_IMPORT_SORTING_AND_HOMEOSTASIS | NA",60,64
+"edfig2c","loadings | NA | TFT_MYCN_GRAY_AP_LE_MITO | NA",61,62
+"edfig2c","loadings | NA | TFT_TEAD4_GRAY_BA_LE_MITO | NA",62,60
+"edfig2c","loadings | NA | TFT_CREB1_GRAY_BA_LE_MITO | NA",63,61
+"edfig2c","loadings | NA | TFT_PREB_GRAY_AP_LE_MITO | NA",64,63
+"edfig2c","loadings | NA | TFT_ZNF207_GRAY_BA_LE_MITO | NA",69,70
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_AP_LE_MITO | NA",70,69
+"edfig2c","loadings | NA | TFT_SOX2_GRAY_BA_LE_MITO | NA",74,75
+"edfig2c","loadings | NA | TFT_GTF3A_GRAY_BA_LE_MITO | NA",75,74
+"edfig2c","loadings | NA | MITOCARTA_PROTEIN_IMPORT_AND_SORTING | NA",76,86
+"edfig2c","loadings | NA | TFT_ZNF408_GRAY_BA_LE_MITO | NA",77,76
+"edfig2c","loadings | NA | TFT_ESRRG_GRAY_BA_LE_MITO | NA",78,77
+"edfig2c","loadings | NA | TFT_CTCF_GRAY_BA_LE_MITO | NA",79,78
+"edfig2c","loadings | NA | TFT_THAP1_GRAY_BA_LE_MITO | NA",80,79
+"edfig2c","loadings | NA | TFT_E2F6_GRAY_AP_LE_MITO | NA",81,80
+"edfig2c","loadings | NA | TFT_FOXP2_GRAY_BA_LE_MITO | NA",82,81
+"edfig2c","loadings | NA | TFT_TEAD4_GRAY_AP_LE_MITO | NA",84,82
+"edfig2c","loadings | NA | TFT_HOXB4_GRAY_BA_LE_MITO | NA",85,87
+"edfig2c","loadings | NA | TFT_ALX1_GRAY_BA_LE_MITO | NA",86,84
+"edfig2c","loadings | NA | TFT_POU5F1_GRAY_BA_LE_MITO | NA",87,88
+"edfig2c","loadings | NA | TFT_ELK1_GRAY_AP_LE_MITO | NA",88,85
+"edfig2c","loadings | NA | TFT_KDM5B_GRAY_AP_LE_MITO | NA",91,92
+"edfig2c","loadings | NA | TFT_RUNX1_GRAY_AP_LE_MITO | NA",92,91
+"edfig2c","loadings | NA | MITOCARTA_PROTEIN_HOMEOSTASIS | NA",99,110
+"edfig2c","loadings | NA | TFT_GATA3_GRAY_BA_LE_MITO | NA",100,99
+"edfig2c","loadings | NA | TFT_TCF3_GRAY_BA_LE_MITO | NA",101,100
+"edfig2c","loadings | NA | TFT_EGR1_GRAY_AP_LE_MITO | NA",102,101
+"edfig2c","loadings | NA | TFT_REXO4_GRAY_BA_LE_MITO | NA",103,102
+"edfig2c","loadings | NA | TFT_MTERF3_GRAY_AP_LE_MITO | NA",104,103
+"edfig2c","loadings | NA | TFT_THAP7_GRAY_BA_LE_MITO | NA",105,104
+"edfig2c","loadings | NA | TFT_TCF4_GRAY_BA_LE_MITO | NA",106,105
+"edfig2c","loadings | NA | TFT_GATA2_GRAY_AP_LE_MITO | NA",107,106
+"edfig2c","loadings | NA | TFT_RBPJ_GRAY_AP_LE_MITO | NA",108,107
+"edfig2c","loadings | NA | TFT_ZNF771_GRAY_BA_LE_MITO | NA",110,108
+"edfig2c","loadings | NA | TFT_ZNF511_GRAY_BA_LE | NA",116,117
+"edfig2c","loadings | NA | TFT_MYC_GRAY_AP_LE_MITO | NA",117,116
+"edfig2c","loadings | NA | TFT_POU3F1_GRAY_BA_LE_MITO | NA",119,120
+"edfig2c","loadings | NA | TFT_ESRRA_GRAY_AP_LE_MITO | NA",120,121
+"edfig2c","loadings | NA | TFT_KMT2B_GRAY_AP_LE_MITO | NA",121,122
+"edfig2c","loadings | NA | TFT_JUN_GRAY_AP_LE_MITO | NA",122,123
+"edfig2c","loadings | NA | TFT_XBP1_GRAY_BA_LE_MITO | NA",123,124
+"edfig2c","loadings | NA | TFT_MYBL2_GRAY_AP_LE_MITO | NA",124,125
+"edfig2c","loadings | NA | TFT_ZNF263_GRAY_AP_LE_MITO | NA",125,126
+"edfig2c","loadings | NA | NRF1_MITO | NA",126,119
+"edfig2c","loadings | NA | TFT_ZNF511_GRAY_AP_LE_MITO | NA",135,136
+"edfig2c","loadings | NA | GABPA_MITO | NA",136,137
+"edfig2c","loadings | NA | TFT_NFYA_GRAY_AP_LE_MITO | NA",137,135
+"edfig2c","loadings | NA | MITOCARTA_CHAPERONES | NA",139,155
+"edfig2c","loadings | NA | TFT_CREB1_GRAY_AP_LE_MITO | NA",141,139
+"edfig2c","loadings | NA | MITOCARTA_OXPHOS | NA",142,145
+"edfig2c","loadings | NA | MITOCARTA_OXPHOS_NU | NA",143,146
+"edfig2c","loadings | NA | TFT_NFYB_GRAY_BA_LE_MITO | NA",144,141
+"edfig2c","loadings | NA | TFT_ZNF691_GRAY_BA_LE_MITO | NA",145,142
+"edfig2c","loadings | NA | TFT_ETV4_GRAY_BA_LE_MITO | NA",146,143
+"edfig2c","loadings | NA | TFT_ZNF384_GRAY_AP_LE_MITO | NA",147,144
+"edfig2c","loadings | NA | METABRIC_MB1_BICLUSTER_GROUP1 | NA",148,147
+"edfig2c","loadings | NA | MYC_TARGETS_AND_METABRIC_MB2_BICLUSTER_GROUP1 | NA",150,148
+"edfig2c","loadings | NA | TFT_ZBTB11_GRAY_AP_LE_MITO | NA",151,150
+"edfig2c","loadings | NA | MITOCARTA_COMPLEX_V | NA",154,172
+"edfig2c","loadings | NA | CORE_MITO | NA",155,151
+"edfig2c","loadings | NA | TFT_PREB_GRAY_BA_TEB_MITO | NA",156,154
+"edfig2c","loadings | NA | TFT_DACH1_GRAY_BA_LE_MITO | NA",157,156
+"edfig2c","loadings | NA | TFT_MYC_GRAY_BA_LE | NA",158,162
+"edfig2c","loadings | NA | TFT_MAZ_GRAY_AP_LE_MITO | NA",159,157
+"edfig2c","loadings | NA | TFT_CHCHD3_GRAY_BA_LE_MITO | NA",160,159
+"edfig2c","loadings | NA | TFT_CREB3_GRAY_BA_LE_MITO | NA",161,158
+"edfig2c","loadings | NA | TFT_TIGD5_GRAY_BA_LE_MITO | NA",162,160
+"edfig2c","loadings | NA | TFT_ZNF749_GRAY_BA_LE_MITO | NA",164,161
+"edfig2c","loadings | NA | TFT_E2F4_GRAY_BA_LE_MITO | NA",165,164
+"edfig2c","loadings | NA | TFT_TBP_GRAY_BA_TEB_MITO | NA",166,165
+"edfig2c","loadings | NA | TFT_TGIF2_GRAY_BA_LE_MITO | NA",167,168
+"edfig2c","loadings | NA | TFT_THAP1_GRAY_BA_TEB_MITO | NA",168,167
+"edfig2c","loadings | NA | TFT_ZBTB33_GRAY_AP_LE_MITO | NA",172,173
+"edfig2c","loadings | NA | MYC_MITO | NA",173,166
+"edfig2c","loadings | NA | METABRIC_MB1_HI_CV_GROUP1 | NA",174,177
+"edfig2c","loadings | NA | MYC_TARGETS_AND_METABRIC_MB1_BICLUSTER_GROUP1 | NA",175,174
+"edfig2c","loadings | NA | TFT_CREB3_GRAY_AP_LE_MITO | NA",176,178
+"edfig2c","loadings | NA | TFT_CEBPZ_GRAY_AP_LE_MITO | NA",177,175
+"edfig2c","loadings | NA | MITOCARTA_TCA_CYCLE | NA",178,182
+"edfig2c","loadings | NA | TFT_ZNF837_GRAY_BA_LE_MITO | NA",179,181
+"edfig2c","loadings | NA | METABRIC_MB2_BICLUSTER_GROUP1 | NA",180,183
+"edfig2c","loadings | NA | METAB_OXPHOS_HALLMARK | NA",181,180
+"edfig2c","loadings | NA | TFT_BRF2_GRAY_AP_LE_MITO | NA",182,184
+"edfig2c","loadings | NA | TFT_TBXT_GRAY_BA_LE_MITO | NA",183,185
+"edfig2c","loadings | NA | METABRIC_MB2_HI_CV_GROUP1 | NA",184,187
+"edfig2c","loadings | NA | TFT_THAP11_GRAY_AP_LE_MITO | NA",185,186
+"edfig2c","loadings | NA | TFT_SREBF1_GRAY_AP_LE_MITO | NA",186,188
+"edfig2c","loadings | NA | TFT_CREB3L1_GRAY_BA_LE_MITO | NA",187,189
+"edfig2c","loadings | NA | ESRRA_MITO | NA",188,176
+"edfig2c","loadings | NA | TFT_TFAP2A_GRAY_BA_LE_MITO | NA",189,190
+"edfig2c","loadings | NA | MITOCARTA_FE_S_CLUSTER_BIOSYNTHESIS | NA",190,197
+"edfig2c","loadings | NA | TFT_MYBL2_GRAY_BA_TEB_MITO | NA",193,194
+"edfig2c","loadings | NA | MYC_AND_CORE_MITO | NA",194,179
+"edfig2c","loadings | NA | TFT_IRF3_GRAY_AP_LE_MITO | NA",195,193
+"edfig2c","loadings | NA | TFT_NFYB_GRAY_HS_LE_MITO | NA",197,195
+"edfig2c","loadings | NA | MITOCARTA_COMPLEX_III | NA",198,199
+"edfig2c","loadings | NA | MITOCARTA_TRANSLATION | NA",199,207
+"edfig2c","loadings | NA | TFT_REPIN1_GRAY_AP_LE_MITO | NA",200,198
+"edfig2c","loadings | NA | TFT_THAP4_GRAY_AP_LE_MITO | NA",201,200
+"edfig2c","loadings | NA | MITOCARTA_CRISTAE_FORMATION | NA",202,218
+"edfig2c","loadings | NA | TFT_MBD3_GRAY_BA_LE_MITO | NA",203,201
+"edfig2c","loadings | NA | TFT_ZNF691_GRAY_AP_LE_MITO | NA",204,203
+"edfig2c","loadings | NA | TFT_SOX11_GRAY_BA_LE_MITO | NA",206,204
+"edfig2c","loadings | NA | MYC_SPECIFIC_MITO | NA",207,202
+"edfig2c","loadings | NA | TFT_ZNF830_GRAY_BA_LE_MITO | NA",208,206
+"edfig2c","loadings | NA | METAB_NUCLEOTIDE_REACTOME | NA",210,208
+"edfig2c","loadings | NA | TFT_HMGN3_GRAY_AP_LE_MITO | NA",211,210
+"edfig2c","loadings | NA | TFT_GTF2B_GRAY_AP_LE_MITO | NA",212,211
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_BA_TEB_MITO | NA",213,212
+"edfig2c","loadings | NA | MITOCARTA_MICOS_COMPLEX | NA",214,213
+"edfig2c","loadings | NA | TFT_DRAP1_GRAY_BA_LE_MITO | NA",215,214
+"edfig2c","loadings | NA | TFT_E2F6_GRAY_BA_LE_MITO | NA",216,215
+"edfig2c","loadings | NA | TFT_NFYB_GRAY_AP_LE_MITO | NA",217,216
+"edfig2c","loadings | NA | TFT_ZNF32_GRAY_BA_LE_MITO | NA",218,217
+"edfig2c","loadings | NA | MITOCARTA_CV_SUBUNITS | NA",222,226
+"edfig2c","loadings | NA | TFT_NKX25_GRAY_BA_LE_MITO | NA",224,222
+"edfig2c","loadings | NA | TFT_MYC_GRAY_BA_TEB | NA",225,224
+"edfig2c","loadings | NA | TFT_MBD4_GRAY_AP_LE_MITO | NA",226,225
+"edfig2c","loadings | NA | MITOCARTA_NUCLEAR_ENCODED | NA",227,229
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_BA_LE | NA",228,230
+"edfig2c","loadings | NA | TFT_NR2C2_GRAY_AP_LE_MITO | NA",229,227
+"edfig2c","loadings | NA | TFT_MYC_GRAY_BA_TEB_MITO | NA",230,228
+"edfig2c","loadings | NA | MITOCARTA_ALL | NA",233,234
+"edfig2c","loadings | NA | TFT_NFYB_GRAY_BA_TEB_MITO | NA",234,233
+"edfig2c","loadings | NA | METAB_TCA_REACTOME | NA",248,249
+"edfig2c","loadings | NA | TFT_NCOA3_GRAY_BA_LE_MITO | NA",249,250
+"edfig2c","loadings | NA | TFT_ZNF830_GRAY_AP_LE_MITO | NA",250,251
+"edfig2c","loadings | NA | MYC_DANG_REGULATED_BY_MYC_UP | NA",251,265
+"edfig2c","loadings | NA | MG_ALV_C1_GARCIASOLA | NA",254,248
+"edfig2c","loadings | NA | TFT_MYC_GRAY_AP_LE | NA",255,256
+"edfig2c","loadings | NA | TFT_SOX9_GRAY_BA_LE_MITO | NA",256,255
+"edfig2c","loadings | NA | TFT_MYC_GRAY_HS_LE_MITO | NA",257,254
+"edfig2c","loadings | NA | E2F1_MITO | NA",259,257
+"edfig2c","loadings | NA | TFT_MTERF3_GRAY_BA_TEB_MITO | NA",260,259
+"edfig2c","loadings | NA | TFT_MTERF1_GRAY_BA_LE_MITO | NA",261,262
+"edfig2c","loadings | NA | TFT_TEAD4_GRAY_HS_LE_MITO | NA",262,260
+"edfig2c","loadings | NA | TFT_ELK1_GRAY_HS_LE_MITO | NA",263,261
+"edfig2c","loadings | NA | MITOCARTA_MITOCHONDRIAL_CENTRAL_DOGMA | NA",264,272
+"edfig2c","loadings | NA | MITOCARTA_NUCLEOTIDE_METABOLISM | NA",265,263
+"edfig2c","loadings | NA | GS_METAB_KREBS | NA",266,264
+"edfig2c","loadings | NA | TFT_ESRRA_GRAY_AP_LE | NA",270,271
+"edfig2c","loadings | NA | METAB_TCA_KEGG | NA",271,270
+"edfig2c","loadings | NA | TFT_MYBL2_GRAY_BA_LE | NA",272,275
+"edfig2c","loadings | NA | METAB_PYRIMIDINE_KEGG | NA",273,284
+"edfig2c","loadings | NA | MITOCARTA_CI_SUBUNITS | NA",274,273
+"edfig2c","loadings | NA | MITOCARTA_TOM | NA",275,276
+"edfig2c","loadings | NA | MITOCARTA_PREPROTEIN_CLEAVAGE | NA",276,274
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_BA_TEB | NA",279,280
+"edfig2c","loadings | NA | TANG_CUPROPTOSIS | NA",280,281
+"edfig2c","loadings | NA | MITOCARTA_COMPLEX_IV | NA",281,279
+"edfig2c","loadings | NA | METAB_PYRIMIDINE_WP | NA",282,292
+"edfig2c","loadings | NA | TFT_HESX1_GRAY_BA_LE_MITO | NA",283,282
+"edfig2c","loadings | NA | TFT_THAP3_GRAY_AP_LE_MITO | NA",284,283
+"edfig2c","loadings | NA | TFT_GABPA_GRAY_AP_LE | NA",287,288
+"edfig2c","loadings | NA | MITOCARTA_PROTEASES | NA",288,266
+"edfig2c","loadings | NA | MITOCARTA_OXPHOS_ASSEMBLY_FACTORS | NA",290,287
+"edfig2c","loadings | NA | MITO_NU_AND_TANG_APOPTOSIS | NA",291,290
+"edfig2c","loadings | NA | TFT_ARNT_GRAY_AP_LE_MITO | NA",292,291
+"edfig2c","loadings | NA | PROLIF_DNA_REPAIR_HALLMARK | NA",293,299
+"edfig2c","loadings | NA | MITOCARTA_FE_S_CONTAINING_PROTEINS | NA",297,293
+"edfig2c","loadings | NA | TFT_THYN1_GRAY_BA_LE_MITO | NA",298,297
+"edfig2c","loadings | NA | TFT_NKX25_GRAY_AP_LE_MITO | NA",299,298
+"edfig2c","loadings | NA | MG_HEVSLE_AP_GRAY_DN | NA",300,307
+"edfig2c","loadings | NA | MYC_DANG_MYC_TARGETS_UP | NA",301,300
+"edfig2c","loadings | NA | TFT_ZNF771_GRAY_AP_LE_MITO | NA",302,301
+"edfig2c","loadings | NA | TFT_MESP1_GRAY_BA_LE_MITO | NA",304,302
+"edfig2c","loadings | NA | MITOCARTA_INTRAMITOCHONDRIAL_MEMBRANE_INTERACTIONS | NA",305,304
+"edfig2c","loadings | NA | MITOCARTA_CI_ASSEMBLY_FACTORS | NA",306,305
+"edfig2c","loadings | NA | GS_METAB_COMPLEX_III | NA",307,306
+"edfig2c","loadings | NA | MYC_PID_MYC_ACTIV_PATHWAY | NA",309,310
+"edfig2c","loadings | NA | MITOCARTA_METALS_AND_COFACTORS | NA",310,311
+"edfig2c","loadings | NA | TFT_SNAPC5_GRAY_AP_LE_MITO | NA",311,312
+"edfig2c","loadings | NA | MG_MEC_C12_HENRY | NA",312,309
+"edfig2c","loadings | NA | METAB_PURINE_KEGG | NA",319,323
+"edfig2c","loadings | NA | TFT_TCF15_GRAY_AP_LE_MITO | NA",321,319
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_AP_LE | NA",322,321
+"edfig2c","loadings | NA | METABRIC_MB2_METAB_GROUP1 | NA",323,322
+"edfig2c","loadings | NA | MYC_SCHUHMACHER_MYC_TARGETS_UP | NA",324,325
+"edfig2c","loadings | NA | MG_MNEC_C10_HENRY | NA",325,326
+"edfig2c","loadings | NA | TFT_MYC_GRAY_HS_LE | NA",326,328
+"edfig2c","loadings | NA | MITOCARTA_GLYCINE_METABOLISM | NA",327,329
+"edfig2c","loadings | NA | TFT_ZNF3_GRAY_AP_LE_MITO | NA",328,330
+"edfig2c","loadings | NA | TFT_DRAP1_GRAY_AP_LE_MITO | NA",329,331
+"edfig2c","loadings | NA | MITOCARTA_TYPE_II_FATTY_ACID_SYNTHESIS | NA",330,332
+"edfig2c","loadings | NA | TFT_SIX5_GRAY_HS_LE_MITO | NA",331,333
+"edfig2c","loadings | NA | MYC_felsher_integrative_signature | NA",332,334
+"edfig2c","loadings | NA | MYC_MUHAR_MYC_SIGNATURE | NA",333,335
+"edfig2c","loadings | NA | GS_METAB_POLYAMINE | NA",334,336
+"edfig2c","loadings | NA | MG_FMASC_5A_GIRADDI | NA",335,341
+"edfig2c","loadings | NA | CDC_PROSURVIVAL_APOPTOSIS_MITO | NA",336,324
+"edfig2c","loadings | NA | MG_LAPRO_SAEKI | NA",337,327
+"edfig2c","loadings | NA | TFT_FAM200B_GRAY_BA_LE_MITO | NA",338,337
+"edfig2c","loadings | NA | TFT_TTF1_GRAY_AP_LE_MITO | NA",339,338
+"edfig2c","loadings | NA | TFT_ZNF428_GRAY_AP_LE_MITO | NA",340,339
+"edfig2c","loadings | NA | CORE_MITO_AND_CDC_PRODEATH_APOPTOSIS | NA",341,340
+"edfig2c","loadings | NA | TFT_PA2G4_GRAY_BA_TEB | NA",345,347
+"edfig2c","loadings | NA | MG_LUMINAL_ALVSEC_GARCIASOLA | NA",347,345
+"edfig2c","loadings | NA | MYC_YU_MYC_TARGETS_UP | NA",348,350
+"edfig2c","loadings | NA | MITOCARTA_CIV_ASSEMBLY_FACTORS | NA",349,348
+"edfig2c","loadings | NA | TFT_ZNF358_GRAY_AP_LE_MITO | NA",350,349
+"edfig2c","loadings | NA | TFT_PA2G4_GRAY_BA_LE | NA",353,354
+"edfig2c","loadings | NA | MYC_jung_myc_activity_signature | NA",354,353
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_BA_GRAY_UP | NA",357,358
+"edfig2c","loadings | NA | TFT_POU5F1B_GRAY_BA_LE_MITO | NA",358,359
+"edfig2c","loadings | NA | TFT_ZNF670_GRAY_BA_TEB | NA",359,363
+"edfig2c","loadings | NA | MITOCARTA_SELENOPROTEINS | NA",360,362
+"edfig2c","loadings | NA | METAB_PPP_REACTOME | NA",361,360
+"edfig2c","loadings | NA | MYC_HALLMARK_MYC_TARGETS_V2 | NA",362,361
+"edfig2c","loadings | NA | MITOCARTA_IMPORT_MOTOR | NA",363,364
+"edfig2c","loadings | NA | MG_MNEC_C14_HENRY | NA",364,357
+"edfig2c","loadings | NA | TFT_TFDP1_GRAY_BA_LE | NA",366,368
+"edfig2c","loadings | NA | TFT_MESP1_GRAY_AP_LE_MITO | NA",367,369
+"edfig2c","loadings | NA | TFT_FOXM1_GRAY_BA_LE | NA",368,370
+"edfig2c","loadings | NA | MITOCARTA_CIII_ASSEMBLY_FACTORS | NA",369,371
+"edfig2c","loadings | NA | GS_METAB_COMPLEX_I | NA",370,372
+"edfig2c","loadings | NA | TFT_PA2G4_GRAY_AP_LE | NA",371,374
+"edfig2c","loadings | NA | CORE_MITO_AND_TANG_APOPTOSIS | NA",372,375
+"edfig2c","loadings | NA | CORE_MITO_AND_CDC_PROSURVIVAL_APOPTOSIS | NA",373,376
+"edfig2c","loadings | NA | PROLIF_DNA_REPLICATION_REACTOME | NA",374,373
+"edfig2c","loadings | NA | MG_STEM_SAEKI_GSVA | NA",375,367
+"edfig2c","loadings | NA | TFT_GATA1_GRAY_HS_LE_MITO | NA",376,377
+"edfig2c","loadings | NA | MITOCARTA_MITOCHONDRIAL_DYNAMICS_AND_SURVEILLANCE | NA",377,366
+"edfig2c","loadings | NA | TFT_TFDP1_GRAY_BA_TEB | NA",379,380
+"edfig2c","loadings | NA | MYC_AND_DEVELOPMENTAL_MITO | NA",380,379
+"edfig2c","loadings | NA | MG_FMASC_GIRADDI | NA",385,387
+"edfig2c","loadings | NA | MYC_MYC_UP.V1_UP | NA",386,385
+"edfig2c","loadings | NA | TFT_HES1_GRAY_AP_LE_MITO | NA",387,386
+"edfig2c","loadings | NA | METAB_ONE_CARBON_KEGG | NA",395,397
+"edfig2c","loadings | NA | MITOCARTA_UNASSIGNED | NA",397,401
+"edfig2c","loadings | NA | MITOCARTA_MITOCHONDRIAL_RIBOSOME_ASSEMBLY | NA",398,441
+"edfig2c","loadings | NA | MG_HEVSLE_BA_GRAY_DN | NA",399,395
+"edfig2c","loadings | NA | TFT_TFDP1_GRAY_AP_LE | NA",400,398
+"edfig2c","loadings | NA | PROLIF_G1_S_REACTOME | NA",401,400
+"edfig2c","loadings | NA | MITOCARTA_MTRNA_METABOLISM | NA",402,421
+"edfig2c","loadings | NA | MYC_COLLER_MYC_TARGETS_UP | NA",403,402
+"edfig2c","loadings | NA | TFT_ZNF878_GRAY_BA_TEB | NA",405,406
+"edfig2c","loadings | NA | MITOCARTA_COENZYME_Q_METABOLISM | NA",406,403
+"edfig2c","loadings | NA | METAB_PPP_KEGG | NA",407,405
+"edfig2c","loadings | NA | GS_METAB_PROTON_TRANSPORT | NA",408,407
+"edfig2c","loadings | NA | MITOCARTA_PHOSPHOLIPID_METABOLISM | NA",410,408
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_HS_LE | NA",411,410
+"edfig2c","loadings | NA | MG_HEVSLE_HS_GRAY_DN | NA",412,424
+"edfig2c","loadings | NA | GS_METAB_UBIQUINONE | NA",413,411
+"edfig2c","loadings | NA | MITOCARTA_MT_TRNA_SYNTHETASES | NA",414,413
+"edfig2c","loadings | NA | MG_LHPRO_SAEKI | NA",415,412
+"edfig2c","loadings | NA | PROLIF_G2M_PHASES_REACTOME | NA",416,415
+"edfig2c","loadings | NA | APOP_MITO_RELEASE_REACTOME | NA",417,482
+"edfig2c","loadings | NA | TFT_ZNF695_GRAY_BA_TEB | NA",418,416
+"edfig2c","loadings | NA | TFT_TFDP1_GRAY_HS_LE | NA",419,417
+"edfig2c","loadings | NA | MITOCARTA_LYSINE_METABOLISM | NA",421,418
+"edfig2c","loadings | NA | METAB_NUCLEOTIDE_WP | NA",422,419
+"edfig2c","loadings | NA | TFT_ZNF695_GRAY_BA_LE | NA",423,422
+"edfig2c","loadings | NA | MITOCARTA_KETONE_METABOLISM | NA",424,423
+"edfig2c","loadings | NA | TFT_ZNF367_GRAY_BA_TEB | NA",425,426
+"edfig2c","loadings | NA | TFT_ZNF695_GRAY_AP_LE | NA",426,428
+"edfig2c","loadings | NA | TFT_E2F8_GRAY_BA_LE | NA",427,429
+"edfig2c","loadings | NA | MITOCARTA_MT_TRNA_MODIFICATIONS | NA",428,427
+"edfig2c","loadings | NA | MITOCARTA_VITAMIN_METABOLISM | NA",429,431
+"edfig2c","loadings | NA | MG_HS_C1_GARCIASOLA | NA",431,425
+"edfig2c","loadings | NA | TFT_PA2G4_GRAY_AP_TEB | NA",434,435
+"edfig2c","loadings | NA | MYC_BILD_MYC_ONCOGENIC_SIGNATURE | NA",435,434
+"edfig2c","loadings | NA | METAB_MET_CYS_KEGG | NA",436,437
+"edfig2c","loadings | NA | PROLIF_CELL_CYCLE_REACTOME | NA",437,436
+"edfig2c","loadings | NA | MG_LUMINAL_ALVPROG_GARCIASOLA | NA",438,399
+"edfig2c","loadings | NA | METAB_FA_HALLMARK | NA",439,438
+"edfig2c","loadings | NA | GS_METAB_PYRIMIDINE | NA",440,439
+"edfig2c","loadings | NA | MITOCARTA_CIV_SUBUNITS | NA",441,414
+"edfig2c","loadings | NA | MITOCARTA_COMPLEX_II | NA",442,440
+"edfig2c","loadings | NA | TFT_DNMT1_GRAY_AP_TEB | NA",443,442
+"edfig2c","loadings | NA | TFT_CENPA_GRAY_AP_LE | NA",444,445
+"edfig2c","loadings | NA | CORE_MITO_AND_TANG_AUTOPHAGY_DEPENDENT_CELL_DEATH | NA",445,444
+"edfig2c","loadings | NA | TFT_ZNF367_GRAY_AP_LE | NA",446,447
+"edfig2c","loadings | NA | TFT_PA2G4_GRAY_HS_LE | NA",447,446
+"edfig2c","loadings | NA | MYC_MITO_AND_TANG_APOPTOSIS | NA",448,443
+"edfig2c","loadings | NA | MITOCARTA_CALCIUM_HOMEOSTASIS | NA",450,448
+"edfig2c","loadings | NA | TFT_SNAPC5_GRAY_HS_LE_MITO | NA",451,450
+"edfig2c","loadings | NA | TFT_CENPA_GRAY_AP_TEB | NA",452,451
+"edfig2c","loadings | NA | TFT_E2F7_GRAY_AP_LE | NA",453,452
+"edfig2c","loadings | NA | TFT_ZNF695_GRAY_HS_LE | NA",454,453
+"edfig2c","loadings | NA | MITOCARTA_ITACONATE_METABOLISM | NA",456,454
+"edfig2c","loadings | NA | MITOCARTA_MTRNA_GRANULES | NA",457,456
+"edfig2c","loadings | NA | MITOCARTA_BRANCHED_CHAIN_AMINO_ACID_METABOLISM | NA",459,457
+"edfig2c","loadings | NA | TFT_CENPA_GRAY_HS_LE | NA",460,459
+"edfig2c","loadings | NA | TFT_ZNF367_GRAY_AP_TEB | NA",461,462
+"edfig2c","loadings | NA | MITOCARTA_TRANSCRIPTION | NA",462,460
+"edfig2c","loadings | NA | GS_METAB_BCAAS | NA",463,461
+"edfig2c","loadings | NA | TFT_ZNF695_GRAY_AP_TEB | NA",464,463
+"edfig2c","loadings | NA | TFT_ZNF878_GRAY_HS_LE | NA",465,466
+"edfig2c","loadings | NA | MITOCARTA_ORGANELLE_CONTACT_SITES | NA",466,467
+"edfig2c","loadings | NA | MITOCARTA_PYRUVATE_METABOLISM | NA",467,465
+"edfig2c","loadings | NA | MG_SIG_HH_HALLMARK | NA",468,469
+"edfig2c","loadings | NA | MITOCARTA_MTDNA_REPAIR | NA",469,470
+"edfig2c","loadings | NA | METAB_BCAA_REACTOME | NA",470,473
+"edfig2c","loadings | NA | TFT_CENPA_GRAY_HS_TEB | NA",472,474
+"edfig2c","loadings | NA | PROLIF_G2M_HALLMARK | NA",473,472
+"edfig2c","loadings | NA | METAB_GLYCOLYSIS_HALLMARK | NA",474,464
+"edfig2c","loadings | NA | GS_METAB_FOLATE | NA",475,476
+"edfig2c","loadings | NA | MITOCARTA_CHOLINE_AND_BETAINE_METABOLISM | NA",476,477
+"edfig2c","loadings | NA | TFT_ZNF367_GRAY_HS_LE | NA",477,478
+"edfig2c","loadings | NA | PROLIF_E2F_HALLMARK | NA",478,475
+"edfig2c","loadings | NA | MITOCARTA_LIPID_METABOLISM | NA",479,483
+"edfig2c","loadings | NA | MITOCARTA_MTDNA_MAINTENANCE | NA",480,479
+"edfig2c","loadings | NA | TFT_FOXM1_GRAY_HS_LE | NA",481,480
+"edfig2c","loadings | NA | TFT_MYBL2_GRAY_AP_TEB | NA",482,481
+"edfig2c","loadings | NA | MG_CLUSTER_8_SCHEELE | NA",483,468
+"edfig2c","loadings | NA | MITOCARTA_ROS_AND_GLUTATHIONE_METABOLISM | NA",487,488
+"edfig2c","loadings | NA | MITOCARTA_GLUCONEOGENESIS | NA",488,489
+"edfig2c","loadings | NA | DEVELOPMENTAL_MITO_AND_TANG_APOPTOSIS | NA",489,490
+"edfig2c","loadings | NA | PROLIF_CELL_CYCLE_WP | NA",490,494
+"edfig2c","loadings | NA | MITOCARTA_ELECTRON_CARRIERS | NA",492,493
+"edfig2c","loadings | NA | TANG_OXEIPTOSIS | NA",493,492
+"edfig2c","loadings | NA | TFT_FOXM1_GRAY_AP_TEB | NA",494,495
+"edfig2c","loadings | NA | TFT_E2F7_GRAY_HS_LE | NA",495,497
+"edfig2c","loadings | NA | PROLIF_DNA_REPLICATION_KEGG | NA",497,487
+"edfig2c","loadings | NA | PROLIF_CELL_CYCLE_KEGG | NA",499,501
+"edfig2c","loadings | NA | METABRIC_MB3_METAB_GROUP2 | NA",500,499
+"edfig2c","loadings | NA | METAB_UREA_CYCLE_WP | NA",501,500
+"edfig2c","loadings | NA | MITOCARTA_MTDNA_REPLICATION | NA",502,503
+"edfig2c","loadings | NA | MITOCARTA_BRANCHED_CHAIN_AMINO_ACID_DEHYDROGENASE_COMPLEX | NA",503,504
+"edfig2c","loadings | NA | METAB_FA_BETAOX_REACTOME | NA",504,519
+"edfig2c","loadings | NA | MITOCARTA_SIGNALING | NA",505,502
+"edfig2c","loadings | NA | METAB_BCAA_WP | NA",506,505
+"edfig2c","loadings | NA | METAB_GLYCOLYSIS_WP | NA",508,511
+"edfig2c","loadings | NA | MITOCARTA_AMINO_ACID_METABOLISM | NA",509,508
+"edfig2c","loadings | NA | TANG_PARTHANATOS | NA",511,509
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_AP_TEB | NA",512,513
+"edfig2c","loadings | NA | TFT_ZNF367_GRAY_HS_TEB | NA",513,516
+"edfig2c","loadings | NA | METAB_GLYCOLYSIS_KEGG | NA",514,512
+"edfig2c","loadings | NA | TFT_E2F7_GRAY_AP_TEB | NA",515,517
+"edfig2c","loadings | NA | CDC_PRODEATH_CICD | NA",516,518
+"edfig2c","loadings | NA | MG_ALV_SAEKI_GSVA | NA",517,506
+"edfig2c","loadings | NA | MITOCARTA_COPPER_METABOLISM | NA",518,521
+"edfig2c","loadings | NA | GS_METAB_AMINOSUGAR | NA",519,522
+"edfig2c","loadings | NA | PROLIF_G1_S_WP | NA",520,523
+"edfig2c","loadings | NA | METAB_GLYCEROPHOSPHOLIPID_REACTOME | NA",521,524
+"edfig2c","loadings | NA | PROLIF_DNA_REPLICATION_WP | NA",522,520
+"edfig2c","loadings | NA | METAB_FA_SYNTHESIS_WP | NA",523,534
+"edfig2c","loadings | NA | MITOCARTA_SMALL_MOLECULE_TRANSPORT | NA",524,525
+"edfig2c","loadings | NA | TFT_MYC_GRAY_AP_TEB | NA",525,527
+"edfig2c","loadings | NA | GS_METAB_GLYCAN_SULFATE | NA",527,528
+"edfig2c","loadings | NA | MG_HS_C6_GARCIASOLA | NA",528,514
+"edfig2c","loadings | NA | APOP_REACTOME | NA",532,535
+"edfig2c","loadings | NA | METABRIC_MB3_HI_CV_GROUP1 | NA",533,532
+"edfig2c","loadings | NA | MITOCARTA_HEME_SYNTHESIS_AND_PROCESSING | NA",534,540
+"edfig2c","loadings | NA | METAB_BCAA_KEGG | NA",535,533
+"edfig2c","loadings | NA | MITOCARTA_TCA_ASSOCIATED | NA",536,537
+"edfig2c","loadings | NA | MITO_NU_AND_HALLMARK_APOPTOSIS | NA",537,515
+"edfig2c","loadings | NA | MG_BASAL_BALANCER_GIRADDI | NA",538,539
+"edfig2c","loadings | NA | MITOCARTA_DETOXIFICATION | NA",539,538
+"edfig2c","loadings | NA | METABRIC_MB3_HI_CV_GROUP2 | NA",540,542
+"edfig2c","loadings | NA | MYC_MITO_AND_TANG_AUTOPHAGY_DEPENDENT_CELL_DEATH | NA",542,543
+"edfig2c","loadings | NA | GS_METAB_REDOX | NA",543,544
+"edfig2c","loadings | NA | DEVELOPMENTAL_MITO_AND_TANG_FERROPTOSIS | NA",544,545
+"edfig2c","loadings | NA | GS_METAB_GLYCAN_ANCHOR | NA",545,546
+"edfig2c","loadings | NA | MG_CLUSTER_IV_PAL2017 | NA",546,547
+"edfig2c","loadings | NA | GS_METAB_NUCLEOTIDE | NA",547,548
+"edfig2c","loadings | NA | MITOCARTA_NAD_BIOSYNTHESIS_AND_METABOLISM | NA",548,550
+"edfig2c","loadings | NA | METABRIC_MB2_BICLUSTER_GROUP2 | NA",549,552
+"edfig2c","loadings | NA | MG_ALV_C3_GARCIASOLA | NA",550,536
+"edfig2c","loadings | NA | METAB_CHOLESTEROL_REACTOME | NA",551,554
+"edfig2c","loadings | NA | METABRIC_MB2_HI_CV_GROUP2 | NA",552,556
+"edfig2c","loadings | NA | GS_METAB_GLYCOLYSIS | NA",553,557
+"edfig2c","loadings | NA | MITOCARTA_MT_RRNA_MODIFICATIONS | NA",554,581
+"edfig2c","loadings | NA | MYC_PID_MYC_PATHWAY | NA",555,558
+"edfig2c","loadings | NA | METAB_FA_KEGG | NA",556,553
+"edfig2c","loadings | NA | MG_SIG_FGF_REACTOME | NA",557,559
+"edfig2c","loadings | NA | MG_SIG_NOTCH_REACTOME | NA",558,549
+"edfig2c","loadings | NA | GS_METAB_SIGNALLING | NA",559,560
+"edfig2c","loadings | NA | MITOCARTA_FISSION | NA",560,561
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_HS_LE | NA",561,562
+"edfig2c","loadings | NA | MITOCARTA_AUTOPHAGY | NA",562,564
+"edfig2c","loadings | NA | METABRIC_MB3_METAB_GROUP1 | NA",563,565
+"edfig2c","loadings | NA | DEVELOPMENTAL_MITO_AND_CDC_PROSURVIVAL_APOPTOSIS | NA",564,566
+"edfig2c","loadings | NA | MITOCARTA_FATTY_ACID_OXIDATION | NA",565,567
+"edfig2c","loadings | NA | MG_SIG_NOTCH_HESHEY_PID | NA",566,568
+"edfig2c","loadings | NA | MG_CLUSTER_7_SCHEELE | NA",567,551
+"edfig2c","loadings | NA | METABRIC_MB1_HI_CV_GROUP2 | NA",568,570
+"edfig2c","loadings | NA | GS_METAB_PORPHYRIN | NA",569,572
+"edfig2c","loadings | NA | MITOCARTA_Q_LINKED_REACTIONS_OTHER | NA",570,573
+"edfig2c","loadings | NA | MITOCARTA_APOPTOSIS | NA",571,579
+"edfig2c","loadings | NA | GS_METAB_AMINO_ACID | NA",572,574
+"edfig2c","loadings | NA | MG_HS_C8_GARCIASOLA | NA",573,571
+"edfig2c","loadings | NA | TFT_NRF1_GRAY_AP_TEB | NA",574,575
+"edfig2c","loadings | NA | GS_METAB_CHOLESTEROL | NA",575,576
+"edfig2c","loadings | NA | MG_SIG_ER_REACTOME | NA",576,563
+"edfig2c","loadings | NA | METAB_SULFUR_AA_REACTOME | NA",577,580
+"edfig2c","loadings | NA | METAB_FA_SYNTHESIS_REACTOME | NA",578,596
+"edfig2c","loadings | NA | METAB_PHOSPHOLIPID_REACTOME | NA",579,603
+"edfig2c","loadings | NA | MG_SIG_WNT_REACTOME | NA",580,577
+"edfig2c","loadings | NA | MITOCARTA_PROLINE_METABOLISM | NA",581,582
+"edfig2c","loadings | NA | TANG_FERROPTOSIS | NA",582,583
+"edfig2c","loadings | NA | METABRIC_MB1_BICLUSTER_GROUP2 | NA",583,584
+"edfig2c","loadings | NA | MITOCARTA_SIDEROFLEXINS | NA",584,585
+"edfig2c","loadings | NA | GS_METAB_FATTY_ACID | NA",585,586
+"edfig2c","loadings | NA | GS_METAB_SUGAR | NA",586,587
+"edfig2c","loadings | NA | METAB_NUCLEOTIDE_SALVAGE_REACTOME | NA",587,588
+"edfig2c","loadings | NA | TFT_HMGA2_GRAY_AP_TEB | NA",588,589
+"edfig2c","loadings | NA | POMMIER_MASC_DOWN | NA",589,590
+"edfig2c","loadings | NA | METAB_CHOLESTEROL_HALLMARK | NA",590,602
+"edfig2c","loadings | NA | MG_MEC_C15_HENRY | NA",592,597
+"edfig2c","loadings | NA | MG_MNEC_C15_HENRY | NA",593,598
+"edfig2c","loadings | NA | MG_HS_C2_GARCIASOLA | NA",594,578
+"edfig2c","loadings | NA | GS_METAB_OTHER | NA",595,594
+"edfig2c","loadings | NA | MITOCARTA_BIOTIN_UTILIZING_PROTEINS | NA",596,595
+"edfig2c","loadings | NA | MG_LUMINAL_BALANCER_GIRADDI | NA",597,593
+"edfig2c","loadings | NA | MG_MNEC_C13_HENRY | NA",598,604
+"edfig2c","loadings | NA | MG_SIG_JAKSTAT_KEGG | NA",602,592
+"edfig2c","loadings | NA | MG_CLUSTER_VI_PAL2017 | NA",603,555
+"edfig2c","loadings | NA | TANG_APOPTOSIS | NA",604,607
+"edfig2c","loadings | NA | MG_CLUSTER_II_PAL2017 | NA",605,608
+"edfig2c","loadings | NA | MG_MEC_C4_HENRY | NA",606,612
+"edfig2c","loadings | NA | MG_CLUSTER_4_SCHEELE | NA",607,609
+"edfig2c","loadings | NA | MITOCARTA_SLC25A_FAMILY | NA",608,610
+"edfig2c","loadings | NA | MG_CLUSTER_I_PAL2017 | NA",609,613
+"edfig2c","loadings | NA | MITOCARTA_CHOLESTEROL_BILE_ACID_STEROID_SYNTHESIS | NA",610,569
+"edfig2c","loadings | NA | MG_MASC_CD1DPOS_HENRY | NA",611,632
+"edfig2c","loadings | NA | MG_ALV_C0_GARCIASOLA | NA",612,605
+"edfig2c","loadings | NA | GS_METAB_GLUTATHIONE | NA",613,616
+"edfig2c","loadings | NA | TFT_JUN_GRAY_BA_DUCT | NA",614,615
+"edfig2c","loadings | NA | MG_LP_OPEN_CHUNG_ATAC | NA",615,614
+"edfig2c","loadings | NA | MG_FETAL_LP_LIKE_OPEN_CHUNG_ATAC | NA",616,606
+"edfig2c","loadings | NA | MG_BASALPRO_SAEKI | NA",619,611
+"edfig2c","loadings | NA | TFT_FOSB_GRAY_BA_DUCT | NA",620,621
+"edfig2c","loadings | NA | POMMIER_MASC_UP | NA",621,622
+"edfig2c","loadings | NA | TFT_OSR1_GRAY_BA_HE | NA",622,624
+"edfig2c","loadings | NA | TFT_OSR1_GRAY_AP_DUCT | NA",623,625
+"edfig2c","loadings | NA | GS_METAB_REACTIVE_OXYGEN | NA",624,626
+"edfig2c","loadings | NA | GS_METAB_COFACTOR | NA",625,627
+"edfig2c","loadings | NA | APOP_INTRINSIC_REACTOME | NA",626,631
+"edfig2c","loadings | NA | TFT_EGR2_GRAY_AP_DUCT | NA",627,629
+"edfig2c","loadings | NA | CDC_PROSURVIVAL_APOPTOSIS | NA",628,620
+"edfig2c","loadings | NA | TFT_HIC1_GRAY_BA_DUCT | NA",629,630
+"edfig2c","loadings | NA | TFT_OSR1_GRAY_BA_DUCT | NA",630,633
+"edfig2c","loadings | NA | MG_STEM_GARCIASOLA | NA",631,628
+"edfig2c","loadings | NA | TFT_E2F7_GRAY_HS_TEB | NA",632,635
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_BA_DUCT | NA",633,634
+"edfig2c","loadings | NA | MYC_SPECIFIC_MITO_AND_CDC_PRODEATH_APOPTOSIS | NA",634,636
+"edfig2c","loadings | NA | TFT_AEBP1_GRAY_BA_DUCT | NA",635,637
+"edfig2c","loadings | NA | TFT_KLF9_GRAY_BA_HE | NA",636,639
+"edfig2c","loadings | NA | GS_METAB_COA | NA",637,640
+"edfig2c","loadings | NA | TFT_E2F1_GRAY_HS_TEB | NA",638,641
+"edfig2c","loadings | NA | MITOCARTA_ABC_TRANSPORTERS | NA",639,642
+"edfig2c","loadings | NA | TFT_ATOH8_GRAY_BA_DUCT | NA",640,643
+"edfig2c","loadings | NA | TFT_JUN_GRAY_AP_DUCT | NA",641,644
+"edfig2c","loadings | NA | TFT_MKX_GRAY_AP_DUCT | NA",642,645
+"edfig2c","loadings | NA | MG_LUMINAL_HORMSENSINT_GARCIASOLA | NA",643,623
+"edfig2c","loadings | NA | TFT_FOSB_GRAY_AP_DUCT | NA",644,646
+"edfig2c","loadings | NA | TFT_FOXF1_GRAY_BA_DUCT | NA",645,647
+"edfig2c","loadings | NA | TFT_OSR2_GRAY_HS_DUCT | NA",646,648
+"edfig2c","loadings | NA | MG_HS_C5_GARCIASOLA | NA",647,662
+"edfig2c","loadings | NA | MG_SIG_NOTCH_KEGG | NA",648,619
+"edfig2c","loadings | NA | MG_ALV_C10_GARCIASOLA | NA",650,661
+"edfig2c","loadings | NA | TFT_FOXS1_GRAY_BA_DUCT | NA",651,650
+"edfig2c","loadings | NA | TFT_JUN_GRAY_BA_HE | NA",652,651
+"edfig2c","loadings | NA | MG_BASAL_CLOSED_CHUNG_ATAC | NA",653,665
+"edfig2c","loadings | NA | TFT_TBX18_GRAY_HS_DUCT | NA",655,653
+"edfig2c","loadings | NA | MG_SIG_PI3K_AKT_HALLMARK | NA",658,682
+"edfig2c","loadings | NA | GS_METAB_MEVALONATE | NA",659,660
+"edfig2c","loadings | NA | MG_HOR_SAEKI_GSVA | NA",660,652
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_AP_GRAY_UP | NA",661,659
+"edfig2c","loadings | NA | TFT_PRRX1_GRAY_AP_DUCT | NA",662,663
+"edfig2c","loadings | NA | MITOCARTA_XENOBIOTIC_METABOLISM | NA",663,664
+"edfig2c","loadings | NA | MG_MEC_C11_HENRY | NA",664,672
+"edfig2c","loadings | NA | METAB_GLN_GLU_REACTOME | NA",665,666
+"edfig2c","loadings | NA | GS_METAB_MEMBRANE_LIPID | NA",666,667
+"edfig2c","loadings | NA | GS_METAB_CYSTEINE | NA",667,669
+"edfig2c","loadings | NA | MITOCARTA_SULFUR_METABOLISM | NA",669,670
+"edfig2c","loadings | NA | TFT_MYC_GRAY_BA_HE | NA",670,674
+"edfig2c","loadings | NA | MG_SIG_RANKL_BIOCARTA | NA",671,673
+"edfig2c","loadings | NA | TFT_ATF3_GRAY_BA_HE | NA",672,675
+"edfig2c","loadings | NA | MG_SIG_STAT3_HALLMARK | NA",673,677
+"edfig2c","loadings | NA | TFT_SNAI1_GRAY_AP_DUCT | NA",674,679
+"edfig2c","loadings | NA | APOP_EXTRINSIC_REACTOME | NA",675,680
+"edfig2c","loadings | NA | TFT_CSRNP1_GRAY_AP_HE | NA",676,681
+"edfig2c","loadings | NA | GS_METAB_TRYPTOPHAN | NA",677,683
+"edfig2c","loadings | NA | MG_BASAL_PAL2017 | NA",678,691
+"edfig2c","loadings | NA | MG_SIG_IGF1_REACTOME | NA",679,685
+"edfig2c","loadings | NA | MG_SIG_WNT_HALLMARK | NA",680,655
+"edfig2c","loadings | NA | MG_LP_PAL2017_CIII | NA",681,687
+"edfig2c","loadings | NA | TFT_AEBP1_GRAY_HS_TEB | NA",682,688
+"edfig2c","loadings | NA | MYC_MITO_AND_HALLMARK_APOPTOSIS | NA",683,689
+"edfig2c","loadings | NA | MITOCARTA_NUCLEOTIDE_IMPORT | NA",684,690
+"edfig2c","loadings | NA | MG_HEVSLE_BA_GRAY_UP | NA",685,676
+"edfig2c","loadings | NA | MG_MEC_C10_HENRY | NA",686,684
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_BA_GRAY_DN | NA",687,686
+"edfig2c","loadings | NA | MG_CLUSTER_3_SCHEELE | NA",688,658
+"edfig2c","loadings | NA | MG_BASAL_CD61POS_HENRY | NA",689,703
+"edfig2c","loadings | NA | TFT_JUNB_GRAY_BA_HE | NA",690,692
+"edfig2c","loadings | NA | TFT_SNAI1_GRAY_BA_HE | NA",691,693
+"edfig2c","loadings | NA | MG_BASAL_GRAY | NA",692,697
+"edfig2c","loadings | NA | GS_METAB_CARBOHYDRATE_STORAGE | NA",693,694
+"edfig2c","loadings | NA | TFT_CSRNP1_GRAY_BA_HE | NA",694,696
+"edfig2c","loadings | NA | METAB_GLYCEROPHOSPHOLIPID_KEGG | NA",695,698
+"edfig2c","loadings | NA | POMMIER_ML_DOWN | NA",696,699
+"edfig2c","loadings | NA | METAB_CHOLESTEROL_WP | NA",697,700
+"edfig2c","loadings | NA | MG_LUMINAL_PROGENITOR_GARCIASOLA | NA",698,695
+"edfig2c","loadings | NA | MG_HS_C0_GARCIASOLA | NA",699,671
+"edfig2c","loadings | NA | MITOCARTA_MTDNA_ENCODED | NA",700,701
+"edfig2c","loadings | NA | MITOCARTA_OXPHOS_MT | NA",701,702
+"edfig2c","loadings | NA | MITOCARTA_GABA_METABOLISM | NA",702,638
+"edfig2c","loadings | NA | METAB_ARG_PRO_KEGG | NA",703,678
+"edfig2c","loadings | NA | TFT_ARNTL2_GRAY_HS_TEB | NA",704,705
+"edfig2c","loadings | NA | TFT_ELK3_GRAY_HS_TEB | NA",705,706
+"edfig2c","loadings | NA | TANG_AUTOPHAGY_DEPENDENT_CELL_DEATH | NA",706,707
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_BA_HE | NA",707,709
+"edfig2c","loadings | NA | TFT_FOSL2_GRAY_BA_HE | NA",709,710
+"edfig2c","loadings | NA | TFT_ATOH8_GRAY_HS_DUCT | NA",710,711
+"edfig2c","loadings | NA | TFT_MKX_GRAY_HS_DUCT | NA",711,712
+"edfig2c","loadings | NA | TANG_LYSOSOME_DEPENDENT_CELL_DEATH | NA",712,715
+"edfig2c","loadings | NA | TFT_FOS_GRAY_BA_HE | NA",714,716
+"edfig2c","loadings | NA | MITOCARTA_CALCIUM_CYCLE | NA",715,718
+"edfig2c","loadings | NA | MG_SIG_STAT5_HALLMARK | NA",716,704
+"edfig2c","loadings | NA | APOP_EXECUTION_REACTOME | NA",717,720
+"edfig2c","loadings | NA | MITOCARTA_GLYOXYLATE_METABOLISM | NA",718,721
+"edfig2c","loadings | NA | MG_LUMINAL_PAL2017_CII | NA",719,714
+"edfig2c","loadings | NA | MG_BASAL_MYOEPITHELIAL_GARCIASOLA | NA",720,722
+"edfig2c","loadings | NA | MG_LUMINAL_PAL2017 | NA",721,717
+"edfig2c","loadings | NA | MYC_ELLWOOD_MYC_TARGETS_UP | NA",722,723
+"edfig2c","loadings | NA | MG_BASAL_SAEKI | NA",723,728
+"edfig2c","loadings | NA | MG_HS_C4_GARCIASOLA | NA",728,719
+"edfig2c","loadings | NA | TFT_OSR1_GRAY_HS_DUCT | NA",731,733
+"edfig2c","loadings | NA | MG_SIG_RANKL_WP | NA",732,734
+"edfig2c","loadings | NA | MG_SIG_HH_GLI_PID | NA",733,735
+"edfig2c","loadings | NA | MG_INMUNO_GARCIASOLA | NA",734,741
+"edfig2c","loadings | NA | MG_BASAL_OPEN_CHUNG_ATAC | NA",735,737
+"edfig2c","loadings | NA | TFT_FOXS1_GRAY_HS_DUCT | NA",737,738
+"edfig2c","loadings | NA | MG_MATRIX_GIRADDI | NA",738,740
+"edfig2c","loadings | NA | TFT_NR4A3_GRAY_AP_HE | NA",739,743
+"edfig2c","loadings | NA | PROLIF_MITOTIC_SPINDLE_HALLMARK | NA",740,744
+"edfig2c","loadings | NA | APOP_BH3_REACTOME | NA",741,745
+"edfig2c","loadings | NA | MG_MEC_C9_HENRY | NA",742,749
+"edfig2c","loadings | NA | MG_ML_OPEN_CHUNG_ATAC | NA",743,759
+"edfig2c","loadings | NA | MG_LUMINAL_HORMSENSDIF_GARCIASOLA | NA",744,742
+"edfig2c","loadings | NA | APOP_WP | NA",745,731
+"edfig2c","loadings | NA | TFT_JUNB_GRAY_AP_HE | NA",746,748
+"edfig2c","loadings | NA | MG_MNEC_C5_HENRY | NA",747,739
+"edfig2c","loadings | NA | METABRIC_MB1_METAB_GROUP2 | NA",748,751
+"edfig2c","loadings | NA | GS_METAB_DETOX | NA",749,750
+"edfig2c","loadings | NA | TFT_JUN_GRAY_AP_HE | NA",750,752
+"edfig2c","loadings | NA | TFT_FOS_GRAY_AP_DUCT | NA",751,753
+"edfig2c","loadings | NA | TFT_FOXC2_GRAY_HS_DUCT | NA",752,754
+"edfig2c","loadings | NA | MG_AP_GRAY | NA",753,746
+"edfig2c","loadings | NA | MG_LUMINAL_CD133NEG_HENRY | NA",754,732
+"edfig2c","loadings | NA | MG_BMYO_CONSENSUS | NA",755,763
+"edfig2c","loadings | NA | MG_MEC_C2_HENRY | NA",757,747
+"edfig2c","loadings | NA | TFT_SNAI1_GRAY_AP_HE | NA",758,755
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_AP_GRAY_DN | NA",759,773
+"edfig2c","loadings | NA | GS_METAB_GLUTAMATE | NA",760,757
+"edfig2c","loadings | NA | TANG_IMMUNOGENIC_CELL_DEATH | NA",761,758
+"edfig2c","loadings | NA | GS_METAB_ABC_TRANSPORTER | NA",762,761
+"edfig2c","loadings | NA | MYC_SPECIFIC_MITO_AND_MITOCARTA_APOPTOSIS_PRO | NA",763,762
+"edfig2c","loadings | NA | MG_MNEC_C8_HENRY | NA",764,765
+"edfig2c","loadings | NA | MG_MNEC_C4_HENRY | NA",765,760
+"edfig2c","loadings | NA | METAB_FOLATE_WP | NA",766,778
+"edfig2c","loadings | NA | TANG_ALKALIPTOSIS | NA",767,766
+"edfig2c","loadings | NA | MG_SIG_SMAD23_PID | NA",769,770
+"edfig2c","loadings | NA | GS_METAB_SULFATE | NA",770,772
+"edfig2c","loadings | NA | MG_FETAL_BA_LIKE_OPEN_CHUNG_ATAC | NA",772,764
+"edfig2c","loadings | NA | MITOCARTA_GLUTAMATE_METABOLISM | NA",773,774
+"edfig2c","loadings | NA | POMMIER_LP_DOWN | NA",774,776
+"edfig2c","loadings | NA | MG_CLUSTER6_OPEN_CHUNG_ATAC | NA",775,779
+"edfig2c","loadings | NA | MG_ALV_C7_GARCIASOLA | NA",776,790
+"edfig2c","loadings | NA | MG_ALV_C5_GARCIASOLA | NA",777,767
+"edfig2c","loadings | NA | MG_CLUSTER_V_PAL2017 | NA",778,785
+"edfig2c","loadings | NA | MG_SIG_NOTCH_HALLMARK | NA",779,782
+"edfig2c","loadings | NA | TFT_PRRX2_GRAY_HS_DUCT | NA",780,783
+"edfig2c","loadings | NA | MG_BASAL_BASAL_GARCIASOLA | NA",781,786
+"edfig2c","loadings | NA | MG_LALV_SAEKI | NA",782,777
+"edfig2c","loadings | NA | TFT_FOSB_GRAY_AP_HE | NA",783,784
+"edfig2c","loadings | NA | MG_MNEC_C11_HENRY | NA",784,789
+"edfig2c","loadings | NA | GS_METAB_SPHINGOSINE | NA",785,787
+"edfig2c","loadings | NA | MG_MEC_C13_HENRY | NA",786,792
+"edfig2c","loadings | NA | MG_CLUSTER_5_SCHEELE | NA",787,781
+"edfig2c","loadings | NA | MG_CLUSTER_1_SCHEELE | NA",789,802
+"edfig2c","loadings | NA | MG_BASAL_GIRADDI | NA",790,780
+"edfig2c","loadings | NA | MG_LUMINAL_CD61POS_HENRY | NA",792,794
+"edfig2c","loadings | NA | MG_ALV_C9_GARCIASOLA | NA",793,769
+"edfig2c","loadings | NA | TANG_PYROPTOSIS | NA",794,793
+"edfig2c","loadings | NA | MG_CLUSTER_III_PAL2017 | NA",795,839
+"edfig2c","loadings | NA | MG_MNEC_C7_HENRY | NA",796,795
+"edfig2c","loadings | NA | MG_HS_C3_GARCIASOLA | NA",797,775
+"edfig2c","loadings | NA | TFT_GRHL3_GRAY_HS_TEB | NA",798,796
+"edfig2c","loadings | NA | MG_MEC_C8_HENRY | NA",799,804
+"edfig2c","loadings | NA | METABRIC_MB2_METAB_GROUP2 | NA",800,798
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_HS_GRAY_DN | NA",802,806
+"edfig2c","loadings | NA | MG_IMMUNE_GIRADDI | NA",803,800
+"edfig2c","loadings | NA | MG_SIG_TGFB_KEGG | NA",804,805
+"edfig2c","loadings | NA | GS_METAB_NEUROTRANSMITTER | NA",805,808
+"edfig2c","loadings | NA | MG_FMASC_5B_GIRADDI | NA",806,803
+"edfig2c","loadings | NA | MG_LUMINAL_PAL2017_CI | NA",807,811
+"edfig2c","loadings | NA | MITOCARTA_MOLYBDENUM_COFACTOR_SYNTHESIS_AND_PROTEINS | NA",808,810
+"edfig2c","loadings | NA | MG_BASAL_SAEKI_GSVA | NA",809,818
+"edfig2c","loadings | NA | MG_BASAL_PAL2017_CVI | NA",810,812
+"edfig2c","loadings | NA | APOP_HALLMARK | NA",811,799
+"edfig2c","loadings | NA | MG_ALV_C4_GARCIASOLA | NA",812,809
+"edfig2c","loadings | NA | MG_ALV_C6_GARCIASOLA | NA",814,819
+"edfig2c","loadings | NA | TFT_HMGA2_GRAY_HS_TEB | NA",815,816
+"edfig2c","loadings | NA | MG_MEC_C6_HENRY | NA",816,815
+"edfig2c","loadings | NA | CDC_PRODEATH_APOPTOSIS | NA",817,797
+"edfig2c","loadings | NA | MG_CLUSTER_9_SCHEELE | NA",818,821
+"edfig2c","loadings | NA | TANG_DISULFIDPTOSIS | NA",819,817
+"edfig2c","loadings | NA | MG_SIG_ER_HALLMARK_LATE | NA",820,830
+"edfig2c","loadings | NA | MG_MEC_C5_HENRY | NA",821,826
+"edfig2c","loadings | NA | MG_MNEC_C12_HENRY | NA",823,824
+"edfig2c","loadings | NA | GS_METAB_STEROID | NA",824,823
+"edfig2c","loadings | NA | MG_MEC_C14_HENRY | NA",825,827
+"edfig2c","loadings | NA | MG_HS_C9_GARCIASOLA | NA",826,820
+"edfig2c","loadings | NA | MG_SIG_TGFB_REACTOME | NA",827,829
+"edfig2c","loadings | NA | TFT_FOS_GRAY_AP_HE | NA",828,831
+"edfig2c","loadings | NA | MG_ALV_C2_GARCIASOLA | NA",829,832
+"edfig2c","loadings | NA | TFT_NPAS2_GRAY_HS_TEB | NA",830,834
+"edfig2c","loadings | NA | TFT_ESRRA_GRAY_HS_HE | NA",831,837
+"edfig2c","loadings | NA | MYC_MITO_AND_MITOCARTA_APOPTOSIS_PRO | NA",832,836
+"edfig2c","loadings | NA | TANG_ENTOTIC_CELL_DEATH | NA",833,838
+"edfig2c","loadings | NA | MG_MNEC_C9_HENRY | NA",834,840
+"edfig2c","loadings | NA | TANG_NETOTIC_CELL_DEATH | NA",835,842
+"edfig2c","loadings | NA | MG_CLUSTER_6_SCHEELE | NA",836,825
+"edfig2c","loadings | NA | GS_METAB_SMALL_MOLECULE_TRANSPORT | NA",837,844
+"edfig2c","loadings | NA | TFT_GRHL3_GRAY_HS_HE | NA",838,845
+"edfig2c","loadings | NA | MG_MEC_C3_HENRY | NA",839,843
+"edfig2c","loadings | NA | GS_METAB_HEPARIN_SULFATE | NA",840,846
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_AP_HE | NA",841,847
+"edfig2c","loadings | NA | MG_LUMINAL_GIRADDI | NA",842,850
+"edfig2c","loadings | NA | MG_SIG_FGF_PID | NA",843,848
+"edfig2c","loadings | NA | MG_MMPR_6B_GIRADDI | NA",844,851
+"edfig2c","loadings | NA | MG_MEC_C7_HENRY | NA",845,828
+"edfig2c","loadings | NA | MG_LP_CLOSED_CHUNG_ATAC | NA",846,835
+"edfig2c","loadings | NA | MG_MNEC_C2_HENRY | NA",847,869
+"edfig2c","loadings | NA | MG_MNEC_C6_HENRY | NA",848,849
+"edfig2c","loadings | NA | MG_TEB_VS_DUCTAL_HS_GRAY_UP | NA",849,852
+"edfig2c","loadings | NA | GS_METAB_CREATINE | NA",850,853
+"edfig2c","loadings | NA | MG_SIG_ERBB1_PID | NA",851,814
+"edfig2c","loadings | NA | MG_LUMINAL_CD133POS_HENRY | NA",852,856
+"edfig2c","loadings | NA | TFT_MYC_GRAY_HS_TEB | NA",853,855
+"edfig2c","loadings | NA | MG_HS_C7_GARCIASOLA | NA",855,861
+"edfig2c","loadings | NA | MG_MMPR_GIRADDI | NA",856,857
+"edfig2c","loadings | NA | APOP_KEGG | NA",857,841
+"edfig2c","loadings | NA | APOP_MODULATION_WP | NA",859,807
+"edfig2c","loadings | NA | MG_FETAL_CLOSED_CHUNG_ATAC | NA",860,859
+"edfig2c","loadings | NA | MG_CLUSTER_2_SCHEELE | NA",861,833
+"edfig2c","loadings | NA | GS_METAB_SPHINGOLIPID | NA",862,860
+"edfig2c","loadings | NA | MG_LHS_CONSENSUS | NA",863,864
+"edfig2c","loadings | NA | MG_ML_CLOSED_CHUNG_ATAC | NA",864,863
+"edfig2c","loadings | NA | MG_SIG_PRL_WP | NA",868,895
+"edfig2c","loadings | NA | TFT_TFCP2L1_GRAY_HS_HE | NA",869,868
+"edfig2c","loadings | NA | MG_SIG_ER_HALLMARK_EARLY | NA",870,880
+"edfig2c","loadings | NA | MITOCARTA_CARNITINE_SHUTTLE | NA",871,870
+"edfig2c","loadings | NA | MITOCARTA_CARNITINE_SYNTHESIS_AND_TRANSPORT | NA",872,871
+"edfig2c","loadings | NA | TFT_KLF4_GRAY_HS_HE | NA",874,872
+"edfig2c","loadings | NA | MG_SIG_EGFR_REACTOME | NA",875,874
+"edfig2c","loadings | NA | TFT_FOXQ1_GRAY_HS_HE | NA",878,879
+"edfig2c","loadings | NA | MITOCARTA_CALCIUM_UNIPORTER | NA",879,878
+"edfig2c","loadings | NA | TFT_ELF3_GRAY_HS_HE | NA",880,883
+"edfig2c","loadings | NA | TFT_MYC_GRAY_AP_HE | NA",881,882
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_HS_DUCT | NA",882,881
+"edfig2c","loadings | NA | MG_BASAL_CD61NEG_HENRY | NA",883,885
+"edfig2c","loadings | NA | APOP_APOPTOSOME_REACTOME | NA",885,886
+"edfig2c","loadings | NA | MG_FETAL_OPEN_CHUNG_ATAC | NA",886,875
+"edfig2c","loadings | NA | TFT_FOXA1_GRAY_HS_HE | NA",887,888
+"edfig2c","loadings | NA | MG_MNEC_C3_HENRY | NA",888,905
+"edfig2c","loadings | NA | MG_HEVSLE_AP_GRAY_UP | NA",889,896
+"edfig2c","loadings | NA | GS_METAB_VITAMIN_A | NA",890,889
+"edfig2c","loadings | NA | GS_METAB_OTHER_TRANSPORT | NA",891,890
+"edfig2c","loadings | NA | TFT_ELF3_GRAY_AP_HE | NA",892,891
+"edfig2c","loadings | NA | GS_METAB_INOSITOL_PHOSPHATE | NA",893,892
+"edfig2c","loadings | NA | MG_MNEC_C1_HENRY | NA",894,887
+"edfig2c","loadings | NA | MITOCARTA_EF_HAND_PROTEINS | NA",895,893
+"edfig2c","loadings | NA | TFT_GRHL2_GRAY_HS_HE | NA",896,894
+"edfig2c","loadings | NA | APOP_SMAC_XIAP_REACTOME | NA",897,862
+"edfig2c","loadings | NA | TFT_NFIL3_GRAY_AP_HE | NA",898,897
+"edfig2c","loadings | NA | TFT_ESR1_GRAY_HS_HE | NA",900,898
+"edfig2c","loadings | NA | MG_HS_GRAY | NA",901,903
+"edfig2c","loadings | NA | MITOCARTA_APOPTOSIS_ANTI | NA",902,901
+"edfig2c","loadings | NA | MG_MIXED_PAL2017_CV | NA",903,904
+"edfig2c","loadings | NA | MG_SIG_WNT_KEGG | NA",904,902
+"edfig2c","loadings | NA | MG_MEC_C1_HENRY | NA",905,913
+"edfig2c","loadings | NA | MG_HEVSLE_HS_GRAY_UP | NA",906,900
+"edfig2c","loadings | NA | MG_SIG_EGF_WP | NA",907,910
+"edfig2c","loadings | NA | MG_ALV_C8_GARCIASOLA | NA",908,906
+"edfig2c","loadings | NA | MG_SIG_ERBB_KEGG | NA",909,908
+"edfig2c","loadings | NA | MG_SIG_PRL_PID | NA",910,907
+"edfig2c","loadings | NA | TFT_KLF5_GRAY_HS_HE | NA",911,909
+"edfig2c","loadings | NA | TANG_NECROPTOSIS | NA",912,911
+"edfig2c","loadings | NA | MG_LHOR_SAEKI | NA",913,912
+"edfig2f","Immune response",2,25
+"edfig2f","Creatine metabolism",3,2
+"edfig2f","Pyruvate metabolism",4,3
+"edfig2f","SAM",5,4
+"edfig2f","Biotin utilizing proteins",6,5
+"edfig2f","Chaperones",7,6
+"edfig2f","Intramitochondrial membrane interactions",8,7
+"edfig2f","Glycine metabolism",9,8
+"edfig2f","Branched-chain amino acid dehydrogenase complex",10,9
+"edfig2f","Serine metabolism",11,10
+"edfig2f","Kynurenine metabolism",12,11
+"edfig2f","CIII subunits",13,12
+"edfig2f","Transcription",14,13
+"edfig2f","MIA40",15,14
+"edfig2f","Type II fatty acid synthesis",16,15
+"edfig2f","mt-tRNA synthetases",19,16
+"edfig2f","Complex III",20,19
+"edfig2f","Preprotein cleavage",21,20
+"edfig2f","Translation factors",22,21
+"edfig2f","mt-tRNA modifications",23,22
+"edfig2f","Lipoate insertion",24,23
+"edfig2f","TCA-associated",25,24
+"edfig2f","Protein homeostasis",28,29
+"edfig2f","Mitochondrial ribosome",29,28
+"edfig2f","Translation",31,34
+"edfig2f","Protein import, sorting and homeostasis",32,31
+"edfig2f","Polycistronic mtRNA processing",34,35
+"edfig2f","OXPHOS subunits",35,36
+"edfig2f","Carbohydrate metabolism",36,37
+"edfig2f","Proline metabolism",37,38
+"edfig2f","Mitochondrial permeability transition pore",38,39
+"edfig2f","Nucleotide synthesis and processing",39,40
+"edfig2f","CI assembly factors",40,42
+"edfig2f","Tetrahydrobiopterin synthesis",41,43
+"edfig2f","CV assembly factors",42,44
+"edfig2f","TOM",43,32
+"edfig2f","OXPHOS",44,45
+"edfig2f","Glyoxylate metabolism",45,46
+"edfig2f","Mitochondrial central dogma",46,48
+"edfig2f","mtRNA metabolism",48,53
+"edfig2f","Vitamin metabolism",49,50
+"edfig2f","Malate-aspartate shuttle",50,49
+"edfig2f","Vitamin D metabolism",51,41
+"edfig2f","Choline and betaine metabolism",52,51
+"edfig2f","Branched-chain amino acid metabolism",53,54
+"edfig2f","Lysine metabolism",54,55
+"edfig2f","Protein import and sorting",55,52
+"edfig2f","CII subunits",58,59
+"edfig2f","CIV subunits",59,58
+"edfig2f","Mitochondrial ribosome assembly",66,76
+"edfig2f","mtRNA stability and decay",68,66
+"edfig2f","fMet processing",69,68
+"edfig2f","TIM23 presequence pathway",70,69
+"edfig2f","Electron carriers",71,70
+"edfig2f","Cristae formation",72,81
+"edfig2f","mtRNA granules",73,71
+"edfig2f","Complex II",74,72
+"edfig2f","Proteases",76,73
+"edfig2f","Complex IV",77,74
+"edfig2f","Sulfur metabolism",78,77
+"edfig2f","Fatty acid oxidation",79,78
+"edfig2f","Amino acid metabolism",81,79
+"edfig2f","mt-rRNA modifications",103,113
+"edfig2f","Signaling",106,108
+"edfig2f","Calcium cycle",107,106
+"edfig2f","Vitamin A metabolism",108,107
+"edfig2f","SLC25A family",110,111
+"edfig2f","mtDNA replication",111,114
+"edfig2f","Heme synthesis and processing",112,110
+"edfig2f","Coenzyme A metabolism",113,112
+"edfig2f","TIM22 carrier pathway",114,115
+"edfig2f","GABA metabolism",115,103
+"edfig2f","CIII assembly factors",116,117
+"edfig2f","ROS and glutathione metabolism",117,116
+"edfig2f","Catechol metabolism",123,124
+"edfig2f","Mitophagy",124,125
+"edfig2f","Cholesterol, bile acid, steroid synthesis",125,123
+"edfig2f","Apoptosis-PRO",132,135
+"edfig2f","Vitamin B2 metabolism",133,132
+"edfig2f","Glutamate metabolism",134,133
+"edfig2f","mt-mRNA modifications",135,134
+"edfig2g","Immune response",13,89
+"edfig2g","Kynurenine metabolism",14,13
+"edfig2g","Glyoxylate metabolism",15,14
+"edfig2g","Branched-chain amino acid metabolism",16,15
+"edfig2g","Itaconate metabolism",17,16
+"edfig2g","Iron homeostasis",19,17
+"edfig2g","Propanoate metabolism",20,19
+"edfig2g","Glutamate metabolism",21,20
+"edfig2g","Type II fatty acid synthesis",22,21
+"edfig2g","Sulfur metabolism",23,22
+"edfig2g","Ketone metabolism",24,23
+"edfig2g","Amino acid metabolism",25,24
+"edfig2g","ABC transporters",26,25
+"edfig2g","Biotin utilizing proteins",27,26
+"edfig2g","Carbohydrate metabolism",28,27
+"edfig2g","Proline metabolism",29,28
+"edfig2g","Lipid metabolism",30,29
+"edfig2g","Urea cycle",31,30
+"edfig2g","Choline and betaine metabolism",32,31
+"edfig2g","Apoptosis-PRO",33,48
+"edfig2g","Malate-aspartate shuttle",34,32
+"edfig2g","Vitamin A metabolism",35,33
+"edfig2g","Fusion",36,34
+"edfig2g","Apoptosis",37,38
+"edfig2g","Apoptosis-ANTI",38,35
+"edfig2g","Glycine cleavage system",39,36
+"edfig2g","Polycistronic mtRNA processing",40,37
+"edfig2g","Vitamin B12 metabolism",41,39
+"edfig2g","Glycine metabolism",42,40
+"edfig2g","Translation factors",43,41
+"edfig2g","CI assembly factors",44,42
+"edfig2g","Metabolism",45,43
+"edfig2g","Vitamin metabolism",46,44
+"edfig2g","Lysine metabolism",47,45
+"edfig2g","Coenzyme Q metabolism",48,46
+"edfig2g","CII subunits",49,47
+"edfig2g","SLC25A family",50,49
+"edfig2g","mtRNA granules",51,50
+"edfig2g","Complex II",52,51
+"edfig2g","Proteases",56,63
+"edfig2g","Cardiolipin synthesis",57,56
+"edfig2g","Nucleotide metabolism",58,57
+"edfig2g","Electron carriers",59,58
+"edfig2g","CIV assembly factors",60,59
+"edfig2g","Autophagy",62,60
+"edfig2g","Cholesterol, bile acid, steroid synthesis",63,65
+"edfig2g","fMet processing",64,62
+"edfig2g","Mitochondrial ribosome assembly",65,52
+"edfig2g","TIM22 carrier pathway",66,64
+"edfig2g","Mitochondrial dynamics and surveillance",67,73
+"edfig2g","Fe-S-containing proteins",69,66
+"edfig2g","Nucleotide synthesis and processing",70,69
+"edfig2g","Serine metabolism",71,70
+"edfig2g","Fission",72,71
+"edfig2g","Preprotein cleavage",73,72
+"edfig2g","mt-tRNA synthetases",78,79
+"edfig2g","Heme synthesis and processing",79,82
+"edfig2g","mtRNA metabolism",82,78
+"edfig2g","Mitochondrial central dogma",83,84
+"edfig2g","Sideroflexins",84,85
+"edfig2g","Translation",85,83
+"edfig2g","Mitochondrial permeability transition pore",89,91
+"edfig2g","Eicosanoid metabolism",91,92
+"edfig2g","CV assembly factors",92,93
+"edfig2g","mt-rRNA modifications",93,67
+"edfig2g","Signaling",97,99
+"edfig2g","EF hand proteins",99,97
+"edfig2g","mtDNA stability and decay",101,102
+"edfig2g","Detoxification",102,101
+"edfig2g","Coenzyme A metabolism",104,107
+"edfig2g","MICOS complex",105,104
+"edfig2g","TOM",106,114
+"edfig2g","cAMP-PKA signaling",107,105
+"edfig2g","Trafficking",108,106
+"edfig2g","Cristae formation",110,119
+"edfig2g","Import motor",111,108
+"edfig2g","Protein import, sorting and homeostasis",112,110
+"edfig2g","mtDNA nucleoid",113,111
+"edfig2g","Organelle contact sites",114,112
+"edfig2g","Intramitochondrial membrane interactions",115,113
+"edfig2g","Calcium homeostasis",116,115
+"edfig2g","Calcium uniporter",118,116
+"edfig2g","Complex V",119,120
+"edfig2g","SAM",120,118
+"edfig2g","CV subunits",121,122
+"edfig2g","Heme-containing proteins",122,121
+"edfig2g","OXPHOS",124,126
+"edfig2g","Tetrahydrobiopterin synthesis",125,124
+"edfig2g","TIM23 presequence pathway",126,127
+"edfig2g","NAD biosynthesis and metabolism",127,128
+"edfig2g","Cytochromes",128,129
+"edfig2g","ROS and glutathione metabolism",129,125
+"edfig2g","Selenoproteins",142,143
+"edfig2g","Vitamin D metabolism",143,142

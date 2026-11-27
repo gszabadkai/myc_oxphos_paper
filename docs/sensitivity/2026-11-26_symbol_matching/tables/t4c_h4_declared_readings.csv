@@ -1,0 +1,9 @@
+test,predicted,passes_published,passes_harmonised
+F1-a  meta three-way MYC:OXPHOS:BUFFER_c,"NEGATIVE, CI excludes 0",FALSE,FALSE
+F1-b  same sign in the primary cohort,negative in GSE194040,TRUE,TRUE
+F1-c  meta two-way MYC:OXPHOS at mean buffering,"POSITIVE, CI excludes 0",FALSE,FALSE
+F1-d  specificity: NOT the assembly factors,"null / weaker, qualifying cohorts",TRUE,TRUE
+F1-e  A2 sensitivity agrees (int3 scoring),same sign as F1-a,TRUE,TRUE
+F1-f  secondary STATE level4 vs level3,"level 3 higher pCR, i.e. NEGATIVE coefficient",FALSE,FALSE
+"F1-g  INFORMATIVE FAILURE (plan section 2, criterion 4)","OXPHOS slope at MYC=+1SD NEGATIVE, CI excl 0, WHILE three-way null",FALSE,FALSE
+"F1-h  composite coheres with its limbs (6.3, reporting)",not: composite fires while BOTH limbs are null,TRUE,TRUE

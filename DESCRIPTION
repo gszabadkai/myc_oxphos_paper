@@ -1,0 +1,39 @@
+Type: project
+Title: Analysis code for the MYC and mitochondrial respiration paper
+Description: The packages the code here calls directly: the analysis (R/, R/helpers/,
+    scripts/, run_all.R, data/fetch_external.R) and the comparison tooling (gate/). renv
+    records them with their recursive dependencies in renv.lock (snapshot type "explicit").
+    survRM2 is optional: R/x41_metabric_ladder.R, which runs only with METABRIC access,
+    uses it when it is installed; renv ignores it (renv/settings.json).
+Depends:
+    R (>= 4.6.0)
+Imports:
+    AnnotationDbi,
+    car,
+    data.table,
+    decoupleR,
+    DESeq2,
+    digest,
+    dplyr,
+    fgsea,
+    ggbeeswarm,
+    ggplot2,
+    ggpubr,
+    GSVA,
+    here,
+    IHW,
+    magick,
+    matrixStats,
+    org.Mm.eg.db,
+    patchwork,
+    purrr,
+    readr,
+    readxl,
+    scales,
+    splitstackshape,
+    SummarizedExperiment,
+    survival,
+    tibble,
+    tidyr
+Suggests:
+    survRM2

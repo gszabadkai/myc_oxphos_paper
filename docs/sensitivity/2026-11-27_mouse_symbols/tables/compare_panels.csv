@@ -1,0 +1,21 @@
+"panel","control_vs_reference_final","extended_vs_shipped","pixels_differing","fraction"
+"edfig1a","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig1b","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig1c","identical (bytes, dates aside)","differs",54783,0.04402
+"edfig2b","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig2c","identical (bytes, dates aside)","differs",20344,0.01809
+"edfig2d","identical (bytes, dates aside)","differs",28417,0.061
+"edfig2e","identical (bytes, dates aside)","differs",51023,0.05761
+"edfig2f","identical (bytes, dates aside)","differs",56422,0.05288
+"edfig2g","identical (bytes, dates aside)","differs",111571,0.1046
+"edfig3a","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig3b","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig3c","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"edfig5d","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"fig1b_ii","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"fig1d","identical (bytes, dates aside)","differs",4189,0.005018
+"fig1e","identical (bytes, dates aside)","differs",2464,0.004141
+"fig1f","identical (bytes, dates aside)","differs",29703,0.03829
+"fig1g","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"fig1h","identical (bytes, dates aside)","identical (bytes, dates aside)",0,0
+"fig1i","identical (bytes, dates aside)","differs",10038,0.02318

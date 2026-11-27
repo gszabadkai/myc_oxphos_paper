@@ -1,0 +1,338 @@
+"panel","item","rule","shipped","extended","changes"
+"1e","Translation 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Translation 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","Transcription 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Transcription 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","Chaperones 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Chaperones 12W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Serine metabolism 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Serine metabolism 12W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Folate and 1-C metabolism 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Folate and 1-C metabolism 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","OXPHOS subunits 6W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","OXPHOS subunits 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","Mitochondrial dynamics and surveillance 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Mitochondrial dynamics and surveillance 12W","BH P < 0.05 filled",TRUE,FALSE,TRUE
+"1e","Fission 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Fission 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","Apoptosis 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Apoptosis 12W","BH P < 0.05 filled",FALSE,FALSE,FALSE
+"1e","Calcium homeostasis 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","Calcium homeostasis 12W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","SLC25A family 6W","BH P < 0.05 filled",TRUE,TRUE,FALSE
+"1e","SLC25A family 12W","BH P < 0.05 filled",TRUE,FALSE,TRUE
+"1f","TEB vs ductal neg","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","TEB vs ductal pos","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","Proliferation neg","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","Proliferation pos","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","OXPHOS subunits neg","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","OXPHOS subunits pos","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","Mitochondrial ribosome neg","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","Mitochondrial ribosome pos","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","OXPHOS assembly factors neg","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","OXPHOS assembly factors pos","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","TCA cycle neg","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","TCA cycle pos","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","Carnitine shuttle neg","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","Carnitine shuttle pos","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"1f","Fatty acid oxidation neg","outside 2.5-97.5 percentile filled",TRUE,TRUE,FALSE
+"1f","Fatty acid oxidation pos","outside 2.5-97.5 percentile filled",FALSE,FALSE,FALSE
+"ED2F","Glycine cleavage system (BH P 0.1178 -> 0.1141)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Immune response (BH P 0.0129 -> 0.0194)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Creatine metabolism (BH P 0.0222 -> 0.0210)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Pyruvate metabolism (BH P 0.0418 -> 0.0408)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","SAM (BH P 0.0158 -> 0.0179)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Biotin utilizing proteins (BH P 0.1321 -> 0.1290)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Chaperones (BH P 0.0387 -> 0.0387)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Intramitochondrial membrane interactions (BH P 0.0039 -> 0.0037)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Glycine metabolism (BH P 0.0884 -> 0.0897)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Branched-chain amino acid dehydrogenase complex (BH P 0.0836 -> 0.0828)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Serine metabolism (BH P 0.0158 -> 0.0179)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Kynurenine metabolism (BH P 0.1015 -> 0.1038)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CIII subunits (BH P 0.1321 -> 0.1290)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Transcription (BH P 0.0301 -> 0.0288)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","MIA40 (BH P 0.1586 -> 0.1571)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Type II fatty acid synthesis (BH P 0.0989 -> 0.0998)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CV subunits (BH P 0.1496 -> 0.1537)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Complex V (BH P 0.1447 -> 0.1512)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mt-tRNA synthetases (BH P 0.0644 -> 0.0630)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Complex III (BH P 0.1583 -> 0.1537)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Preprotein cleavage (BH P 0.1583 -> 0.1537)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Translation factors (BH P 0.0043 -> 0.0064)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","mt-tRNA modifications (BH P 0.0418 -> 0.0408)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Lipoate insertion (BH P 0.0836 -> 0.0828)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","TCA-associated (BH P 0.1178 -> 0.1118)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Itaconate metabolism (BH P 0.0656 -> 0.0647)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Heme-containing proteins (BH P 0.1254 -> 0.1220)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Protein homeostasis (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Mitochondrial ribosome (BH P 0.0945 -> 0.0957)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Fe-S cluster biosynthesis (BH P 0.0525 -> 0.0421)","padj6 < 0.05 starred",FALSE,TRUE,TRUE
+"ED2F","Translation (BH P 0.0418 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Protein import, sorting and homeostasis (BH P 0.0525 -> 0.0479)","padj6 < 0.05 starred",FALSE,TRUE,TRUE
+"ED2F","Cytochromes (BH P 0.0644 -> 0.0633)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Polycistronic mtRNA processing (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","OXPHOS subunits (BH P 0.2739 -> 0.2819)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Carbohydrate metabolism (BH P 0.0836 -> 0.0827)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Proline metabolism (BH P 0.2724 -> 0.2649)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Mitochondrial permeability transition pore (BH P 0.3110 -> 0.3077)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Nucleotide synthesis and processing (BH P 0.1488 -> 0.1499)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CI assembly factors (BH P 0.1162 -> 0.1105)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Tetrahydrobiopterin synthesis (BH P 0.2790 -> 0.2779)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CV assembly factors (BH P 0.0836 -> 0.0811)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","TOM (BH P 0.1586 -> 0.1049)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","OXPHOS (BH P 0.2724 -> 0.2819)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Glyoxylate metabolism (BH P 0.2687 -> 0.2674)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Mitochondrial central dogma (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Folate and 1-C metabolism (BH P 0.0304 -> 0.0288)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","mtRNA metabolism (BH P 0.0836 -> 0.1049)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Vitamin metabolism (BH P 0.1652 -> 0.1537)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Malate-aspartate shuttle (BH P 0.3477 -> 0.3447)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Vitamin D metabolism (BH P 0.8582 -> 0.7072)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Choline and betaine metabolism (BH P 0.4286 -> 0.4202)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Branched-chain amino acid metabolism (BH P 0.2566 -> 0.2562)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Lysine metabolism (BH P 0.2928 -> 0.2913)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Protein import and sorting (BH P 0.1254 -> 0.1085)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Ketone metabolism (BH P 0.4674 -> 0.4555)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Complex I (BH P 0.3712 -> 0.3660)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CII subunits (BH P 0.2359 -> 0.2344)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CIV subunits (BH P 0.6963 -> 0.7021)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Gluconeogenesis (BH P 0.5323 -> 0.5216)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Propanoate metabolism (BH P 0.4193 -> 0.4043)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","MICOS complex (BH P 0.5000 -> 0.4941)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Eicosanoid metabolism (BH P 0.5404 -> 0.5294)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CI subunits (BH P 0.5509 -> 0.5460)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","TCA cycle (BH P 0.3726 -> 0.3688)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Mitochondrial ribosome assembly (BH P 0.5404 -> 0.7655)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Fe-S-containing proteins (BH P 0.2790 -> 0.2935)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtRNA stability and decay (BH P 0.3719 -> 0.3445)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","fMet processing (BH P 0.6493 -> 0.6348)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","TIM23 presequence pathway (BH P 0.6973 -> 0.7021)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Electron carriers (BH P 0.4586 -> 0.4425)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Cristae formation (BH P 0.6963 -> 0.9812)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtRNA granules (BH P 0.6870 -> 0.6679)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Complex II (BH P 0.5404 -> 0.5202)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtDNA maintenance (BH P 0.7291 -> 0.7072)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Proteases (BH P 0.4708 -> 0.3973)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Complex IV (BH P 0.8608 -> 0.8409)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Sulfur metabolism (BH P 0.8615 -> 0.8494)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Fatty acid oxidation (BH P 0.9140 -> 0.9104)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtDNA stability and decay (BH P 0.9803 -> 0.9796)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Amino acid metabolism (BH P 0.9752 -> 0.9109)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Molybdenum cofactor synthesis and proteins (BH P 0.9663 -> 0.9796)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Phospholipid metabolism (BH P 0.8986 -> 0.9244)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtDNA nucleoid (BH P 0.8615 -> 0.8822)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Nucleotide metabolism (BH P 0.5820 -> 0.6307)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Metabolism (BH P 0.2044 -> 0.2155)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","OXPHOS assembly factors (BH P 0.3840 -> 0.3995)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Q-linked reactions, other (BH P 0.6358 -> 0.6579)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Lipid metabolism (BH P 0.5200 -> 0.5294)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mtDNA repair (BH P 0.5908 -> 0.6175)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Sideroflexins (BH P 0.4903 -> 0.5089)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Import motor (BH P 0.6963 -> 0.7072)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Fusion (BH P 0.2359 -> 0.2628)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Organelle contact sites (BH P 0.4400 -> 0.4532)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","ABC transporters (BH P 0.5000 -> 0.5102)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Cardiolipin synthesis (BH P 0.1207 -> 0.1258)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Metals and cofactors (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Copper metabolism (BH P 0.2790 -> 0.2848)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Vitamin B12 metabolism (BH P 0.1197 -> 0.1211)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CIV assembly factors (BH P 0.1909 -> 0.1928)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Calcium homeostasis (BH P 0.0265 -> 0.0258)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Coenzyme Q metabolism (BH P 0.1706 -> 0.1768)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mt-rRNA modifications (BH P 0.3477 -> 0.3077)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Small molecule transport (BH P 0.0244 -> 0.0231)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Urea cycle (BH P 0.1591 -> 0.1671)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Signaling (BH P 0.0525 -> 0.0479)","padj6 < 0.05 starred",FALSE,TRUE,TRUE
+"ED2F","Calcium cycle (BH P 0.1148 -> 0.1090)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Vitamin A metabolism (BH P 0.0887 -> 0.0951)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Respirasome assembly (BH P 0.0836 -> 0.0897)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","SLC25A family (BH P 0.0311 -> 0.0302)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","mtDNA replication (BH P 0.2044 -> 0.2111)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Heme synthesis and processing (BH P 0.3442 -> 0.3995)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Coenzyme A metabolism (BH P 0.2359 -> 0.2111)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","TIM22 carrier pathway (BH P 0.1178 -> 0.1141)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","GABA metabolism (BH P 0.1909 -> 0.2819)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","CIII assembly factors (BH P 0.0222 -> 0.0231)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","ROS and glutathione metabolism (BH P 0.0836 -> 0.0897)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Nucleotide import (BH P 0.0167 -> 0.0193)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Selenoproteins (BH P 0.2044 -> 0.2154)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Detoxification (BH P 0.0418 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Mitochondrial dynamics and surveillance (BH P 0.0276 -> 0.0258)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Xenobiotic metabolism (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Catechol metabolism (BH P 0.0525 -> 0.0544)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Mitophagy (BH P 0.0836 -> 0.0843)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Cholesterol, bile acid, steroid synthesis (BH P 0.0043 -> 0.0092)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Autophagy (BH P 0.0662 -> 0.0647)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","NAD biosynthesis and metabolism (BH P 0.0965 -> 0.0998)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Carnitine synthesis and transport (BH P 0.0525 -> 0.0525)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Carnitine shuttle (BH P 0.0525 -> 0.0525)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Fission (BH P 0.0158 -> 0.0179)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Amidoxime reducing complex (BH P 0.0394 -> 0.0387)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Apoptosis-PRO (BH P 0.0222 -> 0.0193)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Vitamin B2 metabolism (BH P 0.0129 -> 0.0160)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Glutamate metabolism (BH P 0.1015 -> 0.1028)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","mt-mRNA modifications (BH P 0.0697 -> 0.0684)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Apoptosis (BH P 0.0426 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Iron homeostasis (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","Trafficking (BH P 0.0276 -> 0.0280)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2F","CII assembly factors (BH P 0.1398 -> 0.1379)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Apoptosis-ANTI (BH P 0.0884 -> 0.0897)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","cAMP-PKA signaling (BH P 0.2359 -> 0.2344)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","Calcium uniporter (BH P 0.0601 -> 0.0589)","padj6 < 0.05 starred",FALSE,FALSE,FALSE
+"ED2F","EF hand proteins (BH P 0.0440 -> 0.0421)","padj6 < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Carnitine synthesis and transport (BH P 0.1337 -> 0.1252)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Carnitine shuttle (BH P 0.1337 -> 0.1252)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Molybdenum cofactor synthesis and proteins (BH P 0.0363 -> 0.0448)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Creatine metabolism (BH P 0.9351 -> 0.9381)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Pyruvate metabolism (BH P 0.3125 -> 0.3115)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","GABA metabolism (BH P 0.1334 -> 0.0944)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Vitamin B2 metabolism (BH P 0.0363 -> 0.0448)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Fatty acid oxidation (BH P 0.5412 -> 0.5301)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Xenobiotic metabolism (BH P 0.0363 -> 0.0429)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Branched-chain amino acid dehydrogenase complex (BH P 0.7265 -> 0.7310)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Catechol metabolism (BH P 0.0701 -> 0.0739)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","TCA-associated (BH P 0.4742 -> 0.4500)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Immune response (BH P 0.7112 -> 0.2861)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Kynurenine metabolism (BH P 0.9369 -> 0.9668)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Glyoxylate metabolism (BH P 0.4742 -> 0.4500)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Branched-chain amino acid metabolism (BH P 0.7101 -> 0.7045)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Itaconate metabolism (BH P 0.6526 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Q-linked reactions, other (BH P 0.4742 -> 0.4470)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Iron homeostasis (BH P 0.4268 -> 0.4074)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Propanoate metabolism (BH P 0.4975 -> 0.4854)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Glutamate metabolism (BH P 0.1016 -> 0.0987)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Type II fatty acid synthesis (BH P 0.9999 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Sulfur metabolism (BH P 0.3746 -> 0.3574)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Ketone metabolism (BH P 0.7798 -> 0.7794)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Amino acid metabolism (BH P 0.1763 -> 0.1882)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","ABC transporters (BH P 0.6526 -> 0.6382)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Biotin utilizing proteins (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Carbohydrate metabolism (BH P 0.7265 -> 0.7372)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Proline metabolism (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Lipid metabolism (BH P 0.1763 -> 0.1699)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Urea cycle (BH P 0.1658 -> 0.1646)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Choline and betaine metabolism (BH P 0.9550 -> 0.9710)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Apoptosis-PRO (BH P 0.4975 -> 0.5738)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Malate-aspartate shuttle (BH P 0.9002 -> 0.8849)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Vitamin A metabolism (BH P 0.6534 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Fusion (BH P 0.8335 -> 0.7817)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Apoptosis (BH P 0.5078 -> 0.5434)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Apoptosis-ANTI (BH P 0.5761 -> 0.5587)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Glycine cleavage system (BH P 0.6185 -> 0.6181)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Polycistronic mtRNA processing (BH P 0.2248 -> 0.2454)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Vitamin B12 metabolism (BH P 0.1341 -> 0.1252)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Glycine metabolism (BH P 0.6079 -> 0.6092)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Translation factors (BH P 0.1028 -> 0.1012)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CI assembly factors (BH P 0.1858 -> 0.1910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Metabolism (BH P 0.4118 -> 0.3714)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Vitamin metabolism (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Lysine metabolism (BH P 0.7265 -> 0.7372)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Coenzyme Q metabolism (BH P 0.7060 -> 0.6811)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CII subunits (BH P 0.6526 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","SLC25A family (BH P 0.4612 -> 0.4168)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtRNA granules (BH P 0.7265 -> 0.7372)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Complex II (BH P 0.7060 -> 0.7045)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Folate and 1-C metabolism (BH P 0.7609 -> 0.7817)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Gluconeogenesis (BH P 0.7609 -> 0.7450)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Nucleotide import (BH P 0.1106 -> 0.1009)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Proteases (BH P 0.7690 -> 0.5723)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Cardiolipin synthesis (BH P 0.7690 -> 0.7817)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Nucleotide metabolism (BH P 0.7060 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Electron carriers (BH P 0.2937 -> 0.3115)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CIV assembly factors (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Small molecule transport (BH P 0.4975 -> 0.4510)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Autophagy (BH P 0.7305 -> 0.7310)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Cholesterol, bile acid, steroid synthesis (BH P 0.0363 -> 0.0995)","myc_padj < 0.05 starred",TRUE,FALSE,TRUE
+"ED2G","fMet processing (BH P 0.6526 -> 0.6181)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitochondrial ribosome assembly (BH P 0.8618 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","TIM22 carrier pathway (BH P 0.7060 -> 0.6759)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitochondrial dynamics and surveillance (BH P 0.7101 -> 0.7318)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Lipoate insertion (BH P 0.2895 -> 0.2995)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Fe-S-containing proteins (BH P 0.3768 -> 0.4063)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Nucleotide synthesis and processing (BH P 0.4947 -> 0.5047)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Serine metabolism (BH P 0.6118 -> 0.6181)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Fission (BH P 0.1989 -> 0.1945)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Preprotein cleavage (BH P 0.6526 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Metals and cofactors (BH P 0.2256 -> 0.2800)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Transcription (BH P 0.0842 -> 0.0967)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","OXPHOS assembly factors (BH P 0.4023 -> 0.4104)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","TCA cycle (BH P 0.3223 -> 0.3485)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mt-tRNA synthetases (BH P 0.1858 -> 0.1882)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Heme synthesis and processing (BH P 0.7101 -> 0.7794)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Amidoxime reducing complex (BH P 0.4023 -> 0.3957)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtDNA maintenance (BH P 0.7060 -> 0.7045)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtRNA metabolism (BH P 0.3381 -> 0.4063)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitochondrial central dogma (BH P 0.1341 -> 0.1569)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Sideroflexins (BH P 0.3223 -> 0.3115)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Translation (BH P 0.1371 -> 0.1569)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtDNA replication (BH P 0.8456 -> 0.8254)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Phospholipid metabolism (BH P 0.6588 -> 0.6750)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CII assembly factors (BH P 0.7101 -> 0.7045)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitochondrial permeability transition pore (BH P 0.7679 -> 0.7794)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtRNA stability and decay (BH P 0.2991 -> 0.3115)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Eicosanoid metabolism (BH P 0.7740 -> 0.7778)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CV assembly factors (BH P 0.1858 -> 0.1882)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mt-rRNA modifications (BH P 0.7609 -> 0.9670)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Respirasome assembly (BH P 0.6689 -> 0.6750)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitophagy (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Fe-S cluster biosynthesis (BH P 0.2004 -> 0.1882)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Signaling (BH P 0.8632 -> 0.8730)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mt-tRNA modifications (BH P 0.2256 -> 0.2454)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","EF hand proteins (BH P 0.6588 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Mitochondrial ribosome (BH P 0.1876 -> 0.1910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtDNA stability and decay (BH P 0.7060 -> 0.7045)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Detoxification (BH P 0.2991 -> 0.2939)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtDNA repair (BH P 0.6526 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Coenzyme A metabolism (BH P 0.9995 -> 0.8798)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","MICOS complex (BH P 0.3746 -> 0.3891)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","TOM (BH P 0.1956 -> 0.1522)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","cAMP-PKA signaling (BH P 0.5078 -> 0.5047)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Trafficking (BH P 0.8005 -> 0.7817)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Protein import and sorting (BH P 0.0813 -> 0.0879)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Cristae formation (BH P 0.4593 -> 0.4063)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Import motor (BH P 0.2248 -> 0.2408)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Protein import, sorting and homeostasis (BH P 0.0766 -> 0.0739)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mtDNA nucleoid (BH P 0.6526 -> 0.6531)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Organelle contact sites (BH P 0.2937 -> 0.3063)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Intramitochondrial membrane interactions (BH P 0.0363 -> 0.0429)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Calcium homeostasis (BH P 0.0839 -> 0.0948)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Protein homeostasis (BH P 0.0388 -> 0.0448)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Calcium uniporter (BH P 0.7401 -> 0.7372)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Complex V (BH P 0.1763 -> 0.1808)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","SAM (BH P 0.0813 -> 0.0907)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CV subunits (BH P 0.1763 -> 0.1814)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Heme-containing proteins (BH P 0.1989 -> 0.2116)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","mt-mRNA modifications (BH P 0.9995 -> 0.9910)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","OXPHOS (BH P 0.1552 -> 0.1646)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Tetrahydrobiopterin synthesis (BH P 0.1028 -> 0.1009)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","TIM23 presequence pathway (BH P 0.4023 -> 0.4063)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","NAD biosynthesis and metabolism (BH P 0.5966 -> 0.5972)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Cytochromes (BH P 0.0390 -> 0.0481)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","ROS and glutathione metabolism (BH P 0.9266 -> 0.9710)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","OXPHOS subunits (BH P 0.1687 -> 0.1808)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Complex I (BH P 0.0766 -> 0.0879)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CIII assembly factors (BH P 0.2124 -> 0.2257)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Copper metabolism (BH P 0.1028 -> 0.1009)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Calcium cycle (BH P 0.1148 -> 0.1123)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Complex IV (BH P 0.1923 -> 0.2257)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Complex III (BH P 0.1636 -> 0.1646)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CIII subunits (BH P 0.1763 -> 0.1808)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Chaperones (BH P 0.0443 -> 0.0520)","myc_padj < 0.05 starred",TRUE,FALSE,TRUE
+"ED2G","MIA40 (BH P 0.0388 -> 0.0448)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","CI subunits (BH P 0.1028 -> 0.1009)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","CIV subunits (BH P 0.1956 -> 0.2268)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED2G","Selenoproteins (BH P 0.0388 -> 0.0457)","myc_padj < 0.05 starred",TRUE,TRUE,FALSE
+"ED2G","Vitamin D metabolism (BH P 0.9002 -> 0.7737)","myc_padj < 0.05 starred",FALSE,FALSE,FALSE
+"ED3b","Bax:Bcl2l1","6W P < 0.05 filled",TRUE,TRUE,FALSE
+"ED3b","Bbc3:Bcl2l1","6W P < 0.05 filled",TRUE,TRUE,FALSE
+"ED3b","Bcl2l11:Bcl2l1","6W P < 0.05 filled",FALSE,FALSE,FALSE
+"ED3b","Bak1:Bcl2l1","6W P < 0.05 filled",TRUE,TRUE,FALSE
+"ED3b","Bid:Bcl2l1","6W P < 0.05 filled",TRUE,TRUE,FALSE
+"ED3b","Bmf:Bcl2l1","6W P < 0.05 filled",FALSE,FALSE,FALSE
+"ED3b","Pmaip1:Bcl2l1","6W P < 0.05 filled",FALSE,FALSE,FALSE
+"ED3b","Bax:Mcl1","6W P < 0.05 filled",TRUE,TRUE,FALSE
+"ED3b","Bbc3:Mcl1","6W P < 0.05 filled",FALSE,FALSE,FALSE
+"3i left","BclxL","interval excludes 0",FALSE,FALSE,FALSE
+"3i left","KOPgc1a","interval excludes 0",FALSE,FALSE,FALSE
+"3i left","NTPgc1a","interval excludes 0",TRUE,TRUE,FALSE
+"3i left","Pgc1a_BclxL","interval excludes 0",TRUE,TRUE,FALSE

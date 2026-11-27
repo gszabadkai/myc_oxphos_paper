@@ -1,0 +1,80 @@
+step_id,source_repo,source_path,new_path,run_order,panels,note
+V04,myc_human_validation,scripts/04_snapshot_human_genesets.R,R/v04_snapshot_human_genesets.R,1,"4e; 4f; 4h; 4i; ED6a; ED6b; ED6c; ED6d","moved ahead of V01: V01 reads results/g1_overlap_audit.rds (V04) at top level, line 400; not in the inventory chain"
+V01,myc_human_validation,scripts/01_fetch_tcga_expression.R,R/v01_fetch_tcga_expression.R,2,"4e; 4f; 4h; 4i; ED6a; ED6b; ED6c; ED6d","after V04"
+V02,myc_human_validation,scripts/02_fetch_tcga_genomics.R,R/v02_fetch_tcga_genomics.R,3,"4e; 4f; ED6a; ED6b; ED6c; ED6d",
+V05,myc_human_validation,scripts/05_gate_cnv_cooccurrence.R,R/v05_gate_cnv_cooccurrence.R,4,"4g","moved ahead of V03: V05 extracts the Firehose calls (PATH_GISTIC_FH_TXT) from the tarball when absent; V03 reads them at line 125; not in the inventory chain"
+V03,myc_human_validation,scripts/03_build_covariate_table.R,R/v03_build_covariate_table.R,5,"4e; 4f; ED6a; ED6b; ED6c; ED6d","after V05"
+V06,myc_human_validation,scripts/06_score_myc_activity.R,R/v06_score_myc_activity.R,6,"4e; 4f; ED6a; ED6b; ED6c; ED6d",
+V07,myc_human_validation,scripts/07_score_mitochondrial.R,R/v07_score_mitochondrial.R,7,"4e; 4f; 4h; 4i; ED6a; ED6b; ED6c; ED6d",
+V08,myc_human_validation,scripts/08_score_priming.R,R/v08_score_priming.R,8,"4e; 4f; ED6a; ED6b; ED6c; ED6d (through V11)","removed in step 5, phase C (docs/build/prune_notes.md): V09 and V11 read its priming table only for columns no panel reaches"
+V09,myc_human_validation,scripts/09_interaction_models.R,R/v09_interaction_models.R,9,"4e; 4f; ED6a; ED6b; ED6c; ED6d (through V11)",
+V11,myc_human_validation,scripts/11_build_state_variable.R,R/v11_build_state_variable.R,10,"4e; 4f; 4h; ED6a; ED6b; ED6c; ED6d",
+V12,myc_human_validation,scripts/12_fetch_neoadjuvant_cohorts.R,R/v12_fetch_neoadjuvant_cohorts.R,11,"4h; ED6a",
+V13,myc_human_validation,scripts/13_outcome_models.R,R/v13_outcome_models.R,12,"4h; ED6a",
+V16,myc_human_validation,scripts/16_fetch_scanb.R,R/v16_fetch_scanb.R,13,"4e; 4f; 4i; ED6a; ED6b; ED6c; ED6d",
+X01,myc_human_exploratory,scripts/E01_load_and_assert.R,R/x01_load_and_assert.R,14,"4e; 4f; ED6a; ED6b; ED6c; ED6d",
+X02,myc_human_exploratory,scripts/E02_score_cohorts.R,R/x02_score_cohorts.R,15,"4e; 4f; 4h; 4i; ED6a; ED6b; ED6c; ED6d",
+X34,myc_human_exploratory,scripts/E34_quadrant_configuration.R,R/x34_quadrant_configuration.R,16,"4e; 4f; ED6a; ED6b; ED6c; ED6d",
+X39,myc_human_exploratory,scripts/E39_prepare_and_gate.R,R/x39_prepare_and_gate.R,17,"4h; ED6a",
+X40,myc_human_exploratory,scripts/E40_ladder.R,R/x40_ladder.R,18,"4h",
+X41,myc_human_exploratory,scripts/E41_metabric_ladder.R,R/x41_metabric_ladder.R,19,"4i","transplanted, not run in the build session (METABRIC, controlled access); output/derived/e41_metabric_ladder.rds seeded from data/checkpoints/"
+X43,myc_human_exploratory,scripts/E43_retrieve_proliferation_coefficient.R,R/x43_retrieve_proliferation_coefficient.R,20,"4h; 4i",
+X44,myc_human_exploratory,scripts/E44_contrast_test.R,R/x44_contrast_test.R,21,"4h; 4i",
+X45,myc_human_exploratory,scripts/E45_fig4_human_panels.R,R/x45_fig4_human_panels.R,22,"4h; 4i",
+X46,myc_human_exploratory,scripts/E46_fig4_quadrant_heatmap.R,R/x46_fig4_quadrant_heatmap.R,23,"ED6d",
+X47,myc_human_exploratory,scripts/E47_mutual_adjustment.R,R/x47_mutual_adjustment.R,24,"4e; 4f; ED6a; ED6b; ED6c","reads results/machinery_and_priming.rds, written by E10 (not in the map)"
+X48,myc_human_exploratory,scripts/E48_separation_and_fig4g.R,R/x48_separation_and_fig4g.R,25,"4e; 4f; ED6a; ED6b",
+X49,myc_human_exploratory,scripts/E49_signature_and_fig4g.R,R/x49_signature_and_fig4g.R,26,"4e; 4f; ED6c",
+M01,myc_mouse,scripts/01_load_data.R,R/m01_load_data.R,27,"1b (ii); 1d; 1e; 1f; 1g; 1h; 1i; ED1a; ED1b; ED1c; ED2c; ED2d; ED2e; ED2f; ED2g; ED3a; ED3b; ED3c",
+M03,myc_mouse,scripts/03_deseq_results_qc.R,R/m03_deseq_results_qc.R,28,"1b (ii); 1d; 1e; 1f; 1g; 1h; 1i; ED1a; ED1b; ED1c; ED2c; ED2d; ED2e; ED2f; ED2g; ED3a; ED3b; ED3c",
+A02,myc_mouse,scripts/archive_main_pipeline/02_deseq_interaction_model.R,R/m02a_deseq_interaction_model.R,29,"1d; 1g; 1h; 1i; ED1b; ED3a; ED3b; ED3c","rewrites results/dds_int_run.rds after M03, with the same DESeq() call on the same dds_int.rds"
+A03,myc_mouse,scripts/archive_main_pipeline/03_lfc_classification.R,R/m03a_lfc_classification.R,30,"1d; 1g; 1h; 1i; ED1b; ED3a; ED3b; ED3c","removed in step 5, phase C (docs/build/prune_notes.md): its classification columns in combined_df_annotated.rds and its two count tables are read by nothing"
+A04,myc_mouse,scripts/archive_main_pipeline/04_group_comparison.R,R/m04a_group_comparison.R,31,"1d; 1g; 1h; 1i; ED1b; ED3a; ED3b; ED3c","removed in step 5, phase A (docs/build/prune_notes.md): its two columns in combined_df_annotated* are read by nothing; it rewrote results/dds_group_run.rds after M03"
+M08,myc_mouse,scripts/08_mitoPPS_analysis.R,R/m08_mitoPPS_analysis.R,32,"1d; 1e; 1f; 1i; ED2d; ED2e; ED2f; ED2g",
+M15,myc_mouse,scripts/15_gsva_scoring.R,R/m15_gsva_scoring.R,33,"1g; ED2c",
+M20,myc_mouse,scripts/20_fgsea_percategory.R,R/m20_fgsea_percategory.R,34,"ED1c",
+M21,myc_mouse,scripts/21_ap6_permutation_null.R,R/m21_ap6_permutation_null.R,35,"ED1c (legend numbers only)","removed in step 5, phase C (docs/build/prune_notes.md): scripts/edfig1c.R only printed its z-scores, and the legend quotes none (docs/gate.md)"
+M32,myc_mouse,scripts/32_mito_content_proxies.R,R/m32_mito_content_proxies.R,36,"1d","reads results/attenuation_decomposition.rds, biogenesis_discrimination.rds, reframe_supp3.rds, written by scripts 29, 24, 22 (not in the map)"
+M37,myc_mouse,scripts/37_pathway_loading_and_technical_resolution.R,R/m37_pathway_loading_and_technical_resolution.R,37,"ED2c","reads results/myc_mito_centrality.rds, mtdna_axis_and_coupling_null.rds, written by scripts 28, 33 (not in the map)"
+M40,myc_mouse,scripts/40_background_vs_myc_decomposition.R,R/m40_background_vs_myc_decomposition.R,38,"1d; 1e; 1f; ED2d; ED2e; ED2f; ED2g","reads results/attenuation_mechanism.rds, attenuation_decomposition.rds, written by scripts 31, 29 (not in the map)"
+M42,myc_mouse,scripts/42_priming_arm_and_teb_substrate.R,R/m42_priming_arm_and_teb_substrate.R,39,"1g; 1h; ED3a; ED3b; ED3c",
+M43,myc_mouse,scripts/43_substrate_specificity_and_tradeoff.R,R/m43_substrate_specificity_and_tradeoff.R,40,"1f",
+M44,myc_mouse,scripts/44_collapse_module_and_ownership.R,R/m44_collapse_module_and_ownership.R,41,"1g; 1h; ED1b; ED3a; ED3c",
+M48,myc_mouse,scripts/48_gate_model_mouse_verification.R,R/m48_gate_model_mouse_verification.R,42,"1i",
+M52,myc_mouse,scripts/52_orthotopic_escape_series.R,R/m52_orthotopic_escape_series.R,43,"3g (right); 3i (left); 3i (right); ED5d",
+M54,myc_mouse,scripts/54_two_timeline_verification.R,R/m54_two_timeline_verification.R,44,"1f; 1i; ED3b",
+M55,myc_mouse,scripts/55_departure_from_myc_fade.R,R/m55_departure_from_myc_fade.R,45,"1g; 1h; ED3a; ED3c",
+M56,myc_mouse,scripts/56_window_and_chain_statistics.R,R/m56_window_and_chain_statistics.R,46,"1f",
+M57,myc_mouse,scripts/57_section3_panel_readout.R,R/m57_section3_panel_readout.R,47,"3g (right); 3i (left); 3i (right)","writes the Prism values table of 3g (right), output/derived/orthotopic/57_fig3g_ppargc1a_prism.csv, which scripts/fig3g_right.R reads"
+M58,myc_mouse,scripts/58_orthotopic_tf_activity.R,R/m58_orthotopic_tf_activity.R,48,"ED5d",
+1b (ii),myc_mouse,figures/natmetab/fig1b_myc_transcript.R,scripts/fig1b_ii.R,49,"1b (ii)","Prism-drawn; no values table on disk; the source draws an R export"
+1d,myc_mouse,figures/natmetab/fig1d_mito_content.R,scripts/fig1d.R,50,"1d",
+1e,myc_mouse,figures/natmetab/fig1e_myc_reallocation.R,scripts/fig1e.R,51,"1e",
+1f,myc_mouse,figures/natmetab/fig1f_window_reallocation.R,scripts/fig1f.R,52,"1f",
+1g,myc_mouse,figures/natmetab/fig1g_bcl2_heatmap.R,scripts/fig1g.R,53,"1g",
+1h,myc_mouse,figures/natmetab/fig1h_bcl2_fade.R,scripts/fig1h.R,54,"1h",
+1i,myc_mouse,figures/natmetab/fig1i_coupling.R,scripts/fig1i.R,55,"1i",
+ED1a,myc_mouse,figures/natmetab/edfig1a_myc_network.R,scripts/edfig1a.R,56,"ED1a",
+ED1b,myc_mouse,figures/natmetab/edfig1b_myc_effect_rescaled.R,scripts/edfig1b.R,57,"ED1b",
+ED1c,myc_mouse,figures/natmetab/edfig1c_nes_by_programme.R,scripts/edfig1c.R,58,"ED1c",
+ED2b,myc_mouse,figures/natmetab/edfig2b_geneset_library.R,scripts/edfig2b.R,59,"ED2b",
+ED2c,myc_mouse,figures/natmetab/edfig2c_pathway_axis.R,scripts/edfig2c.R,60,"ED2c",
+ED2d,myc_mouse,figures/natmetab/edfig2e_myc_reallocation_ages.R,scripts/edfig2d.R,61,"ED2d","the source file carries the letter e"
+ED2e,myc_mouse,figures/natmetab/edfig2d_window_independent.R,scripts/edfig2e.R,62,"ED2e","the source file carries the letter d"
+ED2f,myc_mouse,figures/natmetab/edfig2f_reallocation_ranked.R,scripts/edfig2f.R,63,"ED2f",
+ED2g,myc_mouse,figures/natmetab/edfig2g_reallocation_window_ranked.R,scripts/edfig2g.R,64,"ED2g",
+ED3a,myc_mouse,figures/natmetab/edfig3a_fade_downstream.R,scripts/edfig3a.R,65,"ED3a",
+ED3b,myc_mouse,figures/natmetab/edfig3b_ratio_expected.R,scripts/edfig3b.R,66,"ED3b",
+ED3c,myc_mouse,figures/natmetab/edfig3c_puma_regulators.R,scripts/edfig3c.R,67,"ED3c",
+3g (right),(new),,scripts/fig3g_right.R,68,"3g (right)","new two-line script (decision 5): reads R/m57's values table and writes it to source_data/; Prism-drawn, no PDF"
+3h (right; Cdkn2a),myc_mouse,figures/natmetab/cdkn2a_prism_table.R,scripts/fig3h_right.R,69,"3h (right; Cdkn2a)","Prism-drawn; writes values tables only"
+3i (left); 3i (right),myc_mouse,figures/natmetab/fig3i_prism_tables.R,scripts/fig3i.R,70,"3i (left); 3i (right)","Prism-drawn; writes values tables only; one file for both panels"
+ED5d,myc_mouse,figures/natmetab/edfig5d_invasion_genes.R,scripts/edfig5d.R,71,"ED5d",
+4e,myc_human_exploratory,scripts/E50_fig4g_in_fig1g_style.R,scripts/fig4e.R,72,"4e","its panel ed_f"
+4f,myc_human_exploratory,scripts/E52_puma_bclxl_panel_26mm.R,scripts/fig4f.R,73,"4f",
+4g,myc_human_exploratory,scripts/E54_myc_coamplification_panel.R,scripts/fig4g.R,74,"4g","panel assigned to myc_human_validation (V05); drawn in myc_human_exploratory"
+4h; 4i,myc_human_exploratory,scripts/E57_outcome_forest_panels.R,scripts/fig4hi.R,75,"4h; 4i","one file for both panels; reads the source text of E45, E52, E54"
+ED6a; ED6b,myc_human_exploratory,scripts/E53_half_width_ed_panels.R,scripts/edfig6ab.R,76,"ED6a; ED6b","one file for both panels; reads the source text of E48"
+ED6c,myc_human_exploratory,scripts/E55_raw_correlations_heatmap.R,scripts/edfig6c.R,77,"ED6c","reads the source text of E50"
+ED6d,myc_human_exploratory,scripts/E56_quadrant_configuration_fifteen_genes.R,scripts/edfig6d.R,78,"ED6d","reads the source text of E34 and E50"
+ST4,none,,scripts/supp_table4_coverage.R,79,"Supp. Table 4","written 2026-11-26, not transplanted: per human cohort and scored set, the genes scored and those found through the symbol map (R/helpers/symbol_map.R)"

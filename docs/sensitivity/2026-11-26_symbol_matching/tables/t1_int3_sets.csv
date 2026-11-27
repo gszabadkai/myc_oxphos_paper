@@ -1,0 +1,4 @@
+set,n_full,n_shipped,n_harmonised_literal,n_harmonised_identity,differ
+OXPHOS subunits [int3],89,57,74,74,FALSE
+OXPHOS assembly factors [int3],68,33,33,35,TRUE
+Felsher M-a [int3],61,44,47,47,FALSE

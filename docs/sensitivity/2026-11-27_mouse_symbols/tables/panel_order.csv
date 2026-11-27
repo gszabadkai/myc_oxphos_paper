@@ -1,0 +1,325 @@
+"panel","item","pos_shipped","pos_extended","moves"
+"1e","Translation",4,4,FALSE
+"1e","Transcription",3,3,FALSE
+"1e","Chaperones",1,1,FALSE
+"1e","Serine metabolism",2,2,FALSE
+"1e","Folate and 1-C metabolism",5,5,FALSE
+"1e","OXPHOS subunits",6,6,FALSE
+"1e","Mitochondrial dynamics and surveillance",9,9,FALSE
+"1e","Fission",10,10,FALSE
+"1e","Apoptosis",11,11,FALSE
+"1e","Calcium homeostasis",7,7,FALSE
+"1e","SLC25A family",8,8,FALSE
+"1f","TEB vs ductal",9,9,FALSE
+"1f","Proliferation",8,8,FALSE
+"1f","OXPHOS subunits",6,6,FALSE
+"1f","Mitochondrial ribosome",5,5,FALSE
+"1f","OXPHOS assembly factors",4,4,FALSE
+"1f","TCA cycle",3,3,FALSE
+"1f","Carnitine shuttle",2,2,FALSE
+"1f","Fatty acid oxidation",1,1,FALSE
+"ED1c","Mammary development",1,1,FALSE
+"ED1c","MSigDB Hallmarks",2,2,FALSE
+"ED1c","TF target sets",3,3,FALSE
+"ED1c","Apoptosis",4,4,FALSE
+"ED1c","Metabolism, other",5,5,FALSE
+"ED1c","Biosynthetic metabolism",6,6,FALSE
+"ED1c","Mitochondrial metabolism & dynamics",7,7,FALSE
+"ED1c","E2F / cell cycle",8,8,FALSE
+"ED1c","TCA cycle",9,9,FALSE
+"ED1c","Mitochondrial biogenesis",10,10,FALSE
+"ED1c","MYC signatures",11,11,FALSE
+"ED1c","OXPHOS",12,13,TRUE
+"ED1c","Curated mitochondrial",13,12,TRUE
+"ED2c (loading rank)","OXPHOS (MITOCARTA_OXPHOS)",114,117,TRUE
+"ED2c (loading rank)","MYC (Felsher) (MYC_felsher_integrative_signature)",304,306,TRUE
+"ED2c (loading rank)","MYC V1 (MYC_MYC_UP.V1_UP)",358,357,TRUE
+"ED2c (loading rank)","Cell cycle (PROLIF_CELL_CYCLE_REACTOME)",409,408,TRUE
+"ED2c (loading rank)","E2F targets (PROLIF_E2F_HALLMARK)",450,447,TRUE
+"ED2c (loading rank)","Glutathione (GS_METAB_GLUTATHIONE)",585,590,TRUE
+"ED2F","Glycine cleavage system",1,1,FALSE
+"ED2F","Immune response",2,25,TRUE
+"ED2F","Creatine metabolism",3,2,TRUE
+"ED2F","Pyruvate metabolism",4,3,TRUE
+"ED2F","SAM",5,4,TRUE
+"ED2F","Biotin utilizing proteins",6,5,TRUE
+"ED2F","Chaperones",7,6,TRUE
+"ED2F","Intramitochondrial membrane interactions",8,7,TRUE
+"ED2F","Glycine metabolism",9,8,TRUE
+"ED2F","Branched-chain amino acid dehydrogenase complex",10,9,TRUE
+"ED2F","Serine metabolism",11,10,TRUE
+"ED2F","Kynurenine metabolism",12,11,TRUE
+"ED2F","CIII subunits",13,12,TRUE
+"ED2F","Transcription",14,13,TRUE
+"ED2F","MIA40",15,14,TRUE
+"ED2F","Type II fatty acid synthesis",16,15,TRUE
+"ED2F","CV subunits",17,17,FALSE
+"ED2F","Complex V",18,18,FALSE
+"ED2F","mt-tRNA synthetases",19,16,TRUE
+"ED2F","Complex III",20,19,TRUE
+"ED2F","Preprotein cleavage",21,20,TRUE
+"ED2F","Translation factors",22,21,TRUE
+"ED2F","mt-tRNA modifications",23,22,TRUE
+"ED2F","Lipoate insertion",24,23,TRUE
+"ED2F","TCA-associated",25,24,TRUE
+"ED2F","Itaconate metabolism",26,26,FALSE
+"ED2F","Heme-containing proteins",27,27,FALSE
+"ED2F","Protein homeostasis",28,29,TRUE
+"ED2F","Mitochondrial ribosome",29,28,TRUE
+"ED2F","Fe-S cluster biosynthesis",30,30,FALSE
+"ED2F","Translation",31,34,TRUE
+"ED2F","Protein import, sorting and homeostasis",32,31,TRUE
+"ED2F","Cytochromes",33,33,FALSE
+"ED2F","Polycistronic mtRNA processing",34,35,TRUE
+"ED2F","OXPHOS subunits",35,36,TRUE
+"ED2F","Carbohydrate metabolism",36,37,TRUE
+"ED2F","Proline metabolism",37,38,TRUE
+"ED2F","Mitochondrial permeability transition pore",38,39,TRUE
+"ED2F","Nucleotide synthesis and processing",39,40,TRUE
+"ED2F","CI assembly factors",40,42,TRUE
+"ED2F","Tetrahydrobiopterin synthesis",41,43,TRUE
+"ED2F","CV assembly factors",42,44,TRUE
+"ED2F","TOM",43,32,TRUE
+"ED2F","OXPHOS",44,45,TRUE
+"ED2F","Glyoxylate metabolism",45,46,TRUE
+"ED2F","Mitochondrial central dogma",46,48,TRUE
+"ED2F","Folate and 1-C metabolism",47,47,FALSE
+"ED2F","mtRNA metabolism",48,53,TRUE
+"ED2F","Vitamin metabolism",49,50,TRUE
+"ED2F","Malate-aspartate shuttle",50,49,TRUE
+"ED2F","Vitamin D metabolism",51,41,TRUE
+"ED2F","Choline and betaine metabolism",52,51,TRUE
+"ED2F","Branched-chain amino acid metabolism",53,54,TRUE
+"ED2F","Lysine metabolism",54,55,TRUE
+"ED2F","Protein import and sorting",55,52,TRUE
+"ED2F","Ketone metabolism",56,56,FALSE
+"ED2F","Complex I",57,57,FALSE
+"ED2F","CII subunits",58,59,TRUE
+"ED2F","CIV subunits",59,58,TRUE
+"ED2F","Gluconeogenesis",60,60,FALSE
+"ED2F","Propanoate metabolism",61,61,FALSE
+"ED2F","MICOS complex",62,62,FALSE
+"ED2F","Eicosanoid metabolism",63,63,FALSE
+"ED2F","CI subunits",64,64,FALSE
+"ED2F","TCA cycle",65,65,FALSE
+"ED2F","Mitochondrial ribosome assembly",66,76,TRUE
+"ED2F","Fe-S-containing proteins",67,67,FALSE
+"ED2F","mtRNA stability and decay",68,66,TRUE
+"ED2F","fMet processing",69,68,TRUE
+"ED2F","TIM23 presequence pathway",70,69,TRUE
+"ED2F","Electron carriers",71,70,TRUE
+"ED2F","Cristae formation",72,81,TRUE
+"ED2F","mtRNA granules",73,71,TRUE
+"ED2F","Complex II",74,72,TRUE
+"ED2F","mtDNA maintenance",75,75,FALSE
+"ED2F","Proteases",76,73,TRUE
+"ED2F","Complex IV",77,74,TRUE
+"ED2F","Sulfur metabolism",78,77,TRUE
+"ED2F","Fatty acid oxidation",79,78,TRUE
+"ED2F","mtDNA stability and decay",80,80,FALSE
+"ED2F","Amino acid metabolism",81,79,TRUE
+"ED2F","Molybdenum cofactor synthesis and proteins",82,82,FALSE
+"ED2F","Phospholipid metabolism",83,83,FALSE
+"ED2F","mtDNA nucleoid",84,84,FALSE
+"ED2F","Nucleotide metabolism",85,85,FALSE
+"ED2F","Metabolism",86,86,FALSE
+"ED2F","OXPHOS assembly factors",87,87,FALSE
+"ED2F","Q-linked reactions, other",88,88,FALSE
+"ED2F","Lipid metabolism",89,89,FALSE
+"ED2F","mtDNA repair",90,90,FALSE
+"ED2F","Sideroflexins",91,91,FALSE
+"ED2F","Import motor",92,92,FALSE
+"ED2F","Fusion",93,93,FALSE
+"ED2F","Organelle contact sites",94,94,FALSE
+"ED2F","ABC transporters",95,95,FALSE
+"ED2F","Cardiolipin synthesis",96,96,FALSE
+"ED2F","Metals and cofactors",97,97,FALSE
+"ED2F","Copper metabolism",98,98,FALSE
+"ED2F","Vitamin B12 metabolism",99,99,FALSE
+"ED2F","CIV assembly factors",100,100,FALSE
+"ED2F","Calcium homeostasis",101,101,FALSE
+"ED2F","Coenzyme Q metabolism",102,102,FALSE
+"ED2F","mt-rRNA modifications",103,113,TRUE
+"ED2F","Small molecule transport",104,104,FALSE
+"ED2F","Urea cycle",105,105,FALSE
+"ED2F","Signaling",106,108,TRUE
+"ED2F","Calcium cycle",107,106,TRUE
+"ED2F","Vitamin A metabolism",108,107,TRUE
+"ED2F","Respirasome assembly",109,109,FALSE
+"ED2F","SLC25A family",110,111,TRUE
+"ED2F","mtDNA replication",111,114,TRUE
+"ED2F","Heme synthesis and processing",112,110,TRUE
+"ED2F","Coenzyme A metabolism",113,112,TRUE
+"ED2F","TIM22 carrier pathway",114,115,TRUE
+"ED2F","GABA metabolism",115,103,TRUE
+"ED2F","CIII assembly factors",116,117,TRUE
+"ED2F","ROS and glutathione metabolism",117,116,TRUE
+"ED2F","Nucleotide import",118,118,FALSE
+"ED2F","Selenoproteins",119,119,FALSE
+"ED2F","Detoxification",120,120,FALSE
+"ED2F","Mitochondrial dynamics and surveillance",121,121,FALSE
+"ED2F","Xenobiotic metabolism",122,122,FALSE
+"ED2F","Catechol metabolism",123,124,TRUE
+"ED2F","Mitophagy",124,125,TRUE
+"ED2F","Cholesterol, bile acid, steroid synthesis",125,123,TRUE
+"ED2F","Autophagy",126,126,FALSE
+"ED2F","NAD biosynthesis and metabolism",127,127,FALSE
+"ED2F","Carnitine synthesis and transport",128,128,FALSE
+"ED2F","Carnitine shuttle",129,129,FALSE
+"ED2F","Fission",130,130,FALSE
+"ED2F","Amidoxime reducing complex",131,131,FALSE
+"ED2F","Apoptosis-PRO",132,135,TRUE
+"ED2F","Vitamin B2 metabolism",133,132,TRUE
+"ED2F","Glutamate metabolism",134,133,TRUE
+"ED2F","mt-mRNA modifications",135,134,TRUE
+"ED2F","Apoptosis",136,136,FALSE
+"ED2F","Iron homeostasis",137,137,FALSE
+"ED2F","Trafficking",138,138,FALSE
+"ED2F","CII assembly factors",139,139,FALSE
+"ED2F","Apoptosis-ANTI",140,140,FALSE
+"ED2F","cAMP-PKA signaling",141,141,FALSE
+"ED2F","Calcium uniporter",142,142,FALSE
+"ED2F","EF hand proteins",143,143,FALSE
+"ED2G","Carnitine synthesis and transport",1,1,FALSE
+"ED2G","Carnitine shuttle",2,2,FALSE
+"ED2G","Molybdenum cofactor synthesis and proteins",3,3,FALSE
+"ED2G","Creatine metabolism",4,4,FALSE
+"ED2G","Pyruvate metabolism",5,5,FALSE
+"ED2G","GABA metabolism",6,6,FALSE
+"ED2G","Vitamin B2 metabolism",7,7,FALSE
+"ED2G","Fatty acid oxidation",8,8,FALSE
+"ED2G","Xenobiotic metabolism",9,9,FALSE
+"ED2G","Branched-chain amino acid dehydrogenase complex",10,10,FALSE
+"ED2G","Catechol metabolism",11,11,FALSE
+"ED2G","TCA-associated",12,12,FALSE
+"ED2G","Immune response",13,89,TRUE
+"ED2G","Kynurenine metabolism",14,13,TRUE
+"ED2G","Glyoxylate metabolism",15,14,TRUE
+"ED2G","Branched-chain amino acid metabolism",16,15,TRUE
+"ED2G","Itaconate metabolism",17,16,TRUE
+"ED2G","Q-linked reactions, other",18,18,FALSE
+"ED2G","Iron homeostasis",19,17,TRUE
+"ED2G","Propanoate metabolism",20,19,TRUE
+"ED2G","Glutamate metabolism",21,20,TRUE
+"ED2G","Type II fatty acid synthesis",22,21,TRUE
+"ED2G","Sulfur metabolism",23,22,TRUE
+"ED2G","Ketone metabolism",24,23,TRUE
+"ED2G","Amino acid metabolism",25,24,TRUE
+"ED2G","ABC transporters",26,25,TRUE
+"ED2G","Biotin utilizing proteins",27,26,TRUE
+"ED2G","Carbohydrate metabolism",28,27,TRUE
+"ED2G","Proline metabolism",29,28,TRUE
+"ED2G","Lipid metabolism",30,29,TRUE
+"ED2G","Urea cycle",31,30,TRUE
+"ED2G","Choline and betaine metabolism",32,31,TRUE
+"ED2G","Apoptosis-PRO",33,48,TRUE
+"ED2G","Malate-aspartate shuttle",34,32,TRUE
+"ED2G","Vitamin A metabolism",35,33,TRUE
+"ED2G","Fusion",36,34,TRUE
+"ED2G","Apoptosis",37,38,TRUE
+"ED2G","Apoptosis-ANTI",38,35,TRUE
+"ED2G","Glycine cleavage system",39,36,TRUE
+"ED2G","Polycistronic mtRNA processing",40,37,TRUE
+"ED2G","Vitamin B12 metabolism",41,39,TRUE
+"ED2G","Glycine metabolism",42,40,TRUE
+"ED2G","Translation factors",43,41,TRUE
+"ED2G","CI assembly factors",44,42,TRUE
+"ED2G","Metabolism",45,43,TRUE
+"ED2G","Vitamin metabolism",46,44,TRUE
+"ED2G","Lysine metabolism",47,45,TRUE
+"ED2G","Coenzyme Q metabolism",48,46,TRUE
+"ED2G","CII subunits",49,47,TRUE
+"ED2G","SLC25A family",50,49,TRUE
+"ED2G","mtRNA granules",51,50,TRUE
+"ED2G","Complex II",52,51,TRUE
+"ED2G","Folate and 1-C metabolism",53,53,FALSE
+"ED2G","Gluconeogenesis",54,54,FALSE
+"ED2G","Nucleotide import",55,55,FALSE
+"ED2G","Proteases",56,63,TRUE
+"ED2G","Cardiolipin synthesis",57,56,TRUE
+"ED2G","Nucleotide metabolism",58,57,TRUE
+"ED2G","Electron carriers",59,58,TRUE
+"ED2G","CIV assembly factors",60,59,TRUE
+"ED2G","Small molecule transport",61,61,FALSE
+"ED2G","Autophagy",62,60,TRUE
+"ED2G","Cholesterol, bile acid, steroid synthesis",63,65,TRUE
+"ED2G","fMet processing",64,62,TRUE
+"ED2G","Mitochondrial ribosome assembly",65,52,TRUE
+"ED2G","TIM22 carrier pathway",66,64,TRUE
+"ED2G","Mitochondrial dynamics and surveillance",67,73,TRUE
+"ED2G","Lipoate insertion",68,68,FALSE
+"ED2G","Fe-S-containing proteins",69,66,TRUE
+"ED2G","Nucleotide synthesis and processing",70,69,TRUE
+"ED2G","Serine metabolism",71,70,TRUE
+"ED2G","Fission",72,71,TRUE
+"ED2G","Preprotein cleavage",73,72,TRUE
+"ED2G","Metals and cofactors",74,74,FALSE
+"ED2G","Transcription",75,75,FALSE
+"ED2G","OXPHOS assembly factors",76,76,FALSE
+"ED2G","TCA cycle",77,77,FALSE
+"ED2G","mt-tRNA synthetases",78,79,TRUE
+"ED2G","Heme synthesis and processing",79,82,TRUE
+"ED2G","Amidoxime reducing complex",80,80,FALSE
+"ED2G","mtDNA maintenance",81,81,FALSE
+"ED2G","mtRNA metabolism",82,78,TRUE
+"ED2G","Mitochondrial central dogma",83,84,TRUE
+"ED2G","Sideroflexins",84,85,TRUE
+"ED2G","Translation",85,83,TRUE
+"ED2G","mtDNA replication",86,86,FALSE
+"ED2G","Phospholipid metabolism",87,87,FALSE
+"ED2G","CII assembly factors",88,88,FALSE
+"ED2G","Mitochondrial permeability transition pore",89,91,TRUE
+"ED2G","mtRNA stability and decay",90,90,FALSE
+"ED2G","Eicosanoid metabolism",91,92,TRUE
+"ED2G","CV assembly factors",92,93,TRUE
+"ED2G","mt-rRNA modifications",93,67,TRUE
+"ED2G","Respirasome assembly",94,94,FALSE
+"ED2G","Mitophagy",95,95,FALSE
+"ED2G","Fe-S cluster biosynthesis",96,96,FALSE
+"ED2G","Signaling",97,99,TRUE
+"ED2G","mt-tRNA modifications",98,98,FALSE
+"ED2G","EF hand proteins",99,97,TRUE
+"ED2G","Mitochondrial ribosome",100,100,FALSE
+"ED2G","mtDNA stability and decay",101,102,TRUE
+"ED2G","Detoxification",102,101,TRUE
+"ED2G","mtDNA repair",103,103,FALSE
+"ED2G","Coenzyme A metabolism",104,107,TRUE
+"ED2G","MICOS complex",105,104,TRUE
+"ED2G","TOM",106,114,TRUE
+"ED2G","cAMP-PKA signaling",107,105,TRUE
+"ED2G","Trafficking",108,106,TRUE
+"ED2G","Protein import and sorting",109,109,FALSE
+"ED2G","Cristae formation",110,119,TRUE
+"ED2G","Import motor",111,108,TRUE
+"ED2G","Protein import, sorting and homeostasis",112,110,TRUE
+"ED2G","mtDNA nucleoid",113,111,TRUE
+"ED2G","Organelle contact sites",114,112,TRUE
+"ED2G","Intramitochondrial membrane interactions",115,113,TRUE
+"ED2G","Calcium homeostasis",116,115,TRUE
+"ED2G","Protein homeostasis",117,117,FALSE
+"ED2G","Calcium uniporter",118,116,TRUE
+"ED2G","Complex V",119,120,TRUE
+"ED2G","SAM",120,118,TRUE
+"ED2G","CV subunits",121,122,TRUE
+"ED2G","Heme-containing proteins",122,121,TRUE
+"ED2G","mt-mRNA modifications",123,123,FALSE
+"ED2G","OXPHOS",124,126,TRUE
+"ED2G","Tetrahydrobiopterin synthesis",125,124,TRUE
+"ED2G","TIM23 presequence pathway",126,127,TRUE
+"ED2G","NAD biosynthesis and metabolism",127,128,TRUE
+"ED2G","Cytochromes",128,129,TRUE
+"ED2G","ROS and glutathione metabolism",129,125,TRUE
+"ED2G","OXPHOS subunits",130,130,FALSE
+"ED2G","Complex I",131,131,FALSE
+"ED2G","CIII assembly factors",132,132,FALSE
+"ED2G","Copper metabolism",133,133,FALSE
+"ED2G","Calcium cycle",134,134,FALSE
+"ED2G","Complex IV",135,135,FALSE
+"ED2G","Complex III",136,136,FALSE
+"ED2G","CIII subunits",137,137,FALSE
+"ED2G","Chaperones",138,138,FALSE
+"ED2G","MIA40",139,139,FALSE
+"ED2G","CI subunits",140,140,FALSE
+"ED2G","CIV subunits",141,141,FALSE
+"ED2G","Selenoproteins",142,143,TRUE
+"ED2G","Vitamin D metabolism",143,142,TRUE

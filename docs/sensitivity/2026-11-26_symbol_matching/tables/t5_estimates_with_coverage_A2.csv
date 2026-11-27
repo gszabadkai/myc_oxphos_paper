@@ -1,0 +1,10 @@
+cohort_name,key,shipped,coverage_shipped,harmonised,coverage_harmonised
+I-SPY2,"OXPHOS, m0","0.98 (0.85, 1.13)",OX 69/89,"0.98 (0.85, 1.14)",OX 88/89
+I-SPY2,"OXPHOS, m1","0.84 (0.71, 0.99)",OX 69/89 | PROLIF 305/318,"0.85 (0.72, 1.00)",OX 88/89 | PROLIF 317/318
+I-SPY2,"Proliferation, m1","1.44 (1.20, 1.73)",OX 69/89 | PROLIF 305/318,"1.44 (1.20, 1.73)",OX 88/89 | PROLIF 317/318
+BrighTNess,"OXPHOS, m0","1.06 (0.88, 1.27)",OX 70/89,"1.05 (0.87, 1.26)",OX 89/89
+BrighTNess,"OXPHOS, m1","0.81 (0.66, 1.01)",OX 70/89 | PROLIF 311/318,"0.81 (0.65, 1.00)",OX 89/89 | PROLIF 316/318
+BrighTNess,"Proliferation, m1","1.69 (1.35, 2.11)",OX 70/89 | PROLIF 311/318,"1.70 (1.36, 2.12)",OX 89/89 | PROLIF 316/318
+Hatzis,"OXPHOS, m0","1.31 (1.02, 1.68)",OX 57/89,"1.33 (1.04, 1.70)",OX 74/89
+Hatzis,"OXPHOS, m1","0.95 (0.71, 1.27)",OX 57/89 | PROLIF 293/318,"0.96 (0.72, 1.28)",OX 74/89 | PROLIF 302/318
+Hatzis,"Proliferation, m1","2.28 (1.66, 3.14)",OX 57/89 | PROLIF 293/318,"2.28 (1.65, 3.15)",OX 74/89 | PROLIF 302/318

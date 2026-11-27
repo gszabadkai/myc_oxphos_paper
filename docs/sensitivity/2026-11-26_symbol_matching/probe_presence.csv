@@ -1,0 +1,13 @@
+symbol,TCGA-BRCA,SCAN-B,I-SPY2,BrighTNess,Hatzis,METABRIC
+CD3EAP,-,yes,yes,yes,yes,yes
+POLR1G,yes,-,-,-,-,-
+CIRH1A,-,-,yes,-,-,-
+UTP4,yes,yes,-,yes,-,yes
+VARS,-,yes,yes,yes,yes,yes
+VARS1,yes,-,-,-,-,-
+KARS,-,yes,yes,yes,yes,yes
+KARS1,yes,-,-,-,-,-
+NPM1,yes,yes,yes,yes,yes,yes
+RPLP0,yes,yes,yes,yes,yes,yes
+EIF5AL1,yes,yes,-,yes,-,yes
+EIF5A,yes,yes,yes,yes,yes,yes

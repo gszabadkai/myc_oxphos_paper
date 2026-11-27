@@ -1,0 +1,1614 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 3.75kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/rocker/r-ver:4.6.1
+#2 DONE 2.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 467B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/8] FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
+#4 resolve docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb 0.0s done
+#4 sha256:2738139d7e37f3b2ceb6742c1039fe12ddea7e8f0f597090c73065e8d67a5044 24.69kB / 24.69kB 0.2s done
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 0B / 18.69MB 0.2s
+#4 sha256:a19ce447eb8571d6be7716dff463d83fec750c21911e0bd6ee8a0e61bf9916d1 0B / 1.50kB 0.2s
+#4 sha256:6bd499ee43a88d63ebc3c3a90e11aa7fabbe6eb1c1ab496e0e4e7e0195193d8f 0B / 2.83kB 0.2s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 37.13MB 0.4s done
+#5 DONE 0.4s
+
+#4 [1/8] FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
+#4 sha256:6bd499ee43a88d63ebc3c3a90e11aa7fabbe6eb1c1ab496e0e4e7e0195193d8f 2.83kB / 2.83kB 0.4s done
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 0B / 300.28MB 0.2s
+#4 sha256:a19ce447eb8571d6be7716dff463d83fec750c21911e0bd6ee8a0e61bf9916d1 1.50kB / 1.50kB 0.4s done
+#4 sha256:e0da7bfacddaf3a418294f2026cdcf6228851f4da564cd40cd1016cb77cdceef 0B / 1.85kB 0.2s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 0B / 28.94MB 0.2s
+#4 sha256:e0da7bfacddaf3a418294f2026cdcf6228851f4da564cd40cd1016cb77cdceef 1.85kB / 1.85kB 0.4s done
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 1.05MB / 18.69MB 1.8s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 2.10MB / 28.94MB 1.2s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 4.19MB / 28.94MB 2.3s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 2.10MB / 18.69MB 2.9s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 15.73MB / 300.28MB 3.2s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 6.29MB / 28.94MB 3.2s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 3.15MB / 18.69MB 3.8s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 8.39MB / 28.94MB 3.6s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 4.19MB / 18.69MB 4.8s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 10.49MB / 28.94MB 4.5s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 5.24MB / 18.69MB 5.9s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 12.58MB / 28.94MB 5.4s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 6.29MB / 18.69MB 6.6s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 31.46MB / 300.28MB 6.3s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 14.68MB / 28.94MB 6.5s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 7.34MB / 18.69MB 7.4s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 8.39MB / 18.69MB 8.1s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 16.78MB / 28.94MB 7.7s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 9.44MB / 18.69MB 8.9s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 47.19MB / 300.28MB 9.0s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 18.87MB / 28.94MB 8.9s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 10.49MB / 18.69MB 9.9s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 20.97MB / 28.94MB 10.1s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 11.53MB / 18.69MB 11.0s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 23.07MB / 28.94MB 11.3s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 62.91MB / 300.28MB 11.7s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 12.58MB / 18.69MB 12.2s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 13.63MB / 18.69MB 12.9s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 25.17MB / 28.94MB 12.3s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 14.68MB / 18.69MB 13.5s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 15.73MB / 18.69MB 14.1s
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 27.26MB / 28.94MB 13.8s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 16.78MB / 18.69MB 14.6s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 17.83MB / 18.69MB 15.0s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 78.64MB / 300.28MB 14.9s
+#4 sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 18.69MB / 18.69MB 15.3s done
+#4 sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 28.94MB / 28.94MB 14.8s done
+#4 extracting sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607
+#4 extracting sha256:e2d2bb84d02254f4be480ca3c62f94fc12ac959c11b3ce5bd7da3f411b2b9607 0.4s done
+#4 extracting sha256:e0da7bfacddaf3a418294f2026cdcf6228851f4da564cd40cd1016cb77cdceef done
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 95.42MB / 300.28MB 17.0s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 111.15MB / 300.28MB 18.9s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 126.88MB / 300.28MB 20.6s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 142.61MB / 300.28MB 22.4s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 160.43MB / 300.28MB 24.6s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 176.16MB / 300.28MB 26.4s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 191.89MB / 300.28MB 28.1s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 208.67MB / 300.28MB 30.0s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 224.40MB / 300.28MB 31.8s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 240.12MB / 300.28MB 33.6s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 255.85MB / 300.28MB 35.4s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 271.58MB / 300.28MB 37.4s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 287.31MB / 300.28MB 39.0s
+#4 sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 300.28MB / 300.28MB 40.5s done
+#4 extracting sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017
+#4 extracting sha256:e78ef622821f9441fcccfbcc42625d9af4a57b1a663c5890c02c8705ff494017 2.4s done
+#4 DONE 43.1s
+
+#4 [1/8] FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
+#4 extracting sha256:6bd499ee43a88d63ebc3c3a90e11aa7fabbe6eb1c1ab496e0e4e7e0195193d8f done
+#4 extracting sha256:a19ce447eb8571d6be7716dff463d83fec750c21911e0bd6ee8a0e61bf9916d1 done
+#4 extracting sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02
+#4 extracting sha256:6fc00db7eaaaa9b1339a9c5a7f1bc6cf930fdbd83990d50e3cfed7a8058b7e02 0.2s done
+#4 DONE 43.4s
+
+#4 [1/8] FROM docker.io/rocker/r-ver:4.6.1@sha256:780bc87219250a6dfffef6c812999731986fd94d8d5f7e572d1157c923d1b4bb
+#4 extracting sha256:2738139d7e37f3b2ceb6742c1039fe12ddea7e8f0f597090c73065e8d67a5044 done
+#4 DONE 43.4s
+
+#6 [2/8] RUN apt-get update  && apt-get install -y --no-install-recommends       cmake       gsfonts       libcurl4-openssl-dev       libicu-dev       libmagick++-dev       libpng-dev       libssl-dev       libxml2-dev       make       pkg-config       zlib1g-dev  && rm -rf /var/lib/apt/lists/*
+#6 0.213 Get:1 http://ports.ubuntu.com/ubuntu-ports noble InRelease [256 kB]
+#6 0.491 Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+#6 0.602 Get:3 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+#6 0.675 Get:4 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+#6 0.798 Get:5 http://ports.ubuntu.com/ubuntu-ports noble/restricted arm64 Packages [113 kB]
+#6 0.805 Get:6 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 Packages [19.0 MB]
+#6 3.544 Get:7 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 Packages [1,776 kB]
+#6 3.615 Get:8 http://ports.ubuntu.com/ubuntu-ports noble/multiverse arm64 Packages [274 kB]
+#6 3.634 Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1,865 kB]
+#6 3.838 Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [110 kB]
+#6 3.838 Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3,420 kB]
+#6 4.232 Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [2,245 kB]
+#6 4.471 Get:13 http://ports.ubuntu.com/ubuntu-ports noble-backports/main arm64 Packages [49.0 kB]
+#6 4.471 Get:14 http://ports.ubuntu.com/ubuntu-ports noble-backports/multiverse arm64 Packages [669 B]
+#6 4.471 Get:15 http://ports.ubuntu.com/ubuntu-ports noble-backports/universe arm64 Packages [36.3 kB]
+#6 4.471 Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1,542 kB]
+#6 4.552 Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1,665 kB]
+#6 4.766 Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [3,270 kB]
+#6 5.164 Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [105 kB]
+#6 5.266 Fetched 36.1 MB in 5s (6,960 kB/s)
+#6 5.266 Reading package lists...
+#6 5.799 Reading package lists...
+#6 6.318 Building dependency tree...
+#6 6.467 Reading state information...
+#6 6.610 gsfonts is already the newest version (2:20200910-8).
+#6 6.610 make is already the newest version (4.3-4.1build2).
+#6 6.610 The following additional packages will be installed:
+#6 6.610   autoconf automake autotools-dev cmake-data gir1.2-freedesktop
+#6 6.610   gir1.2-freedesktop-dev gir1.2-gdkpixbuf-2.0 gir1.2-glib-2.0
+#6 6.610   gir1.2-glib-2.0-dev gir1.2-rsvg-2.0 icu-devtools imagemagick-6-common
+#6 6.610   libaom3 libarchive13t64 libblkid-dev libbrotli-dev libbz2-dev
+#6 6.610   libcairo-gobject2 libcairo-script-interpreter2 libcairo2-dev libdeflate-dev
+#6 6.610   libdjvulibre-dev libdjvulibre-text libdjvulibre21 libexif-dev libexif12
+#6 6.610   libexpat1-dev libffi-dev libfftw3-double3 libfontconfig-dev libfreetype-dev
+#6 6.610   libgdbm-compat4t64 libgdbm6t64 libgdk-pixbuf-2.0-0 libgdk-pixbuf-2.0-dev
+#6 6.610   libgdk-pixbuf2.0-bin libgdk-pixbuf2.0-common libgirepository-2.0-0
+#6 6.610   libglib2.0-bin libglib2.0-dev libglib2.0-dev-bin libheif-plugin-aomdec
+#6 6.610   libheif1 libice-dev libimath-3-1-29t64 libimath-dev libjbig-dev libjsoncpp25
+#6 6.610   liblcms2-2 liblcms2-dev liblerc-dev liblqr-1-0 liblqr-1-0-dev libltdl-dev
+#6 6.610   libltdl7 liblzma-dev liblzo2-2 libmagick++-6-headers libmagick++-6.q16-9t64
+#6 6.610   libmagick++-6.q16-dev libmagickcore-6-arch-config libmagickcore-6-headers
+#6 6.610   libmagickcore-6.q16-7-extra libmagickcore-6.q16-7t64 libmagickcore-6.q16-dev
+#6 6.610   libmagickwand-6-headers libmagickwand-6.q16-7t64 libmagickwand-6.q16-dev
+#6 6.610   libmount-dev libopenexr-3-1-30 libopenexr-dev libopenjp2-7 libopenjp2-7-dev
+#6 6.610   libpcre2-16-0 libpcre2-32-0 libpcre2-8-0 libpcre2-dev libpcre2-posix3
+#6 6.610   libperl5.38t64 libpixman-1-dev libpkgconf3 libpthread-stubs0-dev
+#6 6.610   libpython3-stdlib libpython3.12-minimal libpython3.12-stdlib libraw23t64
+#6 6.610   librhash0 librsvg2-2 librsvg2-common librsvg2-dev libselinux1-dev
+#6 6.610   libsepol-dev libsharpyuv-dev libsm-dev libsqlite3-0 libtiff-dev libuv1t64
+#6 6.610   libwebp-dev libwebpdecoder3 libwebpdemux2 libwebpmux3 libwmf-0.2-7
+#6 6.610   libwmf-dev libwmflite-0.2-7 libx11-dev libxau-dev libxcb-render0-dev
+#6 6.610   libxcb-shm0-dev libxcb1-dev libxdmcp-dev libxext-dev libxrender-dev
+#6 6.610   libxt-dev libzstd-dev m4 media-types netbase perl perl-base
+#6 6.610   perl-modules-5.38 pkgconf pkgconf-bin python3 python3-minimal
+#6 6.611   python3-packaging python3.12 python3.12-minimal uuid-dev x11proto-core-dev
+#6 6.611   x11proto-dev xorg-sgml-doctools xtrans-dev
+#6 6.611 Suggested packages:
+#6 6.611   autoconf-archive gnu-standards autoconf-doc libtool gettext cmake-doc
+#6 6.611   cmake-format elpa-cmake-mode ninja-build lrzip libcairo2-doc libcurl4-doc
+#6 6.611   libidn-dev libkrb5-dev libldap2-dev librtmp-dev libssh2-1-dev libfftw3-bin
+#6 6.611   libfftw3-dev freetype2-doc gdbm-l10n libglib2.0-doc libxml2-utils
+#6 6.611   libheif-plugin-libde265 libheif-plugin-x265 libheif-plugin-ffmpegdec
+#6 6.611   libheif-plugin-jpegdec libheif-plugin-jpegenc libheif-plugin-j2kdec
+#6 6.611   libheif-plugin-j2kenc libheif-plugin-rav1e libheif-plugin-svtenc libice-doc
+#6 6.611   icu-doc liblcms2-utils libtool-doc inkscape librsvg2-bin librsvg2-doc
+#6 6.611   libsm-doc libssl-doc libwmf-0.2-7-gtk libwmf-doc libx11-doc libxcb-doc
+#6 6.611   libxext-doc libxt-doc m4-doc perl-doc libterm-readline-gnu-perl
+#6 6.611   | libterm-readline-perl-perl libtap-harness-archive-perl python3-doc
+#6 6.611   python3-tk python3-venv python3.12-venv python3.12-doc binfmt-support
+#6 6.611 Recommended packages:
+#6 6.611   bzip2-doc libexif-doc libheif-plugin-aomenc libtool libjxr-tools ghostscript
+#6 6.611   libpng-tools
+#6 6.780 The following NEW packages will be installed:
+#6 6.780   autoconf automake autotools-dev cmake cmake-data gir1.2-freedesktop
+#6 6.780   gir1.2-freedesktop-dev gir1.2-gdkpixbuf-2.0 gir1.2-glib-2.0
+#6 6.780   gir1.2-glib-2.0-dev gir1.2-rsvg-2.0 icu-devtools imagemagick-6-common
+#6 6.780   libaom3 libarchive13t64 libblkid-dev libbrotli-dev libbz2-dev
+#6 6.780   libcairo-gobject2 libcairo-script-interpreter2 libcairo2-dev
+#6 6.780   libcurl4-openssl-dev libdeflate-dev libdjvulibre-dev libdjvulibre-text
+#6 6.780   libdjvulibre21 libexif-dev libexif12 libexpat1-dev libffi-dev
+#6 6.780   libfftw3-double3 libfontconfig-dev libfreetype-dev libgdbm-compat4t64
+#6 6.780   libgdbm6t64 libgdk-pixbuf-2.0-0 libgdk-pixbuf-2.0-dev libgdk-pixbuf2.0-bin
+#6 6.780   libgdk-pixbuf2.0-common libgirepository-2.0-0 libglib2.0-bin libglib2.0-dev
+#6 6.780   libglib2.0-dev-bin libheif-plugin-aomdec libheif1 libice-dev libicu-dev
+#6 6.780   libimath-3-1-29t64 libimath-dev libjbig-dev libjsoncpp25 liblcms2-2
+#6 6.780   liblcms2-dev liblerc-dev liblqr-1-0 liblqr-1-0-dev libltdl-dev libltdl7
+#6 6.780   liblzma-dev liblzo2-2 libmagick++-6-headers libmagick++-6.q16-9t64
+#6 6.780   libmagick++-6.q16-dev libmagick++-dev libmagickcore-6-arch-config
+#6 6.780   libmagickcore-6-headers libmagickcore-6.q16-7-extra libmagickcore-6.q16-7t64
+#6 6.780   libmagickcore-6.q16-dev libmagickwand-6-headers libmagickwand-6.q16-7t64
+#6 6.780   libmagickwand-6.q16-dev libmount-dev libopenexr-3-1-30 libopenexr-dev
+#6 6.780   libopenjp2-7 libopenjp2-7-dev libpcre2-dev libperl5.38t64 libpixman-1-dev
+#6 6.780   libpkgconf3 libpng-dev libpthread-stubs0-dev libpython3-stdlib
+#6 6.780   libpython3.12-minimal libpython3.12-stdlib libraw23t64 librhash0 librsvg2-2
+#6 6.780   librsvg2-common librsvg2-dev libselinux1-dev libsepol-dev libsharpyuv-dev
+#6 6.781   libsm-dev libsqlite3-0 libssl-dev libtiff-dev libuv1t64 libwebp-dev
+#6 6.781   libwebpdecoder3 libwebpdemux2 libwebpmux3 libwmf-0.2-7 libwmf-dev
+#6 6.781   libwmflite-0.2-7 libx11-dev libxau-dev libxcb-render0-dev libxcb-shm0-dev
+#6 6.781   libxcb1-dev libxdmcp-dev libxext-dev libxml2-dev libxrender-dev libxt-dev
+#6 6.781   libzstd-dev m4 media-types netbase perl perl-modules-5.38 pkg-config pkgconf
+#6 6.781   pkgconf-bin python3 python3-minimal python3-packaging python3.12
+#6 6.781   python3.12-minimal uuid-dev x11proto-core-dev x11proto-dev
+#6 6.781   xorg-sgml-doctools xtrans-dev zlib1g-dev
+#6 6.781 The following packages will be upgraded:
+#6 6.781   libpcre2-16-0 libpcre2-32-0 libpcre2-8-0 libpcre2-posix3 perl-base
+#6 6.897 5 upgraded, 136 newly installed, 0 to remove and 13 not upgraded.
+#6 6.897 Need to get 75.6 MB of archives.
+#6 6.897 After this operation, 322 MB of additional disk space will be used.
+#6 6.897 Get:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 perl-base arm64 5.38.2-3.2ubuntu0.7 [1,780 kB]
+#6 8.030 Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpython3.12-minimal arm64 3.12.3-1ubuntu0.17 [835 kB]
+#6 8.251 Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 python3.12-minimal arm64 3.12.3-1ubuntu0.17 [2,253 kB]
+#6 8.506 Get:4 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 python3-minimal arm64 3.12.3-0ubuntu2.1 [27.4 kB]
+#6 8.508 Get:5 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 media-types all 10.1.0 [27.5 kB]
+#6 8.509 Get:6 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 netbase all 6.4 [13.1 kB]
+#6 8.509 Get:7 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsqlite3-0 arm64 3.45.1-1ubuntu2.9 [705 kB]
+#6 8.590 Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpython3.12-stdlib arm64 3.12.3-1ubuntu0.17 [2,039 kB]
+#6 8.784 Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 python3.12 arm64 3.12.3-1ubuntu0.17 [651 kB]
+#6 8.942 Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpython3-stdlib arm64 3.12.3-0ubuntu2.1 [10.1 kB]
+#6 8.943 Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 python3 arm64 3.12.3-0ubuntu2.1 [23.0 kB]
+#6 8.944 Get:12 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 imagemagick-6-common all 8:6.9.12.98+dfsg1-5.2build2 [69.5 kB]
+#6 8.945 Get:13 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickcore-6-headers all 8:6.9.12.98+dfsg1-5.2build2 [52.4 kB]
+#6 8.945 Get:14 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickwand-6-headers all 8:6.9.12.98+dfsg1-5.2build2 [10.2 kB]
+#6 8.946 Get:15 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagick++-6-headers all 8:6.9.12.98+dfsg1-5.2build2 [48.2 kB]
+#6 8.946 Get:16 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libfftw3-double3 arm64 3.3.10-1ubuntu3 [384 kB]
+#6 8.949 Get:17 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libaom3 arm64 3.8.2-2ubuntu0.2 [1,620 kB]
+#6 9.250 Get:18 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libheif-plugin-aomdec arm64 1.17.6-1ubuntu4.9 [11.7 kB]
+#6 9.250 Get:19 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libheif1 arm64 1.17.6-1ubuntu4.9 [261 kB]
+#6 9.251 Get:20 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 liblcms2-2 arm64 2.14-2ubuntu0.1 [161 kB]
+#6 9.252 Get:21 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 liblqr-1-0 arm64 0.4.2-2.1build2 [27.1 kB]
+#6 9.279 Get:22 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libltdl7 arm64 2.4.7-7build1 [40.4 kB]
+#6 9.283 Get:23 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libopenjp2-7 arm64 2.5.0-2ubuntu0.5 [171 kB]
+#6 9.299 Get:24 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libraw23t64 arm64 0.21.2-2.1ubuntu0.24.04.2 [383 kB]
+#6 9.423 Get:25 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebpdemux2 arm64 1.3.2-0.4build3 [12.3 kB]
+#6 9.423 Get:26 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebpmux3 arm64 1.3.2-0.4build3 [25.0 kB]
+#6 9.423 Get:27 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickcore-6.q16-7t64 arm64 8:6.9.12.98+dfsg1-5.2build2 [1,714 kB]
+#6 9.516 Get:28 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickwand-6.q16-7t64 arm64 8:6.9.12.98+dfsg1-5.2build2 [276 kB]
+#6 9.636 Get:29 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagick++-6.q16-9t64 arm64 8:6.9.12.98+dfsg1-5.2build2 [144 kB]
+#6 9.646 Get:30 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickcore-6-arch-config arm64 8:6.9.12.98+dfsg1-5.2build2 [28.0 kB]
+#6 9.646 Get:31 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdjvulibre-text all 3.5.28-2ubuntu0.24.04.2 [51.1 kB]
+#6 9.648 Get:32 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdjvulibre21 arm64 3.5.28-2ubuntu0.24.04.2 [608 kB]
+#6 9.667 Get:33 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libimath-3-1-29t64 arm64 3.1.9-3.1ubuntu2 [68.2 kB]
+#6 9.668 Get:34 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libopenexr-3-1-30 arm64 3.1.5-5.1build3 [939 kB]
+#6 9.825 Get:35 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwmflite-0.2-7 arm64 0.2.13-1.1build3 [68.6 kB]
+#6 9.827 Get:36 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickcore-6.q16-7-extra arm64 8:6.9.12.98+dfsg1-5.2build2 [67.7 kB]
+#6 9.836 Get:37 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libbz2-dev arm64 1.0.8-5.1ubuntu0.1 [35.8 kB]
+#6 9.836 Get:38 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdjvulibre-dev arm64 3.5.28-2ubuntu0.24.04.2 [2,489 kB]
+#6 10.02 Get:39 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libexif12 arm64 0.6.24-1ubuntu0.24.04.1 [86.8 kB]
+#6 10.03 Get:40 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libexif-dev arm64 0.6.24-1ubuntu0.24.04.1 [112 kB]
+#6 10.05 Get:41 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libbrotli-dev arm64 1.1.0-2ubuntu0.1 [360 kB]
+#6 10.07 Get:42 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 zlib1g-dev arm64 1:1.3.dfsg-3.1ubuntu2.3 [894 kB]
+#6 10.29 Get:43 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpng-dev arm64 1.6.43-5ubuntu0.7 [268 kB]
+#6 10.31 Get:44 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libfreetype-dev arm64 2.13.2+dfsg-1ubuntu0.2 [574 kB]
+#6 10.35 Get:45 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libopenjp2-7-dev arm64 2.5.0-2ubuntu0.5 [263 kB]
+#6 10.35 Get:46 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 liblcms2-dev arm64 2.14-2ubuntu0.1 [1,809 kB]
+#6 10.57 Get:47 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 liblqr-1-0-dev arm64 0.4.2-2.1build2 [68.7 kB]
+#6 10.57 Get:48 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 perl-modules-5.38 all 5.38.2-3.2ubuntu0.7 [3,110 kB]
+#6 10.82 Get:49 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libgdbm6t64 arm64 1.23-5.1build1 [34.4 kB]
+#6 10.82 Get:50 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libgdbm-compat4t64 arm64 1.23-5.1build1 [6,578 B]
+#6 10.82 Get:51 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libperl5.38t64 arm64 5.38.2-3.2ubuntu0.7 [4,777 kB]
+#6 11.51 Get:52 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 perl arm64 5.38.2-3.2ubuntu0.7 [231 kB]
+#6 11.52 Get:53 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 m4 arm64 1.4.19-4build1 [240 kB]
+#6 11.55 Get:54 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 autoconf all 2.71-3 [339 kB]
+#6 11.57 Get:55 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 autotools-dev all 20220109.1 [44.9 kB]
+#6 11.58 Get:56 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 automake all 1:1.16.5-1.3ubuntu1 [558 kB]
+#6 11.70 Get:57 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libltdl-dev arm64 2.4.7-7build1 [170 kB]
+#6 11.70 Get:58 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libimath-dev arm64 3.1.9-3.1ubuntu2 [115 kB]
+#6 11.70 Get:59 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libopenexr-dev arm64 3.1.5-5.1build3 [106 kB]
+#6 11.70 Get:60 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 gir1.2-glib-2.0 arm64 2.80.0-6ubuntu3.10 [182 kB]
+#6 11.70 Get:61 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcairo-gobject2 arm64 1.18.0-3build1 [127 kB]
+#6 11.70 Get:62 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 gir1.2-freedesktop arm64 1.80.1-1 [49.7 kB]
+#6 11.70 Get:63 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf2.0-common all 2.42.10+dfsg-3ubuntu3.3 [8,302 B]
+#6 11.70 Get:64 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf-2.0-0 arm64 2.42.10+dfsg-3ubuntu3.3 [146 kB]
+#6 11.71 Get:65 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 gir1.2-gdkpixbuf-2.0 arm64 2.42.10+dfsg-3ubuntu3.3 [9,486 B]
+#6 11.76 Get:66 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 librsvg2-2 arm64 2.58.0+dfsg-1ubuntu0.1 [2,037 kB]
+#6 11.94 Get:67 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 gir1.2-rsvg-2.0 arm64 2.58.0+dfsg-1ubuntu0.1 [11.1 kB]
+#6 11.94 Get:68 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 liblzo2-2 arm64 2.10-2build4 [50.6 kB]
+#6 11.95 Get:69 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcairo-script-interpreter2 arm64 1.18.0-3build1 [60.9 kB]
+#6 11.96 Get:70 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libexpat1-dev arm64 2.6.1-2ubuntu0.6 [134 kB]
+#6 11.97 Get:71 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 uuid-dev arm64 2.39.3-9ubuntu6.6 [34.8 kB]
+#6 11.97 Get:72 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libpkgconf3 arm64 1.8.1-2build1 [31.2 kB]
+#6 11.97 Get:73 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 pkgconf-bin arm64 1.8.1-2build1 [20.5 kB]
+#6 11.97 Get:74 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 pkgconf arm64 1.8.1-2build1 [16.8 kB]
+#6 11.98 Get:75 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libfontconfig-dev arm64 2.15.0-1.1ubuntu2 [165 kB]
+#6 11.99 Get:76 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libffi-dev arm64 3.4.6-1build1 [59.5 kB]
+#6 12.00 Get:77 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libglib2.0-bin arm64 2.80.0-6ubuntu3.10 [97.1 kB]
+#6 12.03 Get:78 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 python3-packaging all 24.0-1 [41.1 kB]
+#6 12.03 Get:79 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libglib2.0-dev-bin arm64 2.80.0-6ubuntu3.10 [138 kB]
+#6 12.04 Get:80 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libblkid-dev arm64 2.39.3-9ubuntu6.6 [219 kB]
+#6 12.06 Get:81 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsepol-dev arm64 3.5-2build1 [395 kB]
+#6 12.09 Get:82 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpcre2-8-0 arm64 10.42-4ubuntu2.2 [213 kB]
+#6 12.10 Get:83 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpcre2-16-0 arm64 10.42-4ubuntu2.2 [198 kB]
+#6 12.12 Get:84 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpcre2-32-0 arm64 10.42-4ubuntu2.2 [186 kB]
+#6 12.14 Get:85 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpcre2-posix3 arm64 10.42-4ubuntu2.2 [6,594 B]
+#6 12.14 Get:86 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpcre2-dev arm64 10.42-4ubuntu2.2 [680 kB]
+#6 12.19 Get:87 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libselinux1-dev arm64 3.5-2ubuntu2.1 [172 kB]
+#6 12.20 Get:88 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libmount-dev arm64 2.39.3-9ubuntu6.6 [14.9 kB]
+#6 12.20 Get:89 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgirepository-2.0-0 arm64 2.80.0-6ubuntu3.10 [71.6 kB]
+#6 12.21 Get:90 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libglib2.0-dev arm64 2.80.0-6ubuntu3.10 [1,964 kB]
+#6 12.62 Get:91 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libpixman-1-dev arm64 0.42.2-1build1 [228 kB]
+#6 12.63 Get:92 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 xorg-sgml-doctools all 1:1.11-1.1 [10.9 kB]
+#6 12.63 Get:93 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 x11proto-dev all 2023.2-1 [602 kB]
+#6 12.68 Get:94 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 x11proto-core-dev all 2023.2-1 [2,444 B]
+#6 12.68 Get:95 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libice-dev arm64 2:1.0.10-1build3 [52.3 kB]
+#6 12.68 Get:96 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsm-dev arm64 2:1.2.3-1build3 [18.9 kB]
+#6 12.68 Get:97 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxau-dev arm64 1:1.0.9-1build6 [10.0 kB]
+#6 12.68 Get:98 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxdmcp-dev arm64 1:1.1.3-0ubuntu6 [26.3 kB]
+#6 12.69 Get:99 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 xtrans-dev all 1.4.0-1 [68.9 kB]
+#6 12.69 Get:100 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libpthread-stubs0-dev arm64 0.4-1build3 [4,734 B]
+#6 12.69 Get:101 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb1-dev arm64 1.15-1ubuntu2 [91.2 kB]
+#6 12.83 Get:102 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libx11-dev arm64 2:1.8.7-1ubuntu0.1 [742 kB]
+#6 13.23 Get:103 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-render0-dev arm64 1.15-1ubuntu2 [20.9 kB]
+#6 13.23 Get:104 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-shm0-dev arm64 1.15-1ubuntu2 [8,750 B]
+#6 13.23 Get:105 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxext-dev arm64 2:1.3.4-1build2 [84.9 kB]
+#6 13.24 Get:106 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxrender-dev arm64 1:0.9.10-1.1build1 [26.9 kB]
+#6 13.24 Get:107 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcairo2-dev arm64 1.18.0-3build1 [41.1 kB]
+#6 13.24 Get:108 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf2.0-bin arm64 2.42.10+dfsg-3ubuntu3.3 [14.2 kB]
+#6 13.24 Get:109 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjbig-dev arm64 2.1-6.1ubuntu2 [27.5 kB]
+#6 13.24 Get:110 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 liblzma-dev arm64 5.6.1+really5.4.5-1ubuntu0.4 [178 kB]
+#6 13.26 Get:111 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libzstd-dev arm64 1.5.5+dfsg2-2build1.1 [344 kB]
+#6 13.38 Get:112 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebpdecoder3 arm64 1.3.2-0.4build3 [88.7 kB]
+#6 13.39 Get:113 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsharpyuv-dev arm64 1.3.2-0.4build3 [15.1 kB]
+#6 13.52 Get:114 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebp-dev arm64 1.3.2-0.4build3 [334 kB]
+#6 13.56 Get:115 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdeflate-dev arm64 1.19-1build1.1 [51.2 kB]
+#6 13.56 Get:116 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 liblerc-dev arm64 4.0.0+ds-4ubuntu2 [168 kB]
+#6 13.58 Get:117 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libtiff-dev arm64 4.5.1+git230720-4ubuntu2.5 [337 kB]
+#6 13.58 Get:118 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 gir1.2-glib-2.0-dev arm64 2.80.0-6ubuntu3.10 [848 kB]
+#6 13.74 Get:119 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf-2.0-dev arm64 2.42.10+dfsg-3ubuntu3.3 [47.9 kB]
+#6 13.74 Get:120 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 librsvg2-common arm64 2.58.0+dfsg-1ubuntu0.1 [11.5 kB]
+#6 13.74 Get:121 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 gir1.2-freedesktop-dev arm64 1.80.1-1 [28.8 kB]
+#6 13.74 Get:122 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 librsvg2-dev arm64 2.58.0+dfsg-1ubuntu0.1 [38.0 kB]
+#6 13.74 Get:123 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwmf-0.2-7 arm64 0.2.13-1.1build3 [90.2 kB]
+#6 13.74 Get:124 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwmf-dev arm64 0.2.13-1.1build3 [238 kB]
+#6 13.75 Get:125 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 icu-devtools arm64 74.2-1ubuntu3.1 [209 kB]
+#6 13.75 Get:126 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libicu-dev arm64 74.2-1ubuntu3.1 [11.9 MB]
+#6 15.07 Get:127 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libxml2-dev arm64 2.9.14+dfsg-1.3ubuntu3.10 [800 kB]
+#6 15.11 Get:128 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxt-dev arm64 1:1.2.1-1.2build1 [404 kB]
+#6 15.15 Get:129 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 pkg-config arm64 1.8.1-2build1 [7,264 B]
+#6 15.15 Get:130 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickcore-6.q16-dev arm64 8:6.9.12.98+dfsg1-5.2build2 [1,089 kB]
+#6 15.28 Get:131 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagickwand-6.q16-dev arm64 8:6.9.12.98+dfsg1-5.2build2 [351 kB]
+#6 15.29 Get:132 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagick++-6.q16-dev arm64 8:6.9.12.98+dfsg1-5.2build2 [142 kB]
+#6 15.30 Get:133 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmagick++-dev all 8:6.9.12.98+dfsg1-5.2build2 [1,030 B]
+#6 15.30 Get:134 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libuv1t64 arm64 1.48.0-1.1build1 [95.3 kB]
+#6 15.31 Get:135 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libarchive13t64 arm64 3.7.2-2ubuntu0.9 [378 kB]
+#6 15.34 Get:136 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjsoncpp25 arm64 1.9.5-6build1 [78.2 kB]
+#6 15.34 Get:137 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 librhash0 arm64 1.4.3-3build1 [126 kB]
+#6 15.35 Get:138 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 cmake-data all 3.28.3-1build7 [2,155 kB]
+#6 15.78 Get:139 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 cmake arm64 3.28.3-1build7 [10.3 MB]
+#6 16.83 Get:140 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libcurl4-openssl-dev arm64 8.5.0-2ubuntu10.16 [456 kB]
+#6 16.92 Get:141 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libssl-dev arm64 3.0.13-0ubuntu3.16 [2,379 kB]
+#6 17.29 debconf: delaying package configuration, since apt-utils is not installed
+#6 17.30 Fetched 75.6 MB in 10s (7,284 kB/s)
+#6 17.31 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12372 files and directories currently installed.)
+#6 17.32 Preparing to unpack .../perl-base_5.38.2-3.2ubuntu0.7_arm64.deb ...
+#6 17.32 Unpacking perl-base (5.38.2-3.2ubuntu0.7) over (5.38.2-3.2ubuntu0.6) ...
+#6 17.71 Setting up perl-base (5.38.2-3.2ubuntu0.7) ...
+#6 17.73 Selecting previously unselected package libpython3.12-minimal:arm64.
+#6 17.73 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12372 files and directories currently installed.)
+#6 17.73 Preparing to unpack .../libpython3.12-minimal_3.12.3-1ubuntu0.17_arm64.deb ...
+#6 17.73 Unpacking libpython3.12-minimal:arm64 (3.12.3-1ubuntu0.17) ...
+#6 17.77 Selecting previously unselected package python3.12-minimal.
+#6 17.77 Preparing to unpack .../python3.12-minimal_3.12.3-1ubuntu0.17_arm64.deb ...
+#6 17.77 Unpacking python3.12-minimal (3.12.3-1ubuntu0.17) ...
+#6 17.80 Setting up libpython3.12-minimal:arm64 (3.12.3-1ubuntu0.17) ...
+#6 17.81 Setting up python3.12-minimal (3.12.3-1ubuntu0.17) ...
+#6 18.17 Selecting previously unselected package python3-minimal.
+#6 18.17 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12681 files and directories currently installed.)
+#6 18.17 Preparing to unpack .../0-python3-minimal_3.12.3-0ubuntu2.1_arm64.deb ...
+#6 18.17 Unpacking python3-minimal (3.12.3-0ubuntu2.1) ...
+#6 18.18 Selecting previously unselected package media-types.
+#6 18.19 Preparing to unpack .../1-media-types_10.1.0_all.deb ...
+#6 18.19 Unpacking media-types (10.1.0) ...
+#6 18.20 Selecting previously unselected package netbase.
+#6 18.20 Preparing to unpack .../2-netbase_6.4_all.deb ...
+#6 18.20 Unpacking netbase (6.4) ...
+#6 18.21 Selecting previously unselected package libsqlite3-0:arm64.
+#6 18.21 Preparing to unpack .../3-libsqlite3-0_3.45.1-1ubuntu2.9_arm64.deb ...
+#6 18.21 Unpacking libsqlite3-0:arm64 (3.45.1-1ubuntu2.9) ...
+#6 18.22 Selecting previously unselected package libpython3.12-stdlib:arm64.
+#6 18.22 Preparing to unpack .../4-libpython3.12-stdlib_3.12.3-1ubuntu0.17_arm64.deb ...
+#6 18.23 Unpacking libpython3.12-stdlib:arm64 (3.12.3-1ubuntu0.17) ...
+#6 18.27 Selecting previously unselected package python3.12.
+#6 18.28 Preparing to unpack .../5-python3.12_3.12.3-1ubuntu0.17_arm64.deb ...
+#6 18.28 Unpacking python3.12 (3.12.3-1ubuntu0.17) ...
+#6 18.29 Selecting previously unselected package libpython3-stdlib:arm64.
+#6 18.29 Preparing to unpack .../6-libpython3-stdlib_3.12.3-0ubuntu2.1_arm64.deb ...
+#6 18.29 Unpacking libpython3-stdlib:arm64 (3.12.3-0ubuntu2.1) ...
+#6 18.30 Setting up python3-minimal (3.12.3-0ubuntu2.1) ...
+#6 18.37 Selecting previously unselected package python3.
+#6 18.37 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 13123 files and directories currently installed.)
+#6 18.37 Preparing to unpack .../00-python3_3.12.3-0ubuntu2.1_arm64.deb ...
+#6 18.38 Unpacking python3 (3.12.3-0ubuntu2.1) ...
+#6 18.38 Selecting previously unselected package imagemagick-6-common.
+#6 18.39 Preparing to unpack .../01-imagemagick-6-common_8%3a6.9.12.98+dfsg1-5.2build2_all.deb ...
+#6 18.39 Unpacking imagemagick-6-common (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.40 Selecting previously unselected package libmagickcore-6-headers.
+#6 18.40 Preparing to unpack .../02-libmagickcore-6-headers_8%3a6.9.12.98+dfsg1-5.2build2_all.deb ...
+#6 18.40 Unpacking libmagickcore-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.41 Selecting previously unselected package libmagickwand-6-headers.
+#6 18.41 Preparing to unpack .../03-libmagickwand-6-headers_8%3a6.9.12.98+dfsg1-5.2build2_all.deb ...
+#6 18.42 Unpacking libmagickwand-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.42 Selecting previously unselected package libmagick++-6-headers.
+#6 18.42 Preparing to unpack .../04-libmagick++-6-headers_8%3a6.9.12.98+dfsg1-5.2build2_all.deb ...
+#6 18.43 Unpacking libmagick++-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.43 Selecting previously unselected package libfftw3-double3:arm64.
+#6 18.44 Preparing to unpack .../05-libfftw3-double3_3.3.10-1ubuntu3_arm64.deb ...
+#6 18.44 Unpacking libfftw3-double3:arm64 (3.3.10-1ubuntu3) ...
+#6 18.45 Selecting previously unselected package libaom3:arm64.
+#6 18.45 Preparing to unpack .../06-libaom3_3.8.2-2ubuntu0.2_arm64.deb ...
+#6 18.45 Unpacking libaom3:arm64 (3.8.2-2ubuntu0.2) ...
+#6 18.47 Selecting previously unselected package libheif-plugin-aomdec:arm64.
+#6 18.47 Preparing to unpack .../07-libheif-plugin-aomdec_1.17.6-1ubuntu4.9_arm64.deb ...
+#6 18.47 Unpacking libheif-plugin-aomdec:arm64 (1.17.6-1ubuntu4.9) ...
+#6 18.48 Selecting previously unselected package libheif1:arm64.
+#6 18.48 Preparing to unpack .../08-libheif1_1.17.6-1ubuntu4.9_arm64.deb ...
+#6 18.48 Unpacking libheif1:arm64 (1.17.6-1ubuntu4.9) ...
+#6 18.50 Selecting previously unselected package liblcms2-2:arm64.
+#6 18.50 Preparing to unpack .../09-liblcms2-2_2.14-2ubuntu0.1_arm64.deb ...
+#6 18.50 Unpacking liblcms2-2:arm64 (2.14-2ubuntu0.1) ...
+#6 18.51 Selecting previously unselected package liblqr-1-0:arm64.
+#6 18.51 Preparing to unpack .../10-liblqr-1-0_0.4.2-2.1build2_arm64.deb ...
+#6 18.51 Unpacking liblqr-1-0:arm64 (0.4.2-2.1build2) ...
+#6 18.52 Selecting previously unselected package libltdl7:arm64.
+#6 18.52 Preparing to unpack .../11-libltdl7_2.4.7-7build1_arm64.deb ...
+#6 18.52 Unpacking libltdl7:arm64 (2.4.7-7build1) ...
+#6 18.53 Selecting previously unselected package libopenjp2-7:arm64.
+#6 18.53 Preparing to unpack .../12-libopenjp2-7_2.5.0-2ubuntu0.5_arm64.deb ...
+#6 18.53 Unpacking libopenjp2-7:arm64 (2.5.0-2ubuntu0.5) ...
+#6 18.54 Selecting previously unselected package libraw23t64:arm64.
+#6 18.54 Preparing to unpack .../13-libraw23t64_0.21.2-2.1ubuntu0.24.04.2_arm64.deb ...
+#6 18.54 Unpacking libraw23t64:arm64 (0.21.2-2.1ubuntu0.24.04.2) ...
+#6 18.56 Selecting previously unselected package libwebpdemux2:arm64.
+#6 18.56 Preparing to unpack .../14-libwebpdemux2_1.3.2-0.4build3_arm64.deb ...
+#6 18.56 Unpacking libwebpdemux2:arm64 (1.3.2-0.4build3) ...
+#6 18.57 Selecting previously unselected package libwebpmux3:arm64.
+#6 18.57 Preparing to unpack .../15-libwebpmux3_1.3.2-0.4build3_arm64.deb ...
+#6 18.57 Unpacking libwebpmux3:arm64 (1.3.2-0.4build3) ...
+#6 18.58 Selecting previously unselected package libmagickcore-6.q16-7t64:arm64.
+#6 18.58 Preparing to unpack .../16-libmagickcore-6.q16-7t64_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 18.58 Unpacking libmagickcore-6.q16-7t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.63 Selecting previously unselected package libmagickwand-6.q16-7t64:arm64.
+#6 18.63 Preparing to unpack .../17-libmagickwand-6.q16-7t64_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 18.63 Unpacking libmagickwand-6.q16-7t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.64 Selecting previously unselected package libmagick++-6.q16-9t64:arm64.
+#6 18.64 Preparing to unpack .../18-libmagick++-6.q16-9t64_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 18.64 Unpacking libmagick++-6.q16-9t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.65 Selecting previously unselected package libmagickcore-6-arch-config:arm64.
+#6 18.65 Preparing to unpack .../19-libmagickcore-6-arch-config_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 18.66 Unpacking libmagickcore-6-arch-config:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.66 Selecting previously unselected package libdjvulibre-text.
+#6 18.66 Preparing to unpack .../20-libdjvulibre-text_3.5.28-2ubuntu0.24.04.2_all.deb ...
+#6 18.67 Unpacking libdjvulibre-text (3.5.28-2ubuntu0.24.04.2) ...
+#6 18.68 Selecting previously unselected package libdjvulibre21:arm64.
+#6 18.68 Preparing to unpack .../21-libdjvulibre21_3.5.28-2ubuntu0.24.04.2_arm64.deb ...
+#6 18.68 Unpacking libdjvulibre21:arm64 (3.5.28-2ubuntu0.24.04.2) ...
+#6 18.69 Selecting previously unselected package libimath-3-1-29t64:arm64.
+#6 18.70 Preparing to unpack .../22-libimath-3-1-29t64_3.1.9-3.1ubuntu2_arm64.deb ...
+#6 18.70 Unpacking libimath-3-1-29t64:arm64 (3.1.9-3.1ubuntu2) ...
+#6 18.71 Selecting previously unselected package libopenexr-3-1-30:arm64.
+#6 18.71 Preparing to unpack .../23-libopenexr-3-1-30_3.1.5-5.1build3_arm64.deb ...
+#6 18.71 Unpacking libopenexr-3-1-30:arm64 (3.1.5-5.1build3) ...
+#6 18.74 Selecting previously unselected package libwmflite-0.2-7:arm64.
+#6 18.74 Preparing to unpack .../24-libwmflite-0.2-7_0.2.13-1.1build3_arm64.deb ...
+#6 18.75 Unpacking libwmflite-0.2-7:arm64 (0.2.13-1.1build3) ...
+#6 18.76 Selecting previously unselected package libmagickcore-6.q16-7-extra:arm64.
+#6 18.76 Preparing to unpack .../25-libmagickcore-6.q16-7-extra_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 18.76 Unpacking libmagickcore-6.q16-7-extra:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 18.77 Selecting previously unselected package libbz2-dev:arm64.
+#6 18.77 Preparing to unpack .../26-libbz2-dev_1.0.8-5.1ubuntu0.1_arm64.deb ...
+#6 18.77 Unpacking libbz2-dev:arm64 (1.0.8-5.1ubuntu0.1) ...
+#6 18.78 Selecting previously unselected package libdjvulibre-dev:arm64.
+#6 18.79 Preparing to unpack .../27-libdjvulibre-dev_3.5.28-2ubuntu0.24.04.2_arm64.deb ...
+#6 18.79 Unpacking libdjvulibre-dev:arm64 (3.5.28-2ubuntu0.24.04.2) ...
+#6 18.82 Selecting previously unselected package libexif12:arm64.
+#6 18.82 Preparing to unpack .../28-libexif12_0.6.24-1ubuntu0.24.04.1_arm64.deb ...
+#6 18.82 Unpacking libexif12:arm64 (0.6.24-1ubuntu0.24.04.1) ...
+#6 18.83 Selecting previously unselected package libexif-dev:arm64.
+#6 18.83 Preparing to unpack .../29-libexif-dev_0.6.24-1ubuntu0.24.04.1_arm64.deb ...
+#6 18.84 Unpacking libexif-dev:arm64 (0.6.24-1ubuntu0.24.04.1) ...
+#6 18.85 Selecting previously unselected package libbrotli-dev:arm64.
+#6 18.85 Preparing to unpack .../30-libbrotli-dev_1.1.0-2ubuntu0.1_arm64.deb ...
+#6 18.85 Unpacking libbrotli-dev:arm64 (1.1.0-2ubuntu0.1) ...
+#6 18.87 Selecting previously unselected package zlib1g-dev:arm64.
+#6 18.87 Preparing to unpack .../31-zlib1g-dev_1%3a1.3.dfsg-3.1ubuntu2.3_arm64.deb ...
+#6 18.87 Unpacking zlib1g-dev:arm64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+#6 18.88 Selecting previously unselected package libpng-dev:arm64.
+#6 18.88 Preparing to unpack .../32-libpng-dev_1.6.43-5ubuntu0.7_arm64.deb ...
+#6 18.88 Unpacking libpng-dev:arm64 (1.6.43-5ubuntu0.7) ...
+#6 18.97 Selecting previously unselected package libfreetype-dev:arm64.
+#6 18.98 Preparing to unpack .../33-libfreetype-dev_2.13.2+dfsg-1ubuntu0.2_arm64.deb ...
+#6 18.98 Unpacking libfreetype-dev:arm64 (2.13.2+dfsg-1ubuntu0.2) ...
+#6 19.01 Selecting previously unselected package libopenjp2-7-dev:arm64.
+#6 19.01 Preparing to unpack .../34-libopenjp2-7-dev_2.5.0-2ubuntu0.5_arm64.deb ...
+#6 19.01 Unpacking libopenjp2-7-dev:arm64 (2.5.0-2ubuntu0.5) ...
+#6 19.02 Selecting previously unselected package liblcms2-dev:arm64.
+#6 19.02 Preparing to unpack .../35-liblcms2-dev_2.14-2ubuntu0.1_arm64.deb ...
+#6 19.02 Unpacking liblcms2-dev:arm64 (2.14-2ubuntu0.1) ...
+#6 19.04 Selecting previously unselected package liblqr-1-0-dev:arm64.
+#6 19.04 Preparing to unpack .../36-liblqr-1-0-dev_0.4.2-2.1build2_arm64.deb ...
+#6 19.04 Unpacking liblqr-1-0-dev:arm64 (0.4.2-2.1build2) ...
+#6 19.06 Selecting previously unselected package perl-modules-5.38.
+#6 19.06 Preparing to unpack .../37-perl-modules-5.38_5.38.2-3.2ubuntu0.7_all.deb ...
+#6 19.07 Unpacking perl-modules-5.38 (5.38.2-3.2ubuntu0.7) ...
+#6 19.21 Selecting previously unselected package libgdbm6t64:arm64.
+#6 19.21 Preparing to unpack .../38-libgdbm6t64_1.23-5.1build1_arm64.deb ...
+#6 19.22 Unpacking libgdbm6t64:arm64 (1.23-5.1build1) ...
+#6 19.23 Selecting previously unselected package libgdbm-compat4t64:arm64.
+#6 19.23 Preparing to unpack .../39-libgdbm-compat4t64_1.23-5.1build1_arm64.deb ...
+#6 19.23 Unpacking libgdbm-compat4t64:arm64 (1.23-5.1build1) ...
+#6 19.24 Selecting previously unselected package libperl5.38t64:arm64.
+#6 19.24 Preparing to unpack .../40-libperl5.38t64_5.38.2-3.2ubuntu0.7_arm64.deb ...
+#6 19.24 Unpacking libperl5.38t64:arm64 (5.38.2-3.2ubuntu0.7) ...
+#6 19.37 Selecting previously unselected package perl.
+#6 19.37 Preparing to unpack .../41-perl_5.38.2-3.2ubuntu0.7_arm64.deb ...
+#6 19.37 Unpacking perl (5.38.2-3.2ubuntu0.7) ...
+#6 19.39 Selecting previously unselected package m4.
+#6 19.39 Preparing to unpack .../42-m4_1.4.19-4build1_arm64.deb ...
+#6 19.39 Unpacking m4 (1.4.19-4build1) ...
+#6 19.41 Selecting previously unselected package autoconf.
+#6 19.41 Preparing to unpack .../43-autoconf_2.71-3_all.deb ...
+#6 19.41 Unpacking autoconf (2.71-3) ...
+#6 19.43 Selecting previously unselected package autotools-dev.
+#6 19.43 Preparing to unpack .../44-autotools-dev_20220109.1_all.deb ...
+#6 19.43 Unpacking autotools-dev (20220109.1) ...
+#6 19.45 Selecting previously unselected package automake.
+#6 19.45 Preparing to unpack .../45-automake_1%3a1.16.5-1.3ubuntu1_all.deb ...
+#6 19.45 Unpacking automake (1:1.16.5-1.3ubuntu1) ...
+#6 19.47 Selecting previously unselected package libltdl-dev:arm64.
+#6 19.47 Preparing to unpack .../46-libltdl-dev_2.4.7-7build1_arm64.deb ...
+#6 19.47 Unpacking libltdl-dev:arm64 (2.4.7-7build1) ...
+#6 19.49 Selecting previously unselected package libimath-dev:arm64.
+#6 19.49 Preparing to unpack .../47-libimath-dev_3.1.9-3.1ubuntu2_arm64.deb ...
+#6 19.49 Unpacking libimath-dev:arm64 (3.1.9-3.1ubuntu2) ...
+#6 19.51 Selecting previously unselected package libopenexr-dev.
+#6 19.51 Preparing to unpack .../48-libopenexr-dev_3.1.5-5.1build3_arm64.deb ...
+#6 19.51 Unpacking libopenexr-dev (3.1.5-5.1build3) ...
+#6 19.53 Selecting previously unselected package gir1.2-glib-2.0:arm64.
+#6 19.53 Preparing to unpack .../49-gir1.2-glib-2.0_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 19.53 Unpacking gir1.2-glib-2.0:arm64 (2.80.0-6ubuntu3.10) ...
+#6 19.55 Selecting previously unselected package libcairo-gobject2:arm64.
+#6 19.55 Preparing to unpack .../50-libcairo-gobject2_1.18.0-3build1_arm64.deb ...
+#6 19.55 Unpacking libcairo-gobject2:arm64 (1.18.0-3build1) ...
+#6 19.56 Selecting previously unselected package gir1.2-freedesktop:arm64.
+#6 19.56 Preparing to unpack .../51-gir1.2-freedesktop_1.80.1-1_arm64.deb ...
+#6 19.57 Unpacking gir1.2-freedesktop:arm64 (1.80.1-1) ...
+#6 19.58 Selecting previously unselected package libgdk-pixbuf2.0-common.
+#6 19.58 Preparing to unpack .../52-libgdk-pixbuf2.0-common_2.42.10+dfsg-3ubuntu3.3_all.deb ...
+#6 19.58 Unpacking libgdk-pixbuf2.0-common (2.42.10+dfsg-3ubuntu3.3) ...
+#6 19.59 Selecting previously unselected package libgdk-pixbuf-2.0-0:arm64.
+#6 19.59 Preparing to unpack .../53-libgdk-pixbuf-2.0-0_2.42.10+dfsg-3ubuntu3.3_arm64.deb ...
+#6 19.59 Unpacking libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 19.60 Selecting previously unselected package gir1.2-gdkpixbuf-2.0:arm64.
+#6 19.61 Preparing to unpack .../54-gir1.2-gdkpixbuf-2.0_2.42.10+dfsg-3ubuntu3.3_arm64.deb ...
+#6 19.61 Unpacking gir1.2-gdkpixbuf-2.0:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 19.62 Selecting previously unselected package librsvg2-2:arm64.
+#6 19.62 Preparing to unpack .../55-librsvg2-2_2.58.0+dfsg-1ubuntu0.1_arm64.deb ...
+#6 19.62 Unpacking librsvg2-2:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 19.65 Selecting previously unselected package gir1.2-rsvg-2.0:arm64.
+#6 19.65 Preparing to unpack .../56-gir1.2-rsvg-2.0_2.58.0+dfsg-1ubuntu0.1_arm64.deb ...
+#6 19.65 Unpacking gir1.2-rsvg-2.0:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 19.66 Selecting previously unselected package liblzo2-2:arm64.
+#6 19.66 Preparing to unpack .../57-liblzo2-2_2.10-2build4_arm64.deb ...
+#6 19.66 Unpacking liblzo2-2:arm64 (2.10-2build4) ...
+#6 19.67 Selecting previously unselected package libcairo-script-interpreter2:arm64.
+#6 19.67 Preparing to unpack .../58-libcairo-script-interpreter2_1.18.0-3build1_arm64.deb ...
+#6 19.67 Unpacking libcairo-script-interpreter2:arm64 (1.18.0-3build1) ...
+#6 19.68 Selecting previously unselected package libexpat1-dev:arm64.
+#6 19.68 Preparing to unpack .../59-libexpat1-dev_2.6.1-2ubuntu0.6_arm64.deb ...
+#6 19.68 Unpacking libexpat1-dev:arm64 (2.6.1-2ubuntu0.6) ...
+#6 19.69 Selecting previously unselected package uuid-dev:arm64.
+#6 19.69 Preparing to unpack .../60-uuid-dev_2.39.3-9ubuntu6.6_arm64.deb ...
+#6 19.69 Unpacking uuid-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 19.70 Selecting previously unselected package libpkgconf3:arm64.
+#6 19.70 Preparing to unpack .../61-libpkgconf3_1.8.1-2build1_arm64.deb ...
+#6 19.70 Unpacking libpkgconf3:arm64 (1.8.1-2build1) ...
+#6 19.71 Selecting previously unselected package pkgconf-bin.
+#6 19.71 Preparing to unpack .../62-pkgconf-bin_1.8.1-2build1_arm64.deb ...
+#6 19.71 Unpacking pkgconf-bin (1.8.1-2build1) ...
+#6 19.72 Selecting previously unselected package pkgconf:arm64.
+#6 19.72 Preparing to unpack .../63-pkgconf_1.8.1-2build1_arm64.deb ...
+#6 19.72 Unpacking pkgconf:arm64 (1.8.1-2build1) ...
+#6 19.73 Selecting previously unselected package libfontconfig-dev:arm64.
+#6 19.74 Preparing to unpack .../64-libfontconfig-dev_2.15.0-1.1ubuntu2_arm64.deb ...
+#6 19.74 Unpacking libfontconfig-dev:arm64 (2.15.0-1.1ubuntu2) ...
+#6 19.75 Selecting previously unselected package libffi-dev:arm64.
+#6 19.75 Preparing to unpack .../65-libffi-dev_3.4.6-1build1_arm64.deb ...
+#6 19.75 Unpacking libffi-dev:arm64 (3.4.6-1build1) ...
+#6 19.76 Selecting previously unselected package libglib2.0-bin.
+#6 19.76 Preparing to unpack .../66-libglib2.0-bin_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 19.76 Unpacking libglib2.0-bin (2.80.0-6ubuntu3.10) ...
+#6 19.77 Selecting previously unselected package python3-packaging.
+#6 19.77 Preparing to unpack .../67-python3-packaging_24.0-1_all.deb ...
+#6 19.77 Unpacking python3-packaging (24.0-1) ...
+#6 19.78 Selecting previously unselected package libglib2.0-dev-bin.
+#6 19.78 Preparing to unpack .../68-libglib2.0-dev-bin_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 19.78 Unpacking libglib2.0-dev-bin (2.80.0-6ubuntu3.10) ...
+#6 19.79 Selecting previously unselected package libblkid-dev:arm64.
+#6 19.80 Preparing to unpack .../69-libblkid-dev_2.39.3-9ubuntu6.6_arm64.deb ...
+#6 19.80 Unpacking libblkid-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 19.81 Selecting previously unselected package libsepol-dev:arm64.
+#6 19.81 Preparing to unpack .../70-libsepol-dev_3.5-2build1_arm64.deb ...
+#6 19.81 Unpacking libsepol-dev:arm64 (3.5-2build1) ...
+#6 19.83 Preparing to unpack .../71-libpcre2-8-0_10.42-4ubuntu2.2_arm64.deb ...
+#6 19.83 Unpacking libpcre2-8-0:arm64 (10.42-4ubuntu2.2) over (10.42-4ubuntu2.1) ...
+#6 19.85 Setting up libpcre2-8-0:arm64 (10.42-4ubuntu2.2) ...
+#6 19.87 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 17074 files and directories currently installed.)
+#6 19.87 Preparing to unpack .../00-libpcre2-16-0_10.42-4ubuntu2.2_arm64.deb ...
+#6 19.88 Unpacking libpcre2-16-0:arm64 (10.42-4ubuntu2.2) over (10.42-4ubuntu2.1) ...
+#6 19.89 Preparing to unpack .../01-libpcre2-32-0_10.42-4ubuntu2.2_arm64.deb ...
+#6 19.89 Unpacking libpcre2-32-0:arm64 (10.42-4ubuntu2.2) over (10.42-4ubuntu2.1) ...
+#6 19.91 Preparing to unpack .../02-libpcre2-posix3_10.42-4ubuntu2.2_arm64.deb ...
+#6 19.91 Unpacking libpcre2-posix3:arm64 (10.42-4ubuntu2.2) over (10.42-4ubuntu2.1) ...
+#6 19.92 Selecting previously unselected package libpcre2-dev:arm64.
+#6 19.92 Preparing to unpack .../03-libpcre2-dev_10.42-4ubuntu2.2_arm64.deb ...
+#6 19.92 Unpacking libpcre2-dev:arm64 (10.42-4ubuntu2.2) ...
+#6 19.94 Selecting previously unselected package libselinux1-dev:arm64.
+#6 19.94 Preparing to unpack .../04-libselinux1-dev_3.5-2ubuntu2.1_arm64.deb ...
+#6 19.94 Unpacking libselinux1-dev:arm64 (3.5-2ubuntu2.1) ...
+#6 19.95 Selecting previously unselected package libmount-dev:arm64.
+#6 19.95 Preparing to unpack .../05-libmount-dev_2.39.3-9ubuntu6.6_arm64.deb ...
+#6 19.96 Unpacking libmount-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 19.96 Selecting previously unselected package libgirepository-2.0-0:arm64.
+#6 19.97 Preparing to unpack .../06-libgirepository-2.0-0_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 19.97 Unpacking libgirepository-2.0-0:arm64 (2.80.0-6ubuntu3.10) ...
+#6 19.98 Selecting previously unselected package libglib2.0-dev:arm64.
+#6 19.98 Preparing to unpack .../07-libglib2.0-dev_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 19.98 Unpacking libglib2.0-dev:arm64 (2.80.0-6ubuntu3.10) ...
+#6 20.03 Selecting previously unselected package libpixman-1-dev:arm64.
+#6 20.03 Preparing to unpack .../08-libpixman-1-dev_0.42.2-1build1_arm64.deb ...
+#6 20.03 Unpacking libpixman-1-dev:arm64 (0.42.2-1build1) ...
+#6 20.04 Selecting previously unselected package xorg-sgml-doctools.
+#6 20.04 Preparing to unpack .../09-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...
+#6 20.04 Unpacking xorg-sgml-doctools (1:1.11-1.1) ...
+#6 20.05 Selecting previously unselected package x11proto-dev.
+#6 20.05 Preparing to unpack .../10-x11proto-dev_2023.2-1_all.deb ...
+#6 20.05 Unpacking x11proto-dev (2023.2-1) ...
+#6 20.07 Selecting previously unselected package x11proto-core-dev.
+#6 20.07 Preparing to unpack .../11-x11proto-core-dev_2023.2-1_all.deb ...
+#6 20.07 Unpacking x11proto-core-dev (2023.2-1) ...
+#6 20.08 Selecting previously unselected package libice-dev:arm64.
+#6 20.08 Preparing to unpack .../12-libice-dev_2%3a1.0.10-1build3_arm64.deb ...
+#6 20.08 Unpacking libice-dev:arm64 (2:1.0.10-1build3) ...
+#6 20.09 Selecting previously unselected package libsm-dev:arm64.
+#6 20.09 Preparing to unpack .../13-libsm-dev_2%3a1.2.3-1build3_arm64.deb ...
+#6 20.09 Unpacking libsm-dev:arm64 (2:1.2.3-1build3) ...
+#6 20.10 Selecting previously unselected package libxau-dev:arm64.
+#6 20.10 Preparing to unpack .../14-libxau-dev_1%3a1.0.9-1build6_arm64.deb ...
+#6 20.10 Unpacking libxau-dev:arm64 (1:1.0.9-1build6) ...
+#6 20.11 Selecting previously unselected package libxdmcp-dev:arm64.
+#6 20.11 Preparing to unpack .../15-libxdmcp-dev_1%3a1.1.3-0ubuntu6_arm64.deb ...
+#6 20.11 Unpacking libxdmcp-dev:arm64 (1:1.1.3-0ubuntu6) ...
+#6 20.12 Selecting previously unselected package xtrans-dev.
+#6 20.12 Preparing to unpack .../16-xtrans-dev_1.4.0-1_all.deb ...
+#6 20.12 Unpacking xtrans-dev (1.4.0-1) ...
+#6 20.13 Selecting previously unselected package libpthread-stubs0-dev:arm64.
+#6 20.13 Preparing to unpack .../17-libpthread-stubs0-dev_0.4-1build3_arm64.deb ...
+#6 20.13 Unpacking libpthread-stubs0-dev:arm64 (0.4-1build3) ...
+#6 20.14 Selecting previously unselected package libxcb1-dev:arm64.
+#6 20.14 Preparing to unpack .../18-libxcb1-dev_1.15-1ubuntu2_arm64.deb ...
+#6 20.14 Unpacking libxcb1-dev:arm64 (1.15-1ubuntu2) ...
+#6 20.15 Selecting previously unselected package libx11-dev:arm64.
+#6 20.15 Preparing to unpack .../19-libx11-dev_2%3a1.8.7-1ubuntu0.1_arm64.deb ...
+#6 20.15 Unpacking libx11-dev:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 20.17 Selecting previously unselected package libxcb-render0-dev:arm64.
+#6 20.17 Preparing to unpack .../20-libxcb-render0-dev_1.15-1ubuntu2_arm64.deb ...
+#6 20.17 Unpacking libxcb-render0-dev:arm64 (1.15-1ubuntu2) ...
+#6 20.18 Selecting previously unselected package libxcb-shm0-dev:arm64.
+#6 20.18 Preparing to unpack .../21-libxcb-shm0-dev_1.15-1ubuntu2_arm64.deb ...
+#6 20.18 Unpacking libxcb-shm0-dev:arm64 (1.15-1ubuntu2) ...
+#6 20.19 Selecting previously unselected package libxext-dev:arm64.
+#6 20.19 Preparing to unpack .../22-libxext-dev_2%3a1.3.4-1build2_arm64.deb ...
+#6 20.19 Unpacking libxext-dev:arm64 (2:1.3.4-1build2) ...
+#6 20.20 Selecting previously unselected package libxrender-dev:arm64.
+#6 20.20 Preparing to unpack .../23-libxrender-dev_1%3a0.9.10-1.1build1_arm64.deb ...
+#6 20.20 Unpacking libxrender-dev:arm64 (1:0.9.10-1.1build1) ...
+#6 20.21 Selecting previously unselected package libcairo2-dev:arm64.
+#6 20.21 Preparing to unpack .../24-libcairo2-dev_1.18.0-3build1_arm64.deb ...
+#6 20.22 Unpacking libcairo2-dev:arm64 (1.18.0-3build1) ...
+#6 20.22 Selecting previously unselected package libgdk-pixbuf2.0-bin.
+#6 20.23 Preparing to unpack .../25-libgdk-pixbuf2.0-bin_2.42.10+dfsg-3ubuntu3.3_arm64.deb ...
+#6 20.23 Unpacking libgdk-pixbuf2.0-bin (2.42.10+dfsg-3ubuntu3.3) ...
+#6 20.24 Selecting previously unselected package libjbig-dev:arm64.
+#6 20.24 Preparing to unpack .../26-libjbig-dev_2.1-6.1ubuntu2_arm64.deb ...
+#6 20.24 Unpacking libjbig-dev:arm64 (2.1-6.1ubuntu2) ...
+#6 20.25 Selecting previously unselected package liblzma-dev:arm64.
+#6 20.25 Preparing to unpack .../27-liblzma-dev_5.6.1+really5.4.5-1ubuntu0.4_arm64.deb ...
+#6 20.25 Unpacking liblzma-dev:arm64 (5.6.1+really5.4.5-1ubuntu0.4) ...
+#6 20.26 Selecting previously unselected package libzstd-dev:arm64.
+#6 20.26 Preparing to unpack .../28-libzstd-dev_1.5.5+dfsg2-2build1.1_arm64.deb ...
+#6 20.27 Unpacking libzstd-dev:arm64 (1.5.5+dfsg2-2build1.1) ...
+#6 20.28 Selecting previously unselected package libwebpdecoder3:arm64.
+#6 20.28 Preparing to unpack .../29-libwebpdecoder3_1.3.2-0.4build3_arm64.deb ...
+#6 20.28 Unpacking libwebpdecoder3:arm64 (1.3.2-0.4build3) ...
+#6 20.29 Selecting previously unselected package libsharpyuv-dev:arm64.
+#6 20.29 Preparing to unpack .../30-libsharpyuv-dev_1.3.2-0.4build3_arm64.deb ...
+#6 20.29 Unpacking libsharpyuv-dev:arm64 (1.3.2-0.4build3) ...
+#6 20.30 Selecting previously unselected package libwebp-dev:arm64.
+#6 20.30 Preparing to unpack .../31-libwebp-dev_1.3.2-0.4build3_arm64.deb ...
+#6 20.30 Unpacking libwebp-dev:arm64 (1.3.2-0.4build3) ...
+#6 20.32 Selecting previously unselected package libdeflate-dev:arm64.
+#6 20.32 Preparing to unpack .../32-libdeflate-dev_1.19-1build1.1_arm64.deb ...
+#6 20.32 Unpacking libdeflate-dev:arm64 (1.19-1build1.1) ...
+#6 20.33 Selecting previously unselected package liblerc-dev:arm64.
+#6 20.33 Preparing to unpack .../33-liblerc-dev_4.0.0+ds-4ubuntu2_arm64.deb ...
+#6 20.33 Unpacking liblerc-dev:arm64 (4.0.0+ds-4ubuntu2) ...
+#6 20.34 Selecting previously unselected package libtiff-dev:arm64.
+#6 20.34 Preparing to unpack .../34-libtiff-dev_4.5.1+git230720-4ubuntu2.5_arm64.deb ...
+#6 20.34 Unpacking libtiff-dev:arm64 (4.5.1+git230720-4ubuntu2.5) ...
+#6 20.35 Selecting previously unselected package gir1.2-glib-2.0-dev:arm64.
+#6 20.36 Preparing to unpack .../35-gir1.2-glib-2.0-dev_2.80.0-6ubuntu3.10_arm64.deb ...
+#6 20.36 Unpacking gir1.2-glib-2.0-dev:arm64 (2.80.0-6ubuntu3.10) ...
+#6 20.39 Selecting previously unselected package libgdk-pixbuf-2.0-dev:arm64.
+#6 20.39 Preparing to unpack .../36-libgdk-pixbuf-2.0-dev_2.42.10+dfsg-3ubuntu3.3_arm64.deb ...
+#6 20.39 Unpacking libgdk-pixbuf-2.0-dev:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 20.40 Selecting previously unselected package librsvg2-common:arm64.
+#6 20.40 Preparing to unpack .../37-librsvg2-common_2.58.0+dfsg-1ubuntu0.1_arm64.deb ...
+#6 20.40 Unpacking librsvg2-common:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 20.41 Selecting previously unselected package gir1.2-freedesktop-dev:arm64.
+#6 20.41 Preparing to unpack .../38-gir1.2-freedesktop-dev_1.80.1-1_arm64.deb ...
+#6 20.41 Unpacking gir1.2-freedesktop-dev:arm64 (1.80.1-1) ...
+#6 20.42 Selecting previously unselected package librsvg2-dev:arm64.
+#6 20.42 Preparing to unpack .../39-librsvg2-dev_2.58.0+dfsg-1ubuntu0.1_arm64.deb ...
+#6 20.43 Unpacking librsvg2-dev:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 20.43 Selecting previously unselected package libwmf-0.2-7:arm64.
+#6 20.44 Preparing to unpack .../40-libwmf-0.2-7_0.2.13-1.1build3_arm64.deb ...
+#6 20.44 Unpacking libwmf-0.2-7:arm64 (0.2.13-1.1build3) ...
+#6 20.45 Selecting previously unselected package libwmf-dev.
+#6 20.45 Preparing to unpack .../41-libwmf-dev_0.2.13-1.1build3_arm64.deb ...
+#6 20.45 Unpacking libwmf-dev (0.2.13-1.1build3) ...
+#6 20.46 Selecting previously unselected package icu-devtools.
+#6 20.46 Preparing to unpack .../42-icu-devtools_74.2-1ubuntu3.1_arm64.deb ...
+#6 20.46 Unpacking icu-devtools (74.2-1ubuntu3.1) ...
+#6 20.48 Selecting previously unselected package libicu-dev:arm64.
+#6 20.48 Preparing to unpack .../43-libicu-dev_74.2-1ubuntu3.1_arm64.deb ...
+#6 20.48 Unpacking libicu-dev:arm64 (74.2-1ubuntu3.1) ...
+#6 20.63 Selecting previously unselected package libxml2-dev:arm64.
+#6 20.63 Preparing to unpack .../44-libxml2-dev_2.9.14+dfsg-1.3ubuntu3.10_arm64.deb ...
+#6 20.63 Unpacking libxml2-dev:arm64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+#6 20.65 Selecting previously unselected package libxt-dev:arm64.
+#6 20.65 Preparing to unpack .../45-libxt-dev_1%3a1.2.1-1.2build1_arm64.deb ...
+#6 20.65 Unpacking libxt-dev:arm64 (1:1.2.1-1.2build1) ...
+#6 20.67 Selecting previously unselected package pkg-config:arm64.
+#6 20.67 Preparing to unpack .../46-pkg-config_1.8.1-2build1_arm64.deb ...
+#6 20.67 Unpacking pkg-config:arm64 (1.8.1-2build1) ...
+#6 20.68 Selecting previously unselected package libmagickcore-6.q16-dev:arm64.
+#6 20.68 Preparing to unpack .../47-libmagickcore-6.q16-dev_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 20.68 Unpacking libmagickcore-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 20.70 Selecting previously unselected package libmagickwand-6.q16-dev:arm64.
+#6 20.70 Preparing to unpack .../48-libmagickwand-6.q16-dev_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 20.70 Unpacking libmagickwand-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 20.72 Selecting previously unselected package libmagick++-6.q16-dev:arm64.
+#6 20.72 Preparing to unpack .../49-libmagick++-6.q16-dev_8%3a6.9.12.98+dfsg1-5.2build2_arm64.deb ...
+#6 20.72 Unpacking libmagick++-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 20.73 Selecting previously unselected package libmagick++-dev.
+#6 20.73 Preparing to unpack .../50-libmagick++-dev_8%3a6.9.12.98+dfsg1-5.2build2_all.deb ...
+#6 20.73 Unpacking libmagick++-dev (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 20.74 Selecting previously unselected package libuv1t64:arm64.
+#6 20.74 Preparing to unpack .../51-libuv1t64_1.48.0-1.1build1_arm64.deb ...
+#6 20.74 Unpacking libuv1t64:arm64 (1.48.0-1.1build1) ...
+#6 20.75 Selecting previously unselected package libarchive13t64:arm64.
+#6 20.75 Preparing to unpack .../52-libarchive13t64_3.7.2-2ubuntu0.9_arm64.deb ...
+#6 20.75 Unpacking libarchive13t64:arm64 (3.7.2-2ubuntu0.9) ...
+#6 20.77 Selecting previously unselected package libjsoncpp25:arm64.
+#6 20.77 Preparing to unpack .../53-libjsoncpp25_1.9.5-6build1_arm64.deb ...
+#6 20.77 Unpacking libjsoncpp25:arm64 (1.9.5-6build1) ...
+#6 20.78 Selecting previously unselected package librhash0:arm64.
+#6 20.78 Preparing to unpack .../54-librhash0_1.4.3-3build1_arm64.deb ...
+#6 20.78 Unpacking librhash0:arm64 (1.4.3-3build1) ...
+#6 20.79 Selecting previously unselected package cmake-data.
+#6 20.79 Preparing to unpack .../55-cmake-data_3.28.3-1build7_all.deb ...
+#6 20.80 Unpacking cmake-data (3.28.3-1build7) ...
+#6 20.94 Selecting previously unselected package cmake.
+#6 20.95 Preparing to unpack .../56-cmake_3.28.3-1build7_arm64.deb ...
+#6 20.95 Unpacking cmake (3.28.3-1build7) ...
+#6 21.05 Selecting previously unselected package libcurl4-openssl-dev:arm64.
+#6 21.05 Preparing to unpack .../57-libcurl4-openssl-dev_8.5.0-2ubuntu10.16_arm64.deb ...
+#6 21.05 Unpacking libcurl4-openssl-dev:arm64 (8.5.0-2ubuntu10.16) ...
+#6 21.07 Selecting previously unselected package libssl-dev:arm64.
+#6 21.07 Preparing to unpack .../58-libssl-dev_3.0.13-0ubuntu3.16_arm64.deb ...
+#6 21.07 Unpacking libssl-dev:arm64 (3.0.13-0ubuntu3.16) ...
+#6 21.12 Setting up media-types (10.1.0) ...
+#6 21.13 Setting up liblcms2-2:arm64 (2.14-2ubuntu0.1) ...
+#6 21.13 Setting up libaom3:arm64 (3.8.2-2ubuntu0.2) ...
+#6 21.13 Setting up imagemagick-6-common (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 21.14 Setting up libpixman-1-dev:arm64 (0.42.2-1build1) ...
+#6 21.14 Setting up libzstd-dev:arm64 (1.5.5+dfsg2-2build1.1) ...
+#6 21.15 Setting up libgdbm6t64:arm64 (1.23-5.1build1) ...
+#6 21.15 Setting up libwmflite-0.2-7:arm64 (0.2.13-1.1build3) ...
+#6 21.15 Setting up libgdbm-compat4t64:arm64 (1.23-5.1build1) ...
+#6 21.15 Setting up libgirepository-2.0-0:arm64 (2.80.0-6ubuntu3.10) ...
+#6 21.15 Setting up libwebpdemux2:arm64 (1.3.2-0.4build3) ...
+#6 21.16 Setting up libsqlite3-0:arm64 (3.45.1-1ubuntu2.9) ...
+#6 21.16 Setting up libgdk-pixbuf2.0-common (2.42.10+dfsg-3ubuntu3.3) ...
+#6 21.16 Setting up libuv1t64:arm64 (1.48.0-1.1build1) ...
+#6 21.16 Setting up libjbig-dev:arm64 (2.1-6.1ubuntu2) ...
+#6 21.17 Setting up libwebpdecoder3:arm64 (1.3.2-0.4build3) ...
+#6 21.17 Setting up libglib2.0-bin (2.80.0-6ubuntu3.10) ...
+#6 21.17 Setting up m4 (1.4.19-4build1) ...
+#6 21.17 Setting up liblzo2-2:arm64 (2.10-2build4) ...
+#6 21.18 Setting up libffi-dev:arm64 (3.4.6-1build1) ...
+#6 21.18 Setting up libpthread-stubs0-dev:arm64 (0.4-1build3) ...
+#6 21.18 Setting up libpcre2-16-0:arm64 (10.42-4ubuntu2.2) ...
+#6 21.18 Setting up xtrans-dev (1.4.0-1) ...
+#6 21.19 Setting up autotools-dev (20220109.1) ...
+#6 21.19 Setting up libpcre2-32-0:arm64 (10.42-4ubuntu2.2) ...
+#6 21.19 Setting up libpkgconf3:arm64 (1.8.1-2build1) ...
+#6 21.19 Setting up libexpat1-dev:arm64 (2.6.1-2ubuntu0.6) ...
+#6 21.20 Setting up libwmf-0.2-7:arm64 (0.2.13-1.1build3) ...
+#6 21.20 Setting up libcurl4-openssl-dev:arm64 (8.5.0-2ubuntu10.16) ...
+#6 21.21 Setting up uuid-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 21.21 Setting up perl-modules-5.38 (5.38.2-3.2ubuntu0.7) ...
+#6 21.21 Setting up libexif12:arm64 (0.6.24-1ubuntu0.24.04.1) ...
+#6 21.22 Setting up libssl-dev:arm64 (3.0.13-0ubuntu3.16) ...
+#6 21.22 Setting up libimath-3-1-29t64:arm64 (3.1.9-3.1ubuntu2) ...
+#6 21.22 Setting up libjsoncpp25:arm64 (1.9.5-6build1) ...
+#6 21.23 Setting up icu-devtools (74.2-1ubuntu3.1) ...
+#6 21.23 Setting up libsepol-dev:arm64 (3.5-2build1) ...
+#6 21.23 Setting up pkgconf-bin (1.8.1-2build1) ...
+#6 21.24 Setting up gir1.2-glib-2.0:arm64 (2.80.0-6ubuntu3.10) ...
+#6 21.24 Setting up liblerc-dev:arm64 (4.0.0+ds-4ubuntu2) ...
+#6 21.24 Setting up libltdl7:arm64 (2.4.7-7build1) ...
+#6 21.25 Setting up libfftw3-double3:arm64 (3.3.10-1ubuntu3) ...
+#6 21.25 Setting up libraw23t64:arm64 (0.21.2-2.1ubuntu0.24.04.2) ...
+#6 21.26 Setting up liblcms2-dev:arm64 (2.14-2ubuntu0.1) ...
+#6 21.26 Setting up liblzma-dev:arm64 (5.6.1+really5.4.5-1ubuntu0.4) ...
+#6 21.26 Setting up zlib1g-dev:arm64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+#6 21.27 Setting up libpcre2-posix3:arm64 (10.42-4ubuntu2.2) ...
+#6 21.27 Setting up liblqr-1-0:arm64 (0.4.2-2.1build2) ...
+#6 21.27 Setting up gir1.2-glib-2.0-dev:arm64 (2.80.0-6ubuntu3.10) ...
+#6 21.28 Setting up librhash0:arm64 (1.4.3-3build1) ...
+#6 21.28 Setting up libopenjp2-7:arm64 (2.5.0-2ubuntu0.5) ...
+#6 21.28 Setting up xorg-sgml-doctools (1:1.11-1.1) ...
+#6 21.29 Setting up libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 21.30 Setting up netbase (6.4) ...
+#6 21.31 Setting up libcairo-gobject2:arm64 (1.18.0-3build1) ...
+#6 21.32 Setting up cmake-data (3.28.3-1build7) ...
+#6 21.32 Setting up libmagickcore-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 21.32 Setting up libperl5.38t64:arm64 (5.38.2-3.2ubuntu0.7) ...
+#6 21.32 Setting up libdjvulibre-text (3.5.28-2ubuntu0.24.04.2) ...
+#6 21.33 Setting up libsharpyuv-dev:arm64 (1.3.2-0.4build3) ...
+#6 21.33 Setting up libwebpmux3:arm64 (1.3.2-0.4build3) ...
+#6 21.33 Setting up libdeflate-dev:arm64 (1.19-1build1.1) ...
+#6 21.34 Setting up libarchive13t64:arm64 (3.7.2-2ubuntu0.9) ...
+#6 21.34 Setting up libicu-dev:arm64 (74.2-1ubuntu3.1) ...
+#6 21.34 Setting up libbrotli-dev:arm64 (1.1.0-2ubuntu0.1) ...
+#6 21.34 Setting up libbz2-dev:arm64 (1.0.8-5.1ubuntu0.1) ...
+#6 21.35 Setting up x11proto-dev (2023.2-1) ...
+#6 21.35 Setting up libcairo-script-interpreter2:arm64 (1.18.0-3build1) ...
+#6 21.35 Setting up libblkid-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 21.35 Setting up libimath-dev:arm64 (3.1.9-3.1ubuntu2) ...
+#6 21.36 Setting up libmagickcore-6-arch-config:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 21.36 Setting up libexif-dev:arm64 (0.6.24-1ubuntu0.24.04.1) ...
+#6 21.36 Setting up gir1.2-freedesktop:arm64 (1.80.1-1) ...
+#6 21.36 Setting up libxau-dev:arm64 (1:1.0.9-1build6) ...
+#6 21.37 Setting up libpython3.12-stdlib:arm64 (3.12.3-1ubuntu0.17) ...
+#6 21.37 Setting up libpcre2-dev:arm64 (10.42-4ubuntu2.2) ...
+#6 21.38 Setting up gir1.2-gdkpixbuf-2.0:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 21.38 Setting up libice-dev:arm64 (2:1.0.10-1build3) ...
+#6 21.38 Setting up libsm-dev:arm64 (2:1.2.3-1build3) ...
+#6 21.39 Setting up libselinux1-dev:arm64 (3.5-2ubuntu2.1) ...
+#6 21.39 Setting up libmagickwand-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 21.39 Setting up python3.12 (3.12.3-1ubuntu0.17) ...
+#6 21.80 Setting up libpng-dev:arm64 (1.6.43-5ubuntu0.7) ...
+#6 21.81 Setting up libdjvulibre21:arm64 (3.5.28-2ubuntu0.24.04.2) ...
+#6 21.81 Setting up liblqr-1-0-dev:arm64 (0.4.2-2.1build2) ...
+#6 21.81 Setting up libdjvulibre-dev:arm64 (3.5.28-2ubuntu0.24.04.2) ...
+#6 21.81 Setting up pkgconf:arm64 (1.8.1-2build1) ...
+#6 21.82 Setting up libfreetype-dev:arm64 (2.13.2+dfsg-1ubuntu0.2) ...
+#6 21.82 Setting up librsvg2-2:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 21.82 Setting up libxdmcp-dev:arm64 (1:1.1.3-0ubuntu6) ...
+#6 21.82 Setting up perl (5.38.2-3.2ubuntu0.7) ...
+#6 21.83 Setting up libxml2-dev:arm64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+#6 21.83 Setting up libwebp-dev:arm64 (1.3.2-0.4build3) ...
+#6 21.83 Setting up libtiff-dev:arm64 (4.5.1+git230720-4ubuntu2.5) ...
+#6 21.84 Setting up libopenjp2-7-dev:arm64 (2.5.0-2ubuntu0.5) ...
+#6 21.84 Setting up x11proto-core-dev (2023.2-1) ...
+#6 21.84 Setting up libopenexr-3-1-30:arm64 (3.1.5-5.1build3) ...
+#6 21.84 Setting up gir1.2-freedesktop-dev:arm64 (1.80.1-1) ...
+#6 21.84 Setting up pkg-config:arm64 (1.8.1-2build1) ...
+#6 21.85 Setting up librsvg2-common:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 21.85 Setting up autoconf (2.71-3) ...
+#6 21.85 Setting up libgdk-pixbuf2.0-bin (2.42.10+dfsg-3ubuntu3.3) ...
+#6 21.86 Setting up cmake (3.28.3-1build7) ...
+#6 21.86 Setting up gir1.2-rsvg-2.0:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 21.86 Setting up libmount-dev:arm64 (2.39.3-9ubuntu6.6) ...
+#6 21.87 Setting up libpython3-stdlib:arm64 (3.12.3-0ubuntu2.1) ...
+#6 21.87 Setting up automake (1:1.16.5-1.3ubuntu1) ...
+#6 21.87 update-alternatives: using /usr/bin/automake-1.16 to provide /usr/bin/automake (automake) in auto mode
+#6 21.87 update-alternatives: warning: skip creation of /usr/share/man/man1/automake.1.gz because associated file /usr/share/man/man1/automake-1.16.1.gz (of link group automake) doesn't exist
+#6 21.87 update-alternatives: warning: skip creation of /usr/share/man/man1/aclocal.1.gz because associated file /usr/share/man/man1/aclocal-1.16.1.gz (of link group automake) doesn't exist
+#6 21.88 Setting up libxcb1-dev:arm64 (1.15-1ubuntu2) ...
+#6 21.88 Setting up libmagick++-6-headers (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 21.88 Setting up libfontconfig-dev:arm64 (2.15.0-1.1ubuntu2) ...
+#6 21.88 Setting up libx11-dev:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 21.89 Setting up python3 (3.12.3-0ubuntu2.1) ...
+#6 21.89 running python rtupdate hooks for python3.12...
+#6 21.98 running python post-rtupdate hooks for python3.12...
+#6 22.02 Setting up libxcb-shm0-dev:arm64 (1.15-1ubuntu2) ...
+#6 22.02 Setting up libltdl-dev:arm64 (2.4.7-7build1) ...
+#6 22.02 Setting up libwmf-dev (0.2.13-1.1build3) ...
+#6 22.02 Setting up libopenexr-dev (3.1.5-5.1build3) ...
+#6 22.03 Setting up python3-packaging (24.0-1) ...
+#6 22.08 Setting up libxt-dev:arm64 (1:1.2.1-1.2build1) ...
+#6 22.09 Setting up libxcb-render0-dev:arm64 (1.15-1ubuntu2) ...
+#6 22.09 Setting up libxext-dev:arm64 (2:1.3.4-1build2) ...
+#6 22.09 Setting up libxrender-dev:arm64 (1:0.9.10-1.1build1) ...
+#6 22.10 Setting up libglib2.0-dev-bin (2.80.0-6ubuntu3.10) ...
+#6 22.14 Setting up libglib2.0-dev:arm64 (2.80.0-6ubuntu3.10) ...
+#6 22.14 Setting up libheif-plugin-aomdec:arm64 (1.17.6-1ubuntu4.9) ...
+#6 22.15 Setting up libheif1:arm64 (1.17.6-1ubuntu4.9) ...
+#6 22.15 Setting up libmagickcore-6.q16-7t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.15 Setting up libmagickwand-6.q16-7t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.16 Setting up libmagick++-6.q16-9t64:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.16 Setting up libmagickcore-6.q16-7-extra:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.16 Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+#6 22.17 Processing triggers for libglib2.0-0t64:arm64 (2.80.0-6ubuntu3.10) ...
+#6 22.18 No schema files found: doing nothing.
+#6 22.18 Setting up libcairo2-dev:arm64 (1.18.0-3build1) ...
+#6 22.18 Setting up libgdk-pixbuf-2.0-dev:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 22.19 Setting up librsvg2-dev:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 22.19 Setting up libmagickcore-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.19 Setting up libmagickwand-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.19 Setting up libmagick++-6.q16-dev:arm64 (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.20 Setting up libmagick++-dev (8:6.9.12.98+dfsg1-5.2build2) ...
+#6 22.20 Processing triggers for libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-3ubuntu3.3) ...
+#6 DONE 23.4s
+
+#7 [3/8] WORKDIR /myc_oxphos_paper
+#7 DONE 0.0s
+
+#8 [4/8] COPY renv.lock DESCRIPTION .Rprofile ./
+#8 DONE 0.0s
+
+#9 [5/8] COPY renv/activate.R renv/settings.json renv/
+#9 DONE 0.0s
+
+#10 [6/8] RUN MAKEFLAGS="-j$(nproc)" Rscript -e 'renv::restore(prompt = FALSE)'
+#10 0.172 # Bootstrapping renv 1.3.1 ---------------------------------------------------
+#10 0.179 - Downloading renv ... OK
+#10 1.519 - Installing renv  ... OK
+#10 7.183 
+#10 10.10 [?25l[?25h- One or more packages recorded in the lockfile are not installed.
+#10 11.84 - Use `renv::status()` for more details.
+#10 11.84 Warning message:
+#10 11.84 curl does not appear to be installed; downloads will fail.
+#10 11.84 See <https://rstudio.github.io/renv/articles/renv.html#downloads> for more information. 
+#10 12.06 The following package(s) will be updated:
+#10 12.06 
+#10 12.06 # Bioconductor ---------------------------------------------------------------
+#10 12.06 - org.Mm.eg.db           [* -> 3.23.0]
+#10 12.06 
+#10 12.06 # Bioconductor 3.23 ----------------------------------------------------------
+#10 12.06 - annotate               [* -> 1.90.0]
+#10 12.06 - AnnotationDbi          [* -> 1.74.0]
+#10 12.06 - beachmat               [* -> 2.28.0]
+#10 12.06 - Biobase                [* -> 2.72.0]
+#10 12.06 - BiocFileCache          [* -> 3.2.0]
+#10 12.06 - biocmake               [* -> 1.4.0]
+#10 12.06 - BiocParallel           [* -> 1.46.0]
+#10 12.06 - BiocSingular           [* -> 1.28.0]
+#10 12.06 - decoupleR              [* -> 2.17.0]
+#10 12.06 - DelayedMatrixStats     [* -> 1.34.0]
+#10 12.06 - DESeq2                 [* -> 1.52.0]
+#10 12.06 - dir.expiry             [* -> 1.20.0]
+#10 12.06 - fgsea                  [* -> 1.38.0]
+#10 12.06 - GenomicRanges          [* -> 1.64.0]
+#10 12.06 - graph                  [* -> 1.90.0]
+#10 12.06 - GSEABase               [* -> 1.74.0]
+#10 12.06 - h5mread                [* -> 1.4.0]
+#10 12.06 - HDF5Array              [* -> 1.40.0]
+#10 12.06 - IHW                    [* -> 1.40.0]
+#10 12.06 - IRanges                [* -> 2.46.0]
+#10 12.06 - KEGGREST               [* -> 1.52.2]
+#10 12.06 - lpsymphony             [* -> 1.40.0]
+#10 12.06 - MatrixGenerics         [* -> 1.24.0]
+#10 12.06 - rhdf5                  [* -> 2.56.0]
+#10 12.06 - rhdf5filters           [* -> 1.24.0]
+#10 12.06 - Rhdf5lib               [* -> 2.0.0]
+#10 12.06 - S4Arrays               [* -> 1.12.0]
+#10 12.06 - ScaledMatrix           [* -> 1.20.0]
+#10 12.06 - Seqinfo                [* -> 1.2.0]
+#10 12.06 - SingleCellExperiment   [* -> 1.34.0]
+#10 12.06 - SparseArray            [* -> 1.12.2]
+#10 12.06 - sparseMatrixStats      [* -> 1.24.0]
+#10 12.06 - SpatialExperiment      [* -> 1.22.0]
+#10 12.06 - SummarizedExperiment   [* -> 1.42.0]
+#10 12.06 - XVector                [* -> 0.52.0]
+#10 12.06 
+#10 12.06 # CRAN -----------------------------------------------------------------------
+#10 12.06 - MASS                   [7.3-65 -> 7.3-66]
+#10 12.06 - Matrix                 [1.7-5 -> 1.7-6]
+#10 12.06 - nlme                   [3.1-169 -> 3.1-170]
+#10 12.06 - survival               [3.8-6 -> 3.8-9]
+#10 12.06 - abind                  [* -> 1.4-8]
+#10 12.06 - askpass                [* -> 1.2.1]
+#10 12.06 - backports              [* -> 1.5.1]
+#10 12.06 - beeswarm               [* -> 0.4.0]
+#10 12.06 - BH                     [* -> 1.90.0-1]
+#10 12.06 - bit                    [* -> 4.6.0]
+#10 12.06 - bit64                  [* -> 4.8.2]
+#10 12.06 - blob                   [* -> 1.3.0]
+#10 12.06 - broom                  [* -> 1.0.13]
+#10 12.06 - cachem                 [* -> 1.1.0]
+#10 12.06 - car                    [* -> 3.1-5]
+#10 12.06 - carData                [* -> 3.0-6]
+#10 12.06 - cellranger             [* -> 1.1.0]
+#10 12.06 - cli                    [* -> 3.6.6]
+#10 12.06 - clipr                  [* -> 0.8.1]
+#10 12.06 - colorspace             [* -> 2.1-3]
+#10 12.06 - corrplot               [* -> 0.95]
+#10 12.06 - cowplot                [* -> 1.2.0]
+#10 12.06 - cpp11                  [* -> 0.5.5]
+#10 12.06 - crayon                 [* -> 1.5.3]
+#10 12.06 - curl                   [* -> 7.1.0]
+#10 12.06 - data.table             [* -> 1.18.4]
+#10 12.06 - DBI                    [* -> 1.3.0]
+#10 12.06 - dbplyr                 [* -> 2.6.0]
+#10 12.06 - Deriv                  [* -> 4.3.0]
+#10 12.06 - digest                 [* -> 0.6.39]
+#10 12.06 - doBy                   [* -> 4.7.2]
+#10 12.06 - dplyr                  [* -> 1.2.1]
+#10 12.06 - farver                 [* -> 2.1.2]
+#10 12.06 - fastmap                [* -> 1.2.0]
+#10 12.06 - fastmatch              [* -> 1.1-8]
+#10 12.06 - fdrtool                [* -> 1.2.18]
+#10 12.06 - filelock               [* -> 1.0.3]
+#10 12.06 - forecast               [* -> 9.0.2]
+#10 12.06 - formatR                [* -> 1.14]
+#10 12.06 - Formula                [* -> 1.2-5]
+#10 12.06 - fracdiff               [* -> 1.5-4]
+#10 12.06 - futile.logger          [* -> 1.4.9]
+#10 12.06 - futile.options         [* -> 1.0.1]
+#10 12.06 - generics               [* -> 0.1.4]
+#10 12.06 - ggbeeswarm             [* -> 0.7.3]
+#10 12.06 - ggplot2                [* -> 4.0.3]
+#10 12.06 - ggpubr                 [* -> 1.0.0]
+#10 12.06 - ggrepel                [* -> 0.9.8]
+#10 12.06 - ggsci                  [* -> 5.1.0]
+#10 12.06 - ggsignif               [* -> 0.6.4]
+#10 12.06 - glue                   [* -> 1.8.1]
+#10 12.06 - gridExtra              [* -> 2.3.1]
+#10 12.06 - gtable                 [* -> 0.3.6]
+#10 12.06 - here                   [* -> 1.0.2]
+#10 12.06 - hms                    [* -> 1.1.4]
+#10 12.06 - httr                   [* -> 1.4.8]
+#10 12.06 - httr2                  [* -> 1.3.0]
+#10 12.06 - irlba                  [* -> 2.3.7]
+#10 12.06 - isoband                [* -> 0.3.0]
+#10 12.06 - jsonlite               [* -> 2.0.0]
+#10 12.06 - labeling               [* -> 0.4.3]
+#10 12.06 - lambda.r               [* -> 1.2.4]
+#10 12.06 - lifecycle              [* -> 1.0.5]
+#10 12.06 - lme4                   [* -> 2.0-6]
+#10 12.06 - lmtest                 [* -> 0.9-40]
+#10 12.06 - locfit                 [* -> 1.5-9.12]
+#10 12.06 - magick                 [* -> 2.9.1]
+#10 12.06 - magrittr               [* -> 2.0.5]
+#10 12.06 - MatrixModels           [* -> 0.5-4]
+#10 12.06 - matrixStats            [* -> 1.5.0]
+#10 12.06 - memoise                [* -> 2.0.1]
+#10 12.06 - memuse                 [* -> 4.2-3]
+#10 12.06 - mime                   [* -> 0.13]
+#10 12.06 - minqa                  [* -> 1.2.8]
+#10 12.06 - modelr                 [* -> 0.1.11]
+#10 12.06 - nloptr                 [* -> 2.2.1]
+#10 12.06 - numDeriv               [* -> 2016.8-1.1]
+#10 12.06 - openssl                [* -> 2.4.2]
+#10 12.06 - parallelly             [* -> 1.48.0]
+#10 12.06 - patchwork              [* -> 1.3.2]
+#10 12.06 - pbkrtest               [* -> 0.5.5]
+#10 12.06 - pillar                 [* -> 1.11.1]
+#10 12.06 - pkgconfig              [* -> 2.0.3]
+#10 12.06 - png                    [* -> 0.1-9]
+#10 12.06 - polynom                [* -> 1.4-1]
+#10 12.06 - prettyunits            [* -> 1.2.0]
+#10 12.06 - progress               [* -> 1.2.3]
+#10 12.06 - purrr                  [* -> 1.2.2]
+#10 12.06 - quantreg               [* -> 6.1]
+#10 12.06 - R6                     [* -> 2.6.1]
+#10 12.06 - rbibutils              [* -> 2.4.1]
+#10 12.06 - RColorBrewer           [* -> 1.1-3]
+#10 12.06 - Rcpp                   [* -> 1.1.2]
+#10 12.06 - RcppArmadillo          [* -> 15.4.2-1]
+#10 12.06 - RcppEigen              [* -> 0.3.4.0.2]
+#10 12.06 - Rdpack                 [* -> 2.6.6]
+#10 12.06 - readr                  [* -> 2.2.0]
+#10 12.06 - readxl                 [* -> 1.5.0]
+#10 12.06 - reformulas             [* -> 0.4.4]
+#10 12.06 - rematch                [* -> 2.0.0]
+#10 12.06 - rjson                  [* -> 0.2.23]
+#10 12.06 - rlang                  [* -> 1.3.0]
+#10 12.06 - rprojroot              [* -> 2.1.1]
+#10 12.06 - RSQLite                [* -> 3.53.3]
+#10 12.06 - rstatix                [* -> 1.1.0]
+#10 12.06 - rsvd                   [* -> 1.0.5]
+#10 12.06 - S7                     [* -> 0.2.2]
+#10 12.06 - scales                 [* -> 1.4.0]
+#10 12.06 - slam                   [* -> 0.1-56]
+#10 12.06 - snow                   [* -> 0.4-4]
+#10 12.06 - SparseM                [* -> 1.84-2]
+#10 12.06 - splitstackshape        [* -> 1.4.8.1]
+#10 12.06 - stringi                [* -> 1.8.7]
+#10 12.06 - stringr                [* -> 1.6.0]
+#10 12.06 - sys                    [* -> 3.4.3]
+#10 12.06 - tibble                 [* -> 3.3.1]
+#10 12.06 - tidyr                  [* -> 1.3.2]
+#10 12.06 - tidyselect             [* -> 1.2.1]
+#10 12.06 - timeDate               [* -> 4052.112]
+#10 12.06 - tzdb                   [* -> 0.5.0]
+#10 12.06 - urca                   [* -> 1.3-4]
+#10 12.06 - utf8                   [* -> 1.2.6]
+#10 12.06 - vctrs                  [* -> 0.7.3]
+#10 12.06 - vipor                  [* -> 0.4.7]
+#10 12.06 - viridisLite            [* -> 0.4.3]
+#10 12.06 - vroom                  [* -> 1.7.1]
+#10 12.06 - withr                  [* -> 3.0.3]
+#10 12.06 - XML                    [* -> 3.99-0.23]
+#10 12.06 - xtable                 [* -> 1.8-8]
+#10 12.06 - zoo                    [* -> 1.8-15]
+#10 12.06 
+#10 12.06 # https://bioc-release.r-universe.dev ----------------------------------------
+#10 12.06 - assorthead             [* -> 1.6.3]
+#10 12.06 - BiocGenerics           [* -> 0.58.1]
+#10 12.06 - Biostrings             [* -> 2.80.1]
+#10 12.06 - DelayedArray           [* -> 0.38.2]
+#10 12.06 - GSVA                   [* -> 2.6.2]
+#10 12.06 - S4Vectors              [* -> 0.50.1]
+#10 12.06 
+#10 12.06 # https://bioc.r-universe.dev ------------------------------------------------
+#10 12.06 - BiocVersion            [* -> 3.23.1]
+#10 12.06 
+#10 12.47 - Querying repositories for available source packages ... Done!
+#10 17.36 - Querying repositories for available source packages ... Done!
+#10 19.30 - GitHub authentication credentials are not available.
+#10 19.30 - Please set GITHUB_PAT, or ensure the 'gitcreds' package is installed.
+#10 19.30 - See https://usethis.r-lib.org/articles/git-credentials.html for more details.
+#10 33.84 # Downloading packages -------------------------------------------------------
+#10 33.88 [?25l[?25h[?25l  (0/173) Downloading: BH, filelock, tibble, lpsymphony, ...                                                                                                    [32m✔[0m abind 1.4-8                             
+#10 137.9 [32m✔[0m annotate 1.90.0                         
+#10 137.9 [32m✔[0m AnnotationDbi 1.74.0                    
+#10 137.9 [32m✔[0m askpass 1.2.1                           
+#10 137.9 [31m✖[0m assorthead 1.6.3                        
+#10 137.9 [32m✔[0m backports 1.5.1                         
+#10 137.9 [32m✔[0m beachmat 2.28.0                         
+#10 137.9 [32m✔[0m beeswarm 0.4.0                          
+#10 137.9 [32m✔[0m BH 1.90.0-1                             
+#10 137.9 [32m✔[0m Biobase 2.72.0                          
+#10 137.9 [32m✔[0m BiocFileCache 3.2.0                     
+#10 137.9 [32m✔[0m BiocGenerics 0.58.1                     
+#10 137.9 [32m✔[0m biocmake 1.4.0                          
+#10 137.9 [32m✔[0m BiocParallel 1.46.0                     
+#10 137.9 [32m✔[0m BiocSingular 1.28.0                     
+#10 137.9 [32m✔[0m BiocVersion 3.23.1                      
+#10 137.9 [31m✖[0m Biostrings 2.80.1                       
+#10 137.9 [32m✔[0m bit 4.6.0                               
+#10 137.9 [32m✔[0m bit64 4.8.2                             
+#10 137.9 [32m✔[0m blob 1.3.0                              
+#10 137.9 [32m✔[0m broom 1.0.13                            
+#10 137.9 [32m✔[0m cachem 1.1.0                            
+#10 137.9 [32m✔[0m car 3.1-5                               
+#10 137.9 [32m✔[0m carData 3.0-6                           
+#10 137.9 [32m✔[0m cellranger 1.1.0                        
+#10 137.9 [32m✔[0m cli 3.6.6                               
+#10 137.9 [32m✔[0m clipr 0.8.1                             
+#10 137.9 [32m✔[0m colorspace 2.1-3                        
+#10 137.9 [32m✔[0m corrplot 0.95                           
+#10 137.9 [32m✔[0m cowplot 1.2.0                           
+#10 137.9 [32m✔[0m cpp11 0.5.5                             
+#10 137.9 [32m✔[0m crayon 1.5.3                            
+#10 137.9 [32m✔[0m curl 7.1.0                              
+#10 137.9 [32m✔[0m data.table 1.18.4                       
+#10 137.9 [32m✔[0m DBI 1.3.0                               
+#10 137.9 [32m✔[0m dbplyr 2.6.0                            
+#10 137.9 [32m✔[0m decoupleR 2.17.0                        
+#10 137.9 [32m✔[0m DelayedArray 0.38.2                     
+#10 137.9 [32m✔[0m DelayedMatrixStats 1.34.0               
+#10 137.9 [32m✔[0m Deriv 4.3.0                             
+#10 137.9 [32m✔[0m DESeq2 1.52.0                           
+#10 137.9 [32m✔[0m digest 0.6.39                           
+#10 137.9 [32m✔[0m dir.expiry 1.20.0                       
+#10 137.9 [32m✔[0m doBy 4.7.2                              
+#10 137.9 [32m✔[0m dplyr 1.2.1                             
+#10 137.9 [32m✔[0m farver 2.1.2                            
+#10 137.9 [32m✔[0m fastmap 1.2.0                           
+#10 137.9 [32m✔[0m fastmatch 1.1-8                         
+#10 137.9 [32m✔[0m fdrtool 1.2.18                          
+#10 137.9 [32m✔[0m fgsea 1.38.0                            
+#10 137.9 [32m✔[0m filelock 1.0.3                          
+#10 137.9 [32m✔[0m forecast 9.0.2                          
+#10 137.9 [32m✔[0m formatR 1.14                            
+#10 137.9 [32m✔[0m Formula 1.2-5                           
+#10 137.9 [32m✔[0m fracdiff 1.5-4                          
+#10 137.9 [32m✔[0m futile.logger 1.4.9                     
+#10 137.9 [32m✔[0m futile.options 1.0.1                    
+#10 137.9 [32m✔[0m generics 0.1.4                          
+#10 137.9 [32m✔[0m GenomicRanges 1.64.0                    
+#10 137.9 [32m✔[0m ggbeeswarm 0.7.3                        
+#10 137.9 [32m✔[0m ggplot2 4.0.3                           
+#10 137.9 [32m✔[0m ggpubr 1.0.0                            
+#10 137.9 [32m✔[0m ggrepel 0.9.8                           
+#10 137.9 [32m✔[0m ggsci 5.1.0                             
+#10 137.9 [32m✔[0m ggsignif 0.6.4                          
+#10 137.9 [32m✔[0m glue 1.8.1                              
+#10 137.9 [32m✔[0m graph 1.90.0                            
+#10 137.9 [32m✔[0m gridExtra 2.3.1                         
+#10 137.9 [32m✔[0m GSEABase 1.74.0                         
+#10 137.9 [31m✖[0m GSVA 2.6.2                              
+#10 137.9 [32m✔[0m gtable 0.3.6                            
+#10 137.9 [32m✔[0m h5mread 1.4.0                           
+#10 137.9 [32m✔[0m HDF5Array 1.40.0                        
+#10 137.9 [32m✔[0m here 1.0.2                              
+#10 137.9 [32m✔[0m hms 1.1.4                               
+#10 137.9 [32m✔[0m httr 1.4.8                              
+#10 137.9 [32m✔[0m httr2 1.3.0                             
+#10 137.9 [32m✔[0m IHW 1.40.0                              
+#10 137.9 [32m✔[0m IRanges 2.46.0                          
+#10 137.9 [32m✔[0m irlba 2.3.7                             
+#10 137.9 [32m✔[0m isoband 0.3.0                           
+#10 137.9 [32m✔[0m jsonlite 2.0.0                          
+#10 137.9 [32m✔[0m KEGGREST 1.52.2                         
+#10 137.9 [32m✔[0m labeling 0.4.3                          
+#10 137.9 [32m✔[0m lambda.r 1.2.4                          
+#10 137.9 [32m✔[0m lifecycle 1.0.5                         
+#10 137.9 [32m✔[0m lme4 2.0-6                              
+#10 137.9 [32m✔[0m lmtest 0.9-40                           
+#10 137.9 [32m✔[0m locfit 1.5-9.12                         
+#10 137.9 [32m✔[0m lpsymphony 1.40.0                       
+#10 137.9 [32m✔[0m magick 2.9.1                            
+#10 137.9 [32m✔[0m magrittr 2.0.5                          
+#10 137.9 [32m✔[0m MASS 7.3-66                             
+#10 137.9 [32m✔[0m Matrix 1.7-6                            
+#10 137.9 [32m✔[0m MatrixGenerics 1.24.0                   
+#10 137.9 [32m✔[0m MatrixModels 0.5-4                      
+#10 137.9 [32m✔[0m matrixStats 1.5.0                       
+#10 137.9 [32m✔[0m memoise 2.0.1                           
+#10 137.9 [32m✔[0m memuse 4.2-3                            
+#10 137.9 [32m✔[0m mime 0.13                               
+#10 137.9 [32m✔[0m minqa 1.2.8                             
+#10 137.9 [32m✔[0m modelr 0.1.11                           
+#10 137.9 [32m✔[0m nlme 3.1-170                            
+#10 137.9 [32m✔[0m nloptr 2.2.1                            
+#10 137.9 [32m✔[0m numDeriv 2016.8-1.1                     
+#10 137.9 [32m✔[0m openssl 2.4.2                           
+#10 137.9 [32m✔[0m org.Mm.eg.db 3.23.0                     
+#10 137.9 [32m✔[0m parallelly 1.48.0                       
+#10 137.9 [32m✔[0m patchwork 1.3.2                         
+#10 137.9 [32m✔[0m pbkrtest 0.5.5                          
+#10 137.9 [32m✔[0m pillar 1.11.1                           
+#10 137.9 [32m✔[0m pkgconfig 2.0.3                         
+#10 137.9 [32m✔[0m png 0.1-9                               
+#10 137.9 [32m✔[0m polynom 1.4-1                           
+#10 137.9 [32m✔[0m prettyunits 1.2.0                       
+#10 137.9 [32m✔[0m progress 1.2.3                          
+#10 137.9 [32m✔[0m purrr 1.2.2                             
+#10 137.9 [32m✔[0m quantreg 6.1                            
+#10 137.9 [32m✔[0m R6 2.6.1                                
+#10 137.9 [32m✔[0m rbibutils 2.4.1                         
+#10 137.9 [32m✔[0m RColorBrewer 1.1-3                      
+#10 137.9 [32m✔[0m Rcpp 1.1.2                              
+#10 137.9 [32m✔[0m RcppArmadillo 15.4.2-1                  
+#10 137.9 [32m✔[0m RcppEigen 0.3.4.0.2                     
+#10 137.9 [32m✔[0m Rdpack 2.6.6                            
+#10 137.9 [32m✔[0m readr 2.2.0                             
+#10 137.9 [32m✔[0m readxl 1.5.0                            
+#10 137.9 [32m✔[0m reformulas 0.4.4                        
+#10 137.9 [32m✔[0m rematch 2.0.0                           
+#10 137.9 [32m✔[0m rhdf5 2.56.0                            
+#10 137.9 [32m✔[0m rhdf5filters 1.24.0                     
+#10 137.9 [32m✔[0m Rhdf5lib 2.0.0                          
+#10 137.9 [32m✔[0m rjson 0.2.23                            
+#10 137.9 [32m✔[0m rlang 1.3.0                             
+#10 137.9 [32m✔[0m rprojroot 2.1.1                         
+#10 137.9 [32m✔[0m RSQLite 3.53.3                          
+#10 137.9 [32m✔[0m rstatix 1.1.0                           
+#10 137.9 [32m✔[0m rsvd 1.0.5                              
+#10 137.9 [32m✔[0m S4Arrays 1.12.0                         
+#10 137.9 [31m✖[0m S4Vectors 0.50.1                        
+#10 137.9 [32m✔[0m S7 0.2.2                                
+#10 137.9 [32m✔[0m ScaledMatrix 1.20.0                     
+#10 137.9 [32m✔[0m scales 1.4.0                            
+#10 137.9 [32m✔[0m Seqinfo 1.2.0                           
+#10 137.9 [32m✔[0m SingleCellExperiment 1.34.0             
+#10 137.9 [32m✔[0m slam 0.1-56                             
+#10 137.9 [32m✔[0m snow 0.4-4                              
+#10 137.9 [32m✔[0m SparseArray 1.12.2                      
+#10 137.9 [32m✔[0m SparseM 1.84-2                          
+#10 137.9 [32m✔[0m sparseMatrixStats 1.24.0                
+#10 137.9 [32m✔[0m SpatialExperiment 1.22.0                
+#10 137.9 [32m✔[0m splitstackshape 1.4.8.1                 
+#10 137.9 [32m✔[0m stringi 1.8.7                           
+#10 137.9 [32m✔[0m stringr 1.6.0                           
+#10 137.9 [32m✔[0m SummarizedExperiment 1.42.0             
+#10 137.9 [32m✔[0m survival 3.8-9                          
+#10 137.9 [32m✔[0m sys 3.4.3                               
+#10 137.9 [32m✔[0m tibble 3.3.1                            
+#10 137.9 [32m✔[0m tidyr 1.3.2                             
+#10 137.9 [32m✔[0m tidyselect 1.2.1                        
+#10 137.9 [32m✔[0m timeDate 4052.112                       
+#10 137.9 [32m✔[0m tzdb 0.5.0                              
+#10 137.9 [32m✔[0m urca 1.3-4                              
+#10 137.9 [32m✔[0m utf8 1.2.6                              
+#10 137.9 [32m✔[0m vctrs 0.7.3                             
+#10 137.9 [32m✔[0m vipor 0.4.7                             
+#10 137.9 [32m✔[0m viridisLite 0.4.3                       
+#10 137.9 [32m✔[0m vroom 1.7.1                             
+#10 137.9 [32m✔[0m withr 3.0.3                             
+#10 137.9 [32m✔[0m XML 3.99-0.23                           
+#10 137.9 [32m✔[0m xtable 1.8-8                            
+#10 137.9 [32m✔[0m XVector 0.52.0                          
+#10 137.9 [32m✔[0m zoo 1.8-15                              
+#10 137.9 Successfully downloaded 169 packages in 100 seconds.
+#10 137.9 
+#10 137.9 # Installing packages --------------------------------------------------------
+#10 138.1 
+#10 138.1 gzip: stdin: unexpected end of file
+#10 138.1 /usr/bin/tar: Unexpected EOF in archive
+#10 138.1 /usr/bin/tar: Error is not recoverable: exiting now
+#10 138.8 
+#10 138.8 gzip: stdin: unexpected end of file
+#10 138.8 /usr/bin/tar: Unexpected EOF in archive
+#10 138.8 /usr/bin/tar: Error is not recoverable: exiting now
+#10 138.9 
+#10 138.9 gzip: stdin: unexpected end of file
+#10 138.9 /usr/bin/tar: Unexpected EOF in archive
+#10 138.9 /usr/bin/tar: Error is not recoverable: exiting now
+#10 139.0 
+#10 139.0 gzip: stdin: unexpected end of file
+#10 139.0 /usr/bin/tar: Unexpected EOF in archive
+#10 139.0 /usr/bin/tar: Error is not recoverable: exiting now
+#10 141.8 
+#10 141.8 gzip: stdin: unexpected end of file
+#10 141.8 /usr/bin/tar: Unexpected EOF in archive
+#10 141.8 /usr/bin/tar: Error is not recoverable: exiting now
+#10 141.9   (0/169) Installing: abind, backports, beeswarm, BH                              (0/169) Installing: abind, backports, beeswarm, BH                              (0/169) Installing: abind, backports, beeswarm, BH                              (0/169) Installing: abind, backports, beeswarm, BH                              (0/169) Installing: abind, backports, beeswarm, BH                                                                                                            [31m✖[0m BH 1.90.0-1                             
+#10 142.2   (1/169) Installing: abind, backports, beeswarm                                  (1/169) Installing: abind, backports, beeswarm, BiocVersion                     (1/169) Installing: abind, backports, beeswarm, BiocVersion                                                                                                   [32m✔[0m BiocVersion 3.23.1                       [built from source in 0.58s]
+#10 142.8   (2/169) Installing: abind, backports, beeswarm                                  (2/169) Installing: abind, backports, beeswarm, bit                                                                                                           [32m✔[0m abind 1.4-8                              [built from source in 0.95s]
+#10 142.8   (3/169) Installing: backports, beeswarm, bit                                    (3/169) Installing: backports, beeswarm, bit, carData                           (3/169) Installing: backports, beeswarm, bit, carData                           (3/169) Installing: backports, beeswarm, bit, carData                                                                                                         [32m✔[0m backports 1.5.1                          [built from source in 1.2s]
+#10 143.1   (4/169) Installing: beeswarm, bit, carData                                      (4/169) Installing: beeswarm, bit, carData, cli                                                                                                               [32m✔[0m beeswarm 0.4.0                           [built from source in 1.2s]
+#10 143.1   (5/169) Installing: bit, carData, cli                                           (5/169) Installing: bit, carData, cli, clipr                                    (5/169) Installing: bit, carData, cli, clipr                                    (5/169) Installing: bit, carData, cli, clipr                                                                                                                  [32m✔[0m clipr 0.8.1                              [built from source in 0.81s]
+#10 143.9   (6/169) Installing: bit, carData, cli                                           (6/169) Installing: bit, carData, cli, colorspace                               (6/169) Installing: bit, carData, cli, colorspace                                                                                                             [32m✔[0m carData 3.0-6                            [built from source in 1.2s]
+#10 144.0   (7/169) Installing: bit, cli, colorspace                                        (7/169) Installing: bit, cli, colorspace, corrplot                              (7/169) Installing: bit, cli, colorspace, corrplot                                                                                                            [32m✔[0m corrplot 0.95                            [built from source in 1.1s]
+#10 145.2   (8/169) Installing: bit, cli, colorspace                                        (8/169) Installing: bit, cli, colorspace, cpp11                                 (8/169) Installing: bit, cli, colorspace, cpp11                                                                                                               [32m✔[0m bit 4.6.0                                [built from source in 2.6s]
+#10 145.4   (9/169) Installing: cli, colorspace, cpp11                                      (9/169) Installing: cli, colorspace, cpp11, crayon                              (9/169) Installing: cli, colorspace, cpp11, crayon                                                                                                            [32m✔[0m cpp11 0.5.5                              [built from source in 0.85s]
+#10 146.0   (10/169) Installing: cli, colorspace, crayon                                    (10/169) Installing: cli, colorspace, crayon, curl                              (10/169) Installing: cli, colorspace, crayon, curl                                                                                                            [32m✔[0m crayon 1.5.3                             [built from source in 1.2s]
+#10 146.6   (11/169) Installing: cli, colorspace, curl                                      (11/169) Installing: cli, colorspace, curl, data.table                          (11/169) Installing: cli, colorspace, curl, data.table                                                                                                        [32m✔[0m curl 7.1.0                               [built from source in 1.8s]
+#10 147.8   (12/169) Installing: cli, colorspace, data.table                                (12/169) Installing: cli, colorspace, data.table, DBI                           (12/169) Installing: cli, colorspace, data.table, DBI                                                                                                         [32m✔[0m colorspace 2.1-3                         [built from source in 4.2s]
+#10 148.0   (13/169) Installing: cli, data.table, DBI                                       (13/169) Installing: cli, data.table, DBI, digest                               (13/169) Installing: cli, data.table, DBI, digest                                                                                                             [32m✔[0m cli 3.6.6                                [built from source in 5.4s]
+#10 148.5   (14/169) Installing: data.table, DBI, digest                                    (14/169) Installing: data.table, DBI, digest, farver                            (14/169) Installing: data.table, DBI, digest, farver                                                                                                          [32m✔[0m DBI 1.3.0                                [built from source in 2.3s]
+#10 150.1   (15/169) Installing: data.table, digest, farver                                 (15/169) Installing: data.table, digest, farver, fastmap                        (15/169) Installing: data.table, digest, farver, fastmap                                                                                                      [32m✔[0m digest 0.6.39                            [built from source in 2.3s]
+#10 150.3   (16/169) Installing: data.table, farver, fastmap                                (16/169) Installing: data.table, farver, fastmap, fastmatch                     (16/169) Installing: data.table, farver, fastmap, fastmatch                                                                                                   [32m✔[0m fastmatch 1.1-8                          [built from source in 0.8s]
+#10 151.2   (17/169) Installing: data.table, farver, fastmap                                (17/169) Installing: data.table, farver, fastmap, fdrtool                       (17/169) Installing: data.table, farver, fastmap, fdrtool                                                                                                     [32m✔[0m fdrtool 1.2.18                           [built from source in 1.0s]
+#10 152.2   (18/169) Installing: data.table, farver, fastmap                                (18/169) Installing: data.table, farver, fastmap, filelock                      (18/169) Installing: data.table, farver, fastmap, filelock                                                                                                    [32m✔[0m fastmap 1.2.0                            [built from source in 2.2s]
+#10 152.3   (19/169) Installing: data.table, farver, filelock                               (19/169) Installing: data.table, farver, filelock, formatR                      (19/169) Installing: data.table, farver, filelock, formatR                                                                                                    [32m✔[0m filelock 1.0.3                           [built from source in 0.78s]
+#10 153.0   (20/169) Installing: data.table, farver, formatR                                (20/169) Installing: data.table, farver, formatR, Formula                       (20/169) Installing: data.table, farver, formatR, Formula                                                                                                     [32m✔[0m formatR 1.14                             [built from source in 0.92s]
+#10 153.3   (21/169) Installing: data.table, farver, Formula                                (21/169) Installing: data.table, farver, Formula, fracdiff                      (21/169) Installing: data.table, farver, Formula, fracdiff                                                                                                    [32m✔[0m Formula 1.2-5                            [built from source in 0.82s]
+#10 153.8   (22/169) Installing: data.table, farver, fracdiff                               (22/169) Installing: data.table, farver, fracdiff, futile.options                                                                                             [32m✔[0m data.table 1.18.4                        [built from source in 7.2s]
+#10 153.9   (23/169) Installing: farver, fracdiff, futile.options                           (23/169) Installing: farver, fracdiff, futile.options, generics                 (23/169) Installing: farver, fracdiff, futile.options, generics                 (23/169) Installing: farver, fracdiff, futile.options, generics                                                                                               [32m✔[0m fracdiff 1.5-4                           [built from source in 1.2s]
+#10 154.4   (24/169) Installing: farver, futile.options, generics                           (24/169) Installing: farver, futile.options, generics, glue                                                                                                   [32m✔[0m futile.options 1.0.1                     [built from source in 0.72s]
+#10 154.5   (25/169) Installing: farver, generics, glue                                     (25/169) Installing: farver, generics, glue, jsonlite                           (25/169) Installing: farver, generics, glue, jsonlite                           (25/169) Installing: farver, generics, glue, jsonlite                                                                                                         [32m✔[0m generics 0.1.4                           [built from source in 0.8s]
+#10 154.7   (26/169) Installing: farver, glue, jsonlite                                     (26/169) Installing: farver, glue, jsonlite, labeling                           (26/169) Installing: farver, glue, jsonlite, labeling                                                                                                         [32m✔[0m labeling 0.4.3                           [built from source in 0.89s]
+#10 155.6   (27/169) Installing: farver, glue, jsonlite                                     (27/169) Installing: farver, glue, jsonlite, locfit                                                                                                           [32m✔[0m glue 1.8.1                               [built from source in 1.1s]
+#10 155.6   (28/169) Installing: farver, jsonlite, locfit                                   (28/169) Installing: farver, jsonlite, locfit, lpsymphony                       (28/169) Installing: farver, jsonlite, locfit, lpsymphony                       (28/169) Installing: farver, jsonlite, locfit, lpsymphony                                                                                                     [31m✖[0m lpsymphony 1.40.0                       
+#10 155.8   (29/169) Installing: farver, jsonlite, locfit                                   (29/169) Installing: farver, jsonlite, locfit, magrittr                         (29/169) Installing: farver, jsonlite, locfit, magrittr                                                                                                       [32m✔[0m jsonlite 2.0.0                           [built from source in 1.8s]
+#10 156.3   (30/169) Installing: farver, locfit, magrittr                                   (30/169) Installing: farver, locfit, magrittr, MASS                             (30/169) Installing: farver, locfit, magrittr, MASS                                                                                                           [32m✔[0m magrittr 2.0.5                           [built from source in 1.0s]
+#10 156.8   (31/169) Installing: farver, locfit, MASS                                       (31/169) Installing: farver, locfit, MASS, Matrix                               (31/169) Installing: farver, locfit, MASS, Matrix                                                                                                             [32m✔[0m locfit 1.5-9.12                          [built from source in 2.8s]
+#10 158.4   (32/169) Installing: farver, MASS, Matrix                                       (32/169) Installing: farver, MASS, Matrix, matrixStats                          (32/169) Installing: farver, MASS, Matrix, matrixStats                                                                                                        [32m✔[0m MASS 7.3-66                              [built from source in 4.5s]
+#10 160.9   (33/169) Installing: farver, Matrix, matrixStats                                (33/169) Installing: farver, Matrix, matrixStats, memuse                        (33/169) Installing: farver, Matrix, matrixStats, memuse                                                                                                      [32m✔[0m farver 2.1.2                             [built from source in 13s]
+#10 161.0   (34/169) Installing: Matrix, matrixStats, memuse                                (34/169) Installing: Matrix, matrixStats, memuse, mime                          (34/169) Installing: Matrix, matrixStats, memuse, mime                                                                                                        [32m✔[0m mime 0.13                                [built from source in 1.1s]
+#10 162.1   (35/169) Installing: Matrix, matrixStats, memuse                                (35/169) Installing: Matrix, matrixStats, memuse, nlme                          (35/169) Installing: Matrix, matrixStats, memuse, nlme                                                                                                        [32m✔[0m matrixStats 1.5.0                        [built from source in 4.6s]
+#10 163.0   (36/169) Installing: Matrix, memuse, nlme                                       (36/169) Installing: Matrix, memuse, nlme, nloptr                               (36/169) Installing: Matrix, memuse, nlme, nloptr                                                                                                             [32m✔[0m memuse 4.2-3                             [built from source in 3.7s]
+#10 164.5   (37/169) Installing: Matrix, nlme, nloptr                                       (37/169) Installing: Matrix, nlme, nloptr, numDeriv                             (37/169) Installing: Matrix, nlme, nloptr, numDeriv                                                                                                           [32m✔[0m numDeriv 2016.8-1.1                      [built from source in 0.79s]
+#10 165.3   (38/169) Installing: Matrix, nlme, nloptr                                       (38/169) Installing: Matrix, nlme, nloptr, parallelly                           (38/169) Installing: Matrix, nlme, nloptr, parallelly                                                                                                         [32m✔[0m parallelly 1.48.0                        [built from source in 1.9s]
+#10 167.3   (39/169) Installing: Matrix, nlme, nloptr                                       (39/169) Installing: Matrix, nlme, nloptr, pkgconfig                            (39/169) Installing: Matrix, nlme, nloptr, pkgconfig                                                                                                          [32m✔[0m pkgconfig 2.0.3                          [built from source in 0.63s]
+#10 167.9   (40/169) Installing: Matrix, nlme, nloptr                                       (40/169) Installing: Matrix, nlme, nloptr, png                                  (40/169) Installing: Matrix, nlme, nloptr, png                                                                                                                [32m✔[0m png 0.1-9                                [built from source in 0.76s]
+#10 168.7   (41/169) Installing: Matrix, nlme, nloptr                                       (41/169) Installing: Matrix, nlme, nloptr, polynom                              (41/169) Installing: Matrix, nlme, nloptr, polynom                                                                                                            [32m✔[0m nlme 3.1-170                             [built from source in 7.4s]
+#10 169.5   (42/169) Installing: Matrix, nloptr, polynom                                    (42/169) Installing: Matrix, nloptr, polynom, prettyunits                                                                                                     [32m✔[0m polynom 1.4-1                            [built from source in 0.89s]
+#10 169.6   (43/169) Installing: Matrix, nloptr, prettyunits                                (43/169) Installing: Matrix, nloptr, prettyunits, R6                            (43/169) Installing: Matrix, nloptr, prettyunits, R6                            (43/169) Installing: Matrix, nloptr, prettyunits, R6                                                                                                          [32m✔[0m R6 2.6.1                                 [built from source in 0.81s]
+#10 170.4   (44/169) Installing: Matrix, nloptr, prettyunits                                (44/169) Installing: Matrix, nloptr, prettyunits, rbibutils                                                                                                   [32m✔[0m prettyunits 1.2.0                        [built from source in 0.87s]
+#10 170.4   (45/169) Installing: Matrix, nloptr, rbibutils                                  (45/169) Installing: Matrix, nloptr, rbibutils, RColorBrewer                    (45/169) Installing: Matrix, nloptr, rbibutils, RColorBrewer                    (45/169) Installing: Matrix, nloptr, rbibutils, RColorBrewer                                                                                                  [32m✔[0m RColorBrewer 1.1-3                       [built from source in 1.1s]
+#10 171.5   (46/169) Installing: Matrix, nloptr, rbibutils                                  (46/169) Installing: Matrix, nloptr, rbibutils, Rcpp                            (46/169) Installing: Matrix, nloptr, rbibutils, Rcpp                                                                                                          [32m✔[0m rbibutils 2.4.1                          [built from source in 1.9s]
+#10 172.2   (47/169) Installing: Matrix, nloptr, Rcpp                                       (47/169) Installing: Matrix, nloptr, Rcpp, rematch                              (47/169) Installing: Matrix, nloptr, Rcpp, rematch                                                                                                            [32m✔[0m rematch 2.0.0                            [built from source in 0.73s]
+#10 173.0   (48/169) Installing: Matrix, nloptr, Rcpp                                       (48/169) Installing: Matrix, nloptr, Rcpp, rjson                                (48/169) Installing: Matrix, nloptr, Rcpp, rjson                                                                                                              [32m✔[0m nloptr 2.2.1                             [built from source in 11s]
+#10 173.8   (49/169) Installing: Matrix, Rcpp, rjson                                        (49/169) Installing: Matrix, Rcpp, rjson, rlang                                 (49/169) Installing: Matrix, Rcpp, rjson, rlang                                                                                                               [32m✔[0m rjson 0.2.23                             [built from source in 1.3s]
+#10 174.3   (50/169) Installing: Matrix, Rcpp, rlang                                        (50/169) Installing: Matrix, Rcpp, rlang, rprojroot                             (50/169) Installing: Matrix, Rcpp, rlang, rprojroot                                                                                                           [32m✔[0m rprojroot 2.1.1                          [built from source in 0.81s]
+#10 175.1   (51/169) Installing: Matrix, Rcpp, rlang                                        (51/169) Installing: Matrix, Rcpp, rlang, S7                                    (51/169) Installing: Matrix, Rcpp, rlang, S7                                                                                                                  [32m✔[0m S7 0.2.2                                 [built from source in 1.4s]
+#10 176.5   (52/169) Installing: Matrix, Rcpp, rlang                                        (52/169) Installing: Matrix, Rcpp, rlang, slam                                  (52/169) Installing: Matrix, Rcpp, rlang, slam                                                                                                                [32m✔[0m slam 0.1-56                              [built from source in 1.5s]
+#10 178.1   (53/169) Installing: Matrix, Rcpp, rlang                                        (53/169) Installing: Matrix, Rcpp, rlang, snow                                  (53/169) Installing: Matrix, Rcpp, rlang, snow                                                                                                                [32m✔[0m snow 0.4-4                               [built from source in 0.88s]
+#10 178.9   (54/169) Installing: Matrix, Rcpp, rlang                                        (54/169) Installing: Matrix, Rcpp, rlang, SparseM                               (54/169) Installing: Matrix, Rcpp, rlang, SparseM                                                                                                             [32m✔[0m Rcpp 1.1.2                               [built from source in 7.6s]
+#10 179.1   (55/169) Installing: Matrix, rlang, SparseM                                     (55/169) Installing: Matrix, rlang, SparseM, stringi                            (55/169) Installing: Matrix, rlang, SparseM, stringi                                                                                                          [32m✔[0m rlang 1.3.0                              [built from source in 6.6s]
+#10 180.3   (56/169) Installing: Matrix, SparseM, stringi                                   (56/169) Installing: Matrix, SparseM, stringi, sys                              (56/169) Installing: Matrix, SparseM, stringi, sys                                                                                                            [32m✔[0m sys 3.4.3                                [built from source in 0.81s]
+#10 181.2   (57/169) Installing: Matrix, SparseM, stringi                                   (57/169) Installing: Matrix, SparseM, stringi, timeDate                         (57/169) Installing: Matrix, SparseM, stringi, timeDate                                                                                                       [32m✔[0m SparseM 1.84-2                           [built from source in 3.3s]
+#10 182.2   (58/169) Installing: Matrix, stringi, timeDate                                  (58/169) Installing: Matrix, stringi, timeDate, utf8                            (58/169) Installing: Matrix, stringi, timeDate, utf8                                                                                                          [32m✔[0m utf8 1.2.6                               [built from source in 2.2s]
+#10 184.4   (59/169) Installing: Matrix, stringi, timeDate                                  (59/169) Installing: Matrix, stringi, timeDate, vipor                           (59/169) Installing: Matrix, stringi, timeDate, vipor                                                                                                         [32m✔[0m vipor 0.4.7                              [built from source in 1.5s]
+#10 185.9   (60/169) Installing: Matrix, stringi, timeDate                                  (60/169) Installing: Matrix, stringi, timeDate, viridisLite                     (60/169) Installing: Matrix, stringi, timeDate, viridisLite                                                                                                   [32m✔[0m viridisLite 0.4.3                        [built from source in 0.74s]
+#10 186.7   (61/169) Installing: Matrix, stringi, timeDate                                  (61/169) Installing: Matrix, stringi, timeDate, withr                                                                                                         [32m✔[0m timeDate 4052.112                        [built from source in 5.6s]
+#10 186.7   (62/169) Installing: Matrix, stringi, withr                                     (62/169) Installing: Matrix, stringi, withr, XML                                (62/169) Installing: Matrix, stringi, withr, XML                                (62/169) Installing: Matrix, stringi, withr, XML                                                                                                              [31m✖[0m XML 3.99-0.23                           
+#10 187.0   (63/169) Installing: Matrix, stringi, withr                                     (63/169) Installing: Matrix, stringi, withr, xtable                             (63/169) Installing: Matrix, stringi, withr, xtable                                                                                                           [32m✔[0m withr 3.0.3                              [built from source in 1.1s]
+#10 187.8   (64/169) Installing: Matrix, stringi, xtable                                    (64/169) Installing: Matrix, stringi, xtable, zoo                               (64/169) Installing: Matrix, stringi, xtable, zoo                                                                                                             [32m✔[0m stringi 1.8.7                            [built from source in 9.0s]
+#10 188.1   (65/169) Installing: Matrix, xtable, zoo                                        (65/169) Installing: Matrix, xtable, zoo, bit64                                                                                                               [32m✔[0m xtable 1.8-8                             [built from source in 1.1s]
+#10 188.1   (66/169) Installing: Matrix, zoo, bit64                                         (66/169) Installing: Matrix, zoo, bit64, tzdb                                   (66/169) Installing: Matrix, zoo, bit64, tzdb                                   (66/169) Installing: Matrix, zoo, bit64, tzdb                                                                                                                 [32m✔[0m zoo 1.8-15                               [built from source in 2.4s]
+#10 190.2   (67/169) Installing: Matrix, bit64, tzdb                                        (67/169) Installing: Matrix, bit64, tzdb, dir.expiry                            (67/169) Installing: Matrix, bit64, tzdb, dir.expiry                                                                                                          [32m✔[0m dir.expiry 1.20.0                        [built from source in 0.73s]
+#10 190.9   (68/169) Installing: Matrix, bit64, tzdb                                        (68/169) Installing: Matrix, bit64, tzdb, lambda.r                              (68/169) Installing: Matrix, bit64, tzdb, lambda.r                                                                                                            [32m✔[0m bit64 4.8.2                              [built from source in 3.1s]
+#10 191.1   (69/169) Installing: Matrix, tzdb, lambda.r                                     (69/169) Installing: Matrix, tzdb, lambda.r, splitstackshape                    (69/169) Installing: Matrix, tzdb, lambda.r, splitstackshape                                                                                                  [32m✔[0m lambda.r 1.2.4                           [built from source in 1.0s]
+#10 191.9   (70/169) Installing: Matrix, tzdb, splitstackshape                              (70/169) Installing: Matrix, tzdb, splitstackshape, BiocGenerics                (70/169) Installing: Matrix, tzdb, splitstackshape, BiocGenerics                                                                                              [32m✔[0m splitstackshape 1.4.8.1                  [built from source in 0.97s]
+#10 192.1   (71/169) Installing: Matrix, tzdb, BiocGenerics                                 (71/169) Installing: Matrix, tzdb, BiocGenerics, MatrixGenerics                 (71/169) Installing: Matrix, tzdb, BiocGenerics, MatrixGenerics                                                                                               [32m✔[0m tzdb 0.5.0                               [built from source in 4.5s]
+#10 192.5   (72/169) Installing: Matrix, BiocGenerics, MatrixGenerics                       (72/169) Installing: Matrix, BiocGenerics, MatrixGenerics, urca                 (72/169) Installing: Matrix, BiocGenerics, MatrixGenerics, urca                                                                                               [32m✔[0m BiocGenerics 0.58.1                      [built from source in 2.0s]
+#10 193.9   (73/169) Installing: Matrix, MatrixGenerics, urca                               (73/169) Installing: Matrix, MatrixGenerics, urca, Rdpack                                                                                                     [32m✔[0m MatrixGenerics 1.24.0                    [built from source in 1.8s]
+#10 193.9   (74/169) Installing: Matrix, urca, Rdpack                                       (74/169) Installing: Matrix, urca, Rdpack, here                                 (74/169) Installing: Matrix, urca, Rdpack, here                                 (74/169) Installing: Matrix, urca, Rdpack, here                                                                                                               [32m✔[0m here 1.0.2                               [built from source in 0.67s]
+#10 194.6   (75/169) Installing: Matrix, urca, Rdpack                                       (75/169) Installing: Matrix, urca, Rdpack, Deriv                                (75/169) Installing: Matrix, urca, Rdpack, Deriv                                                                                                              [32m✔[0m urca 1.3-4                               [built from source in 2.6s]
+#10 195.2   (76/169) Installing: Matrix, Rdpack, Deriv                                      (76/169) Installing: Matrix, Rdpack, Deriv, magick                              (76/169) Installing: Matrix, Rdpack, Deriv, magick                                                                                                            [32m✔[0m Matrix 1.7-6                             [built from source in 39s]
+#10 195.4   (77/169) Installing: Rdpack, Deriv, magick                                      (77/169) Installing: Rdpack, Deriv, magick, minqa                               (77/169) Installing: Rdpack, Deriv, magick, minqa                                                                                                             [32m✔[0m Rdpack 2.6.6                             [built from source in 1.9s]
+#10 195.8   (78/169) Installing: Deriv, magick, minqa                                       (78/169) Installing: Deriv, magick, minqa, RcppArmadillo                        (78/169) Installing: Deriv, magick, minqa, RcppArmadillo                                                                                                      [32m✔[0m Deriv 4.3.0                              [built from source in 4.9s]
+#10 199.5   (79/169) Installing: magick, minqa, RcppArmadillo                               (79/169) Installing: magick, minqa, RcppArmadillo, RcppEigen                    (79/169) Installing: magick, minqa, RcppArmadillo, RcppEigen                                                                                                  [32m✔[0m minqa 1.2.8                              [built from source in 4.8s]
+#10 200.2   (80/169) Installing: magick, RcppArmadillo, RcppEigen                           (80/169) Installing: magick, RcppArmadillo, RcppEigen, cachem                   (80/169) Installing: magick, RcppArmadillo, RcppEigen, cachem                                                                                                 [32m✔[0m cachem 1.1.0                             [built from source in 1.2s]
+#10 201.4   (81/169) Installing: magick, RcppArmadillo, RcppEigen                           (81/169) Installing: magick, RcppArmadillo, RcppEigen, isoband                  (81/169) Installing: magick, RcppArmadillo, RcppEigen, isoband                                                                                                [32m✔[0m magick 2.9.1                             [built from source in 7.9s]
+#10 203.1   (82/169) Installing: RcppArmadillo, RcppEigen, isoband                          (82/169) Installing: RcppArmadillo, RcppEigen, isoband, lifecycle               (82/169) Installing: RcppArmadillo, RcppEigen, isoband, lifecycle                                                                                             [32m✔[0m RcppArmadillo 15.4.2-1                   [built from source in 7.7s]
+#10 203.5   (83/169) Installing: RcppEigen, isoband, lifecycle                              (83/169) Installing: RcppEigen, isoband, lifecycle, askpass                     (83/169) Installing: RcppEigen, isoband, lifecycle, askpass                                                                                                   [32m✔[0m isoband 0.3.0                            [built from source in 2.9s]
+#10 204.3   (84/169) Installing: RcppEigen, lifecycle, askpass                                                                                                            [32m✔[0m lifecycle 1.0.5                          [built from source in 1.2s]
+#10 204.3   (85/169) Installing: RcppEigen, askpass                                         (85/169) Installing: RcppEigen, askpass, lmtest, biocmake                                                                                                     [32m✔[0m askpass 1.2.1                            [built from source in 0.84s]
+#10 204.3   (86/169) Installing: RcppEigen, lmtest, biocmake                                (86/169) Installing: RcppEigen, lmtest, biocmake, futile.logger                 (86/169) Installing: RcppEigen, lmtest, biocmake, futile.logger                 (86/169) Installing: RcppEigen, lmtest, biocmake, futile.logger                 (86/169) Installing: RcppEigen, lmtest, biocmake, futile.logger                                                                                               [32m✔[0m biocmake 1.4.0                           [built from source in 0.8s]
+#10 205.1   (87/169) Installing: RcppEigen, lmtest, futile.logger                           (87/169) Installing: RcppEigen, lmtest, futile.logger, Biobase                  (87/169) Installing: RcppEigen, lmtest, futile.logger, Biobase                                                                                                [32m✔[0m futile.logger 1.4.9                      [built from source in 1.1s]
+#10 205.4   (88/169) Installing: RcppEigen, lmtest, Biobase                                 (88/169) Installing: RcppEigen, lmtest, Biobase, graph                          (88/169) Installing: RcppEigen, lmtest, Biobase, graph                                                                                                        [31m✖[0m graph 1.90.0                            
+#10 205.7   (89/169) Installing: RcppEigen, lmtest, Biobase                                 (89/169) Installing: RcppEigen, lmtest, Biobase, IRanges                        (89/169) Installing: RcppEigen, lmtest, Biobase, IRanges                                                                                                      [32m✔[0m lmtest 0.9-40                            [built from source in 1.6s]
+#10 205.9   (90/169) Installing: RcppEigen, Biobase, IRanges                                (90/169) Installing: RcppEigen, Biobase, IRanges, irlba                                                                                                       [31m✖[0m IRanges 2.46.0                          
+#10 206.0   (91/169) Installing: RcppEigen, Biobase, irlba                                  (91/169) Installing: RcppEigen, Biobase, irlba, MatrixModels                    (91/169) Installing: RcppEigen, Biobase, irlba, MatrixModels                    (91/169) Installing: RcppEigen, Biobase, irlba, MatrixModels                                                                                                  [32m✔[0m Biobase 2.72.0                           [built from source in 3.8s]
+#10 208.9   (92/169) Installing: RcppEigen, irlba, MatrixModels                             (92/169) Installing: RcppEigen, irlba, MatrixModels, rsvd                                                                                                     [32m✔[0m irlba 2.3.7                              [built from source in 3.1s]
+#10 209.0   (93/169) Installing: RcppEigen, MatrixModels, rsvd                              (93/169) Installing: RcppEigen, MatrixModels, rsvd, sparseMatrixStats           (93/169) Installing: RcppEigen, MatrixModels, rsvd, sparseMatrixStats           (93/169) Installing: RcppEigen, MatrixModels, rsvd, sparseMatrixStats                                                                                         [32m✔[0m MatrixModels 0.5-4                       [built from source in 7.8s]
+#10 213.8   (94/169) Installing: RcppEigen, rsvd, sparseMatrixStats                         (94/169) Installing: RcppEigen, rsvd, sparseMatrixStats, survival               (94/169) Installing: RcppEigen, rsvd, sparseMatrixStats, survival                                                                                             [32m✔[0m sparseMatrixStats 1.24.0                 [built from source in 7.1s]
+#10 216.1   (95/169) Installing: RcppEigen, rsvd, survival                                  (95/169) Installing: RcppEigen, rsvd, survival, reformulas                      (95/169) Installing: RcppEigen, rsvd, survival, reformulas                                                                                                    [32m✔[0m RcppEigen 0.3.4.0.2                      [built from source in 18s]
+#10 217.0   (96/169) Installing: rsvd, survival, reformulas                                 (96/169) Installing: rsvd, survival, reformulas, memoise                        (96/169) Installing: rsvd, survival, reformulas, memoise                                                                                                      [32m✔[0m memoise 2.0.1                            [built from source in 1.1s]
+#10 218.1   (97/169) Installing: rsvd, survival, reformulas                                 (97/169) Installing: rsvd, survival, reformulas, gtable                         (97/169) Installing: rsvd, survival, reformulas, gtable                                                                                                       [32m✔[0m reformulas 0.4.4                         [built from source in 2.8s]
+#10 218.9   (98/169) Installing: rsvd, survival, gtable                                     (98/169) Installing: rsvd, survival, gtable, scales                             (98/169) Installing: rsvd, survival, gtable, scales                                                                                                           [32m✔[0m gtable 0.3.6                             [built from source in 1.3s]
+#10 219.4   (99/169) Installing: rsvd, survival, scales                                     (99/169) Installing: rsvd, survival, scales, vctrs                              (99/169) Installing: rsvd, survival, scales, vctrs                                                                                                            [32m✔[0m scales 1.4.0                             [built from source in 3.2s]
+#10 222.1   (100/169) Installing: rsvd, survival, vctrs                                     (100/169) Installing: rsvd, survival, vctrs, openssl                            (100/169) Installing: rsvd, survival, vctrs, openssl                                                                                                          [32m✔[0m openssl 2.4.2                            [built from source in 1.7s]
+#10 223.8   (101/169) Installing: rsvd, survival, vctrs                                     (101/169) Installing: rsvd, survival, vctrs, Rhdf5lib                           (101/169) Installing: rsvd, survival, vctrs, Rhdf5lib                                                                                                         [32m✔[0m vctrs 0.7.3                              [built from source in 4.6s]
+#10 224.0   (102/169) Installing: rsvd, survival, Rhdf5lib                                  (102/169) Installing: rsvd, survival, Rhdf5lib, lme4                            (102/169) Installing: rsvd, survival, Rhdf5lib, lme4                                                                                                          [32m✔[0m rsvd 1.0.5                               [built from source in 18s]
+#10 226.8   (103/169) Installing: survival, Rhdf5lib, lme4                                  (103/169) Installing: survival, Rhdf5lib, lme4, gridExtra                       (103/169) Installing: survival, Rhdf5lib, lme4, gridExtra                                                                                                     [32m✔[0m gridExtra 2.3.1                          [built from source in 1.1s]
+#10 228.0   (104/169) Installing: survival, Rhdf5lib, lme4                                  (104/169) Installing: survival, Rhdf5lib, lme4, httr                            (104/169) Installing: survival, Rhdf5lib, lme4, httr                                                                                                          [32m✔[0m survival 3.8-9                           [built from source in 15s]
+#10 229.1   (105/169) Installing: Rhdf5lib, lme4, httr                                      (105/169) Installing: Rhdf5lib, lme4, httr, blob                                (105/169) Installing: Rhdf5lib, lme4, httr, blob                                                                                                              [32m✔[0m httr 1.4.8                               [built from source in 2.0s]
+#10 229.9   (106/169) Installing: Rhdf5lib, lme4, blob                                      (106/169) Installing: Rhdf5lib, lme4, blob, ggplot2                             (106/169) Installing: Rhdf5lib, lme4, blob, ggplot2                                                                                                           [32m✔[0m blob 1.3.0                               [built from source in 1.1s]
+#10 230.2   (107/169) Installing: Rhdf5lib, lme4, ggplot2                                   (107/169) Installing: Rhdf5lib, lme4, ggplot2, hms                              (107/169) Installing: Rhdf5lib, lme4, ggplot2, hms                                                                                                            [32m✔[0m hms 1.1.4                                [built from source in 1.1s]
+#10 231.3   (108/169) Installing: Rhdf5lib, lme4, ggplot2                                   (108/169) Installing: Rhdf5lib, lme4, ggplot2, httr2                            (108/169) Installing: Rhdf5lib, lme4, ggplot2, httr2                                                                                                          [31m✖[0m httr2 1.3.0                             
+#10 231.6   (109/169) Installing: Rhdf5lib, lme4, ggplot2                                   (109/169) Installing: Rhdf5lib, lme4, ggplot2, pillar                           (109/169) Installing: Rhdf5lib, lme4, ggplot2, pillar                                                                                                         [32m✔[0m pillar 1.11.1                            [built from source in 3.0s]
+#10 234.5   (110/169) Installing: Rhdf5lib, lme4, ggplot2                                   (110/169) Installing: Rhdf5lib, lme4, ggplot2, purrr                            (110/169) Installing: Rhdf5lib, lme4, ggplot2, purrr                                                                                                          [32m✔[0m purrr 1.2.2                              [built from source in 3.1s]
+#10 237.7   (111/169) Installing: Rhdf5lib, lme4, ggplot2                                   (111/169) Installing: Rhdf5lib, lme4, ggplot2, stringr                          (111/169) Installing: Rhdf5lib, lme4, ggplot2, stringr                                                                                                        [32m✔[0m stringr 1.6.0                            [built from source in 2.0s]
+#10 239.7   (112/169) Installing: Rhdf5lib, lme4, ggplot2                                   (112/169) Installing: Rhdf5lib, lme4, ggplot2, tidyselect                       (112/169) Installing: Rhdf5lib, lme4, ggplot2, tidyselect                                                                                                     [32m✔[0m tidyselect 1.2.1                         [built from source in 2.3s]
+#10 241.9   (113/169) Installing: Rhdf5lib, lme4, ggplot2                                   (113/169) Installing: Rhdf5lib, lme4, ggplot2, quantreg                         (113/169) Installing: Rhdf5lib, lme4, ggplot2, quantreg                                                                                                       [32m✔[0m ggplot2 4.0.3                            [built from source in 14s]
+#10 244.2   (114/169) Installing: Rhdf5lib, lme4, quantreg                                  (114/169) Installing: Rhdf5lib, lme4, quantreg, KEGGREST                        (114/169) Installing: Rhdf5lib, lme4, quantreg, KEGGREST                                                                                                      [31m✖[0m KEGGREST 1.52.2                         
+#10 244.5   (115/169) Installing: Rhdf5lib, lme4, quantreg                                  (115/169) Installing: Rhdf5lib, lme4, quantreg, RSQLite                         (115/169) Installing: Rhdf5lib, lme4, quantreg, RSQLite                                                                                                       [32m✔[0m lme4 2.0-6                               [built from source in 21s]
+#10 245.4   (116/169) Installing: Rhdf5lib, quantreg, RSQLite                               (116/169) Installing: Rhdf5lib, quantreg, RSQLite, progress                     (116/169) Installing: Rhdf5lib, quantreg, RSQLite, progress                                                                                                   [32m✔[0m progress 1.2.3                           [built from source in 2.3s]
+#10 247.7   (117/169) Installing: Rhdf5lib, quantreg, RSQLite                               (117/169) Installing: Rhdf5lib, quantreg, RSQLite, tibble                       (117/169) Installing: Rhdf5lib, quantreg, RSQLite, tibble                                                                                                     [32m✔[0m quantreg 6.1                             [built from source in 7.3s]
+#10 249.3   (118/169) Installing: Rhdf5lib, RSQLite, tibble                                 (118/169) Installing: Rhdf5lib, RSQLite, tibble, cowplot                        (118/169) Installing: Rhdf5lib, RSQLite, tibble, cowplot                                                                                                      [32m✔[0m tibble 3.3.1                             [built from source in 2.6s]
+#10 250.3   (119/169) Installing: Rhdf5lib, RSQLite, cowplot                                (119/169) Installing: Rhdf5lib, RSQLite, cowplot, forecast                      (119/169) Installing: Rhdf5lib, RSQLite, cowplot, forecast                                                                                                    [32m✔[0m Rhdf5lib 2.0.0                           [built from source in 27s]
+#10 250.7   (120/169) Installing: RSQLite, cowplot, forecast                                (120/169) Installing: RSQLite, cowplot, forecast, ggbeeswarm                    (120/169) Installing: RSQLite, cowplot, forecast, ggbeeswarm                                                                                                  [32m✔[0m cowplot 1.2.0                            [built from source in 6.3s]
+#10 255.5   (121/169) Installing: RSQLite, forecast, ggbeeswarm                             (121/169) Installing: RSQLite, forecast, ggbeeswarm, ggrepel                    (121/169) Installing: RSQLite, forecast, ggbeeswarm, ggrepel                                                                                                  [32m✔[0m ggbeeswarm 0.7.3                         [built from source in 5.9s]
+#10 256.6   (122/169) Installing: RSQLite, forecast, ggrepel                                (122/169) Installing: RSQLite, forecast, ggrepel, ggsci                         (122/169) Installing: RSQLite, forecast, ggrepel, ggsci                                                                                                       [32m✔[0m ggsci 5.1.0                              [built from source in 2.2s]
+#10 258.8   (123/169) Installing: RSQLite, forecast, ggrepel                                (123/169) Installing: RSQLite, forecast, ggrepel, ggsignif                      (123/169) Installing: RSQLite, forecast, ggrepel, ggsignif                                                                                                    [32m✔[0m ggsignif 0.6.4                           [built from source in 4.6s]
+#10 263.3   (124/169) Installing: RSQLite, forecast, ggrepel                                (124/169) Installing: RSQLite, forecast, ggrepel, patchwork                     (124/169) Installing: RSQLite, forecast, ggrepel, patchwork                                                                                                   [32m✔[0m ggrepel 0.9.8                            [built from source in 8.2s]
+#10 263.8   (125/169) Installing: RSQLite, forecast, patchwork                              (125/169) Installing: RSQLite, forecast, patchwork, cellranger                  (125/169) Installing: RSQLite, forecast, patchwork, cellranger                                                                                                [32m✔[0m cellranger 1.1.0                         [built from source in 0.83s]
+#10 264.6   (126/169) Installing: RSQLite, forecast, patchwork                              (126/169) Installing: RSQLite, forecast, patchwork, dplyr                       (126/169) Installing: RSQLite, forecast, patchwork, dplyr                                                                                                     [32m✔[0m forecast 9.0.2                           [built from source in 17s]
+#10 266.9   (127/169) Installing: RSQLite, patchwork, dplyr                                 (127/169) Installing: RSQLite, patchwork, dplyr, vroom                          (127/169) Installing: RSQLite, patchwork, dplyr, vroom                                                                                                        [32m✔[0m patchwork 1.3.2                          [built from source in 7.4s]
+#10 270.8   (128/169) Installing: RSQLite, dplyr, vroom                                     (128/169) Installing: RSQLite, dplyr, vroom, rhdf5filters                       (128/169) Installing: RSQLite, dplyr, vroom, rhdf5filters                                                                                                     [32m✔[0m dplyr 1.2.1                              [built from source in 6.7s]
+#10 271.3   (129/169) Installing: RSQLite, vroom, rhdf5filters                              (129/169) Installing: RSQLite, vroom, rhdf5filters, readxl                      (129/169) Installing: RSQLite, vroom, rhdf5filters, readxl                                                                                                    [32m✔[0m rhdf5filters 1.24.0                      [built from source in 4.1s]
+#10 274.8   (130/169) Installing: RSQLite, vroom, readxl                                    (130/169) Installing: RSQLite, vroom, readxl, tidyr                             (130/169) Installing: RSQLite, vroom, readxl, tidyr                                                                                                           [32m✔[0m vroom 1.7.1                              [built from source in 8.4s]
+#10 275.2   (131/169) Installing: RSQLite, readxl, tidyr                                    (131/169) Installing: RSQLite, readxl, tidyr, rhdf5                             (131/169) Installing: RSQLite, readxl, tidyr, rhdf5                                                                                                           [32m✔[0m readxl 1.5.0                             [built from source in 4.8s]
+#10 276.0   (132/169) Installing: RSQLite, tidyr, rhdf5                                     (132/169) Installing: RSQLite, tidyr, rhdf5, readr                              (132/169) Installing: RSQLite, tidyr, rhdf5, readr                                                                                                            [32m✔[0m tidyr 1.3.2                              [built from source in 4.5s]
+#10 279.4   (133/169) Installing: RSQLite, rhdf5, readr                                     (133/169) Installing: RSQLite, rhdf5, readr, broom                                                                                                            [32m✔[0m rhdf5 2.56.0                             [built from source in 4.2s]
+#10 279.4   (134/169) Installing: RSQLite, readr, broom                                     (134/169) Installing: RSQLite, readr, broom, dbplyr                             (134/169) Installing: RSQLite, readr, broom, dbplyr                             (134/169) Installing: RSQLite, readr, broom, dbplyr                                                                                                           [32m✔[0m RSQLite 3.53.3                           [built from source in 35s]
+#10 279.5   (135/169) Installing: readr, broom, dbplyr                                      (135/169) Installing: readr, broom, dbplyr                                                                                                                    [32m✔[0m readr 2.2.0                              [built from source in 6.0s]
+#10 282.1   (136/169) Installing: broom, dbplyr                                             (136/169) Installing: broom, dbplyr                                                                                                                           [32m✔[0m broom 1.0.13                             [built from source in 3.4s]
+#10 282.8   (137/169) Installing: dbplyr                                                    (137/169) Installing: dbplyr, modelr                                            (137/169) Installing: dbplyr, modelr                                                                                                                          [32m✔[0m modelr 0.1.11                            [built from source in 1.6s]
+#10 284.4   (138/169) Installing: dbplyr                                                    (138/169) Installing: dbplyr, doBy                                              (138/169) Installing: dbplyr, doBy                                                                                                                            [32m✔[0m dbplyr 2.6.0                             [built from source in 5.5s]
+#10 285.0   (139/169) Installing: doBy                                                      (139/169) Installing: doBy                                                      (139/169) Installing: doBy                                                      (139/169) Installing: doBy                                                                                                                                    [32m✔[0m doBy 4.7.2                               [built from source in 13s]
+#10 296.9   (140/169) Installing: pbkrtest                                                  (140/169) Installing: pbkrtest                                                                                                                                [32m✔[0m pbkrtest 0.5.5                           [built from source in 3.8s]
+#10 300.7   (141/169) Installing: car                                                       (141/169) Installing: car                                                                                                                                     [32m✔[0m car 3.1-5                                [built from source in 4.8s]
+#10 305.5   (142/169) Installing: rstatix                                                   (142/169) Installing: rstatix                                                                                                                                 [32m✔[0m rstatix 1.1.0                            [built from source in 3.4s]
+#10 308.9   (143/169) Installing: ggpubr                                                    (143/169) Installing: ggpubr                                                    (143/169) Installing: ggpubr                                                                                                                                  [32m✔[0m ggpubr 1.0.0                             [built from source in 7.4s]
+#10 316.3 Rolled back installation of 137 packages due to errors.
+#10 316.3 
+#10 316.3 The following package(s) were not installed successfully:
+#10 316.3 - [assorthead]: failed to find source for 'assorthead 1.6.3' in package repositories
+#10 316.3 - [Biostrings]: failed to find source for 'Biostrings 2.80.1' in package repositories
+#10 316.3 - [GSVA]: failed to find source for 'GSVA 2.6.2' in package repositories
+#10 316.3 - [S4Vectors]: failed to find source for 'S4Vectors 0.50.1' in package repositories
+#10 316.3 - [BH]: install failed
+#10 316.3 - [lpsymphony]: install failed
+#10 316.3 - [XML]: install failed
+#10 316.3 - [graph]: install failed
+#10 316.3 - [IRanges]: install failed
+#10 316.3 - [httr2]: install failed
+#10 316.3 - [KEGGREST]: install failed
+#10 316.3 - [annotate]: dependency failed (AnnotationDbi, XML)
+#10 316.3 - [AnnotationDbi]: dependency failed (IRanges, S4Vectors, KEGGREST)
+#10 316.3 - [beachmat]: dependency failed (DelayedArray, SparseArray, assorthead)
+#10 316.3 - [BiocFileCache]: dependency failed (httr2)
+#10 316.3 - [BiocParallel]: dependency failed (BH)
+#10 316.3 - [BiocSingular]: dependency failed (S4Vectors, DelayedArray, BiocParallel, ScaledMatrix, beachmat, assorthead)
+#10 316.3 - [decoupleR]: dependency failed (BiocParallel)
+#10 316.3 - [DelayedArray]: dependency failed (S4Vectors, IRanges, S4Arrays, SparseArray)
+#10 316.3 - [DelayedMatrixStats]: dependency failed (DelayedArray, S4Vectors, IRanges, SparseArray)
+#10 316.3 - [DESeq2]: dependency failed (S4Vectors, IRanges, GenomicRanges, SummarizedExperiment, BiocParallel)
+#10 316.3 - [fgsea]: dependency failed (BiocParallel, BH)
+#10 316.3 - [GenomicRanges]: dependency failed (S4Vectors, IRanges, Seqinfo)
+#10 316.3 - [GSEABase]: dependency failed (annotate, graph, AnnotationDbi, XML)
+#10 316.3 - [h5mread]: dependency failed (SparseArray, S4Vectors, IRanges, S4Arrays)
+#10 316.3 - [HDF5Array]: dependency failed (SparseArray, DelayedArray, h5mread, S4Vectors, IRanges, S4Arrays)
+#10 316.3 - [IHW]: dependency failed (lpsymphony)
+#10 316.3 - [org.Mm.eg.db]: dependency failed (AnnotationDbi)
+#10 316.3 - [S4Arrays]: dependency failed (S4Vectors, IRanges)
+#10 316.3 - [ScaledMatrix]: dependency failed (S4Vectors, DelayedArray)
+#10 316.3 - [Seqinfo]: dependency failed (S4Vectors, IRanges)
+#10 316.3 - [SingleCellExperiment]: dependency failed (SummarizedExperiment, S4Vectors, GenomicRanges, DelayedArray)
+#10 316.3 - [SparseArray]: dependency failed (S4Vectors, S4Arrays, IRanges, XVector)
+#10 316.3 - [SpatialExperiment]: dependency failed (SingleCellExperiment, S4Vectors, SummarizedExperiment, BiocFileCache)
+#10 316.3 - [SummarizedExperiment]: dependency failed (GenomicRanges, S4Vectors, IRanges, Seqinfo, S4Arrays, DelayedArray)
+#10 316.3 - [XVector]: dependency failed (S4Vectors, IRanges)
+#10 316.3 You may need to manually download and install these packages.
+#10 316.3 
+#10 316.3 # BH -------------------------------------------------------------------------
+#10 316.3 
+#10 316.3 gzip: stdin: unexpected end of file
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Error is not recoverable: exiting now
+#10 316.3 Warning in utils::untar(pkg, exdir = tmpdir, tar = Sys.getenv("R_INSTALL_TAR",  :
+#10 316.3   ‘/usr/bin/tar -xf '/root/.cache/R/renv/source/repository/BH/BH_1.90.0-1.tar.gz' -C '/tmp/RtmpJfjd5E/R.INSTALLc37632e474c'’ returned error code 2
+#10 316.3 ERROR: error unpacking tarball
+#10 316.3 
+#10 316.3 # lpsymphony -----------------------------------------------------------------
+#10 316.3 
+#10 316.3 gzip: stdin: unexpected end of file
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Error is not recoverable: exiting now
+#10 316.3 Warning in utils::untar(pkg, exdir = tmpdir, tar = Sys.getenv("R_INSTALL_TAR",  :
+#10 316.3   ‘/usr/bin/tar -xf '/root/.cache/R/renv/source/bioconductor/lpsymphony/lpsymphony_1.40.0.tar.gz' -C '/tmp/RtmpikWxTy/R.INSTALL226243a54d83'’ returned error code 2
+#10 316.3 ERROR: error unpacking tarball
+#10 316.3 
+#10 316.3 # XML ------------------------------------------------------------------------
+#10 316.3 
+#10 316.3 gzip: stdin: unexpected end of file
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Error is not recoverable: exiting now
+#10 316.3 Warning in utils::untar(pkg, exdir = tmpdir, tar = Sys.getenv("R_INSTALL_TAR",  :
+#10 316.3   ‘/usr/bin/tar -xf '/root/.cache/R/renv/source/repository/XML/XML_3.99-0.23.tar.gz' -C '/tmp/RtmpkmPByi/R.INSTALL50c2785ab35c'’ returned error code 2
+#10 316.3 ERROR: error unpacking tarball
+#10 316.3 
+#10 316.3 # graph ----------------------------------------------------------------------
+#10 316.3 
+#10 316.3 gzip: stdin: unexpected end of file
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Error is not recoverable: exiting now
+#10 316.3 Warning in utils::untar(pkg, exdir = tmpdir, tar = Sys.getenv("R_INSTALL_TAR",  :
+#10 316.3   ‘/usr/bin/tar -xf '/root/.cache/R/renv/source/bioconductor/graph/graph_1.90.0.tar.gz' -C '/tmp/RtmpKOZtqE/R.INSTALL66227ca54ac4'’ returned error code 2
+#10 316.3 ERROR: error unpacking tarball
+#10 316.3 
+#10 316.3 # IRanges --------------------------------------------------------------------
+#10 316.3 ERROR: dependency ‘S4Vectors’ is not available for package ‘IRanges’
+#10 316.3 Perhaps try a variation of:
+#10 316.3 install.packages('S4Vectors')
+#10 316.3 * removing ‘/myc_oxphos_paper/renv/library/.renv-staging/1/IRanges’
+#10 316.3 
+#10 316.3 # httr2 ----------------------------------------------------------------------
+#10 316.3 
+#10 316.3 gzip: stdin: unexpected end of file
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Unexpected EOF in archive
+#10 316.3 /usr/bin/tar: Error is not recoverable: exiting now
+#10 316.3 Warning in utils::untar(pkg, exdir = tmpdir, tar = Sys.getenv("R_INSTALL_TAR",  :
+#10 316.3   ‘/usr/bin/tar -xf '/root/.cache/R/renv/source/repository/httr2/httr2_1.3.0.tar.gz' -C '/tmp/RtmpaiuAui/R.INSTALL7f24102d2dc4'’ returned error code 2
+#10 316.3 ERROR: error unpacking tarball
+#10 316.3 
+#10 316.3 # KEGGREST -------------------------------------------------------------------
+#10 316.3 ERROR: dependency ‘Biostrings’ is not available for package ‘KEGGREST’
+#10 316.3 Perhaps try a variation of:
+#10 316.3 install.packages('Biostrings')
+#10 316.3 * removing ‘/myc_oxphos_paper/renv/library/.renv-staging/1/KEGGREST’
+#10 316.3 
+#10 316.3 [?25hError: failed to install "AnnotationDbi", "BH", "BiocFileCache", "BiocParallel", "BiocSingular", "Biostrings", "DESeq2", "DelayedArray", "DelayedMatrixStats", "GSEABase", "GSVA", "GenomicRanges", "HDF5Array", "IHW", "IRanges", "KEGGREST", "S4Arrays", "S4Vectors", "ScaledMatrix", "Seqinfo", "SingleCellExperiment", "SparseArray", "SpatialExperiment", "SummarizedExperiment", "XML", "XVector", "annotate", "assorthead", "beachmat", "decoupleR", "fgsea", "graph", "h5mread", "httr2", "lpsymphony", "org.Mm.eg.db"
+#10 316.4 Traceback (most recent calls last):
+#10 316.4 4: renv::restore(prompt = FALSE)
+#10 316.4 3: renv_restore_run_actions(project, diff, current, lockfile, rebuild, 
+#10 316.4        strict, descriptions, retry)
+#10 316.4 2: stopf("failed to install %s", paste(dQuote(failed), collapse = ", "))
+#10 316.4 1: stop(sprintf(fmt, ...), call. = call.)
+#10 316.4 Execution halted
+#10 ERROR: process "/bin/sh -c MAKEFLAGS=\"-j$(nproc)\" Rscript -e 'renv::restore(prompt = FALSE)'" did not complete successfully: exit code: 1
+------
+ > [6/8] RUN MAKEFLAGS="-j$(nproc)" Rscript -e 'renv::restore(prompt = FALSE)':
+316.3 * removing ‘/myc_oxphos_paper/renv/library/.renv-staging/1/KEGGREST’
+316.3 
+316.3 [?25hError: failed to install "AnnotationDbi", "BH", "BiocFileCache", "BiocParallel", "BiocSingular", "Biostrings", "DESeq2", "DelayedArray", "DelayedMatrixStats", "GSEABase", "GSVA", "GenomicRanges", "HDF5Array", "IHW", "IRanges", "KEGGREST", "S4Arrays", "S4Vectors", "ScaledMatrix", "Seqinfo", "SingleCellExperiment", "SparseArray", "SpatialExperiment", "SummarizedExperiment", "XML", "XVector", "annotate", "assorthead", "beachmat", "decoupleR", "fgsea", "graph", "h5mread", "httr2", "lpsymphony", "org.Mm.eg.db"
+316.4 Traceback (most recent calls last):
+316.4 4: renv::restore(prompt = FALSE)
+316.4 3: renv_restore_run_actions(project, diff, current, lockfile, rebuild, 
+316.4        strict, descriptions, retry)
+316.4 2: stopf("failed to install %s", paste(dQuote(failed), collapse = ", "))
+316.4 1: stop(sprintf(fmt, ...), call. = call.)
+316.4 Execution halted
+------
+Dockerfile:65
+--------------------
+  63 |     COPY renv.lock DESCRIPTION .Rprofile ./
+  64 |     COPY renv/activate.R renv/settings.json renv/
+  65 | >>> RUN MAKEFLAGS="-j$(nproc)" Rscript -e 'renv::restore(prompt = FALSE)'
+  66 |     RUN Rscript -e 'stopifnot(renv::status()$synchronized)'
+  67 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c MAKEFLAGS=\"-j$(nproc)\" Rscript -e 'renv::restore(prompt = FALSE)'" did not complete successfully: exit code: 1
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/rwkp4pn140mxuh2i6psbq22ui

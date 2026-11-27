@@ -1,0 +1,19 @@
+# Kept out of the image: what a run writes or fetches, the host's package library and the
+# history; then what .gitignore and renv/.gitignore keep out of a clone, so that a build
+# from a working copy sees what a build from a fresh clone sees.
+.git
+output/
+data/external/
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+.claude/
+**/.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user

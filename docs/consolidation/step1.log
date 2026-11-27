@@ -1,0 +1,119 @@
+
+== Phase tag (1.0–1.3)  (2026-11-13 14:47:43)
+  ..    myc_mouse
+  ok    clean, HEAD = 76e832f
+  ok    tag paper-final created at 76e832f
+To https://github.com/gszabadkai/myc_mouse.git
+ * [new tag]         paper-final -> paper-final
+  ok    tag on origin
+  ..    myc_human_exploratory
+  ok    clean, HEAD = 2c49de2
+  ok    tag paper-final created at 2c49de2
+To https://github.com/gszabadkai/myc_human_exploratory.git
+ * [new tag]         paper-final -> paper-final
+  ok    tag on origin
+  ..    myc_human_validation
+  ok    clean, HEAD = d3ac60e
+  ok    tag paper-final created at d3ac60e
+To https://github.com/gszabadkai/myc_human_validation.git
+ * [new tag]         paper-final -> paper-final
+  ok    tag on origin
+  ..    mammary_geneset_library
+  ok    tag v1.0 already at cbd8f16
+Everything up-to-date
+  ok    tag on origin
+  ok    manifests/source_commits.txt:
+        myc_mouse paper-final 76e832ff5565c8e97c36318d1fa7cb4fea542637 https://github.com/gszabadkai/myc_mouse.git
+        myc_human_exploratory paper-final 2c49de2fcf61371871c0aa0e3ce6144777a1bf6e https://github.com/gszabadkai/myc_human_exploratory.git
+        myc_human_validation paper-final d3ac60ec06c8e07df0626cbc063a52186ee167c5 https://github.com/gszabadkai/myc_human_validation.git
+        mammary_geneset_library v1.0 cbd8f16d2b0f95c5d4e86bed6aa112e42538a34b https://github.com/gszabadkai/mammary_geneset_library.git
+  ..    template written: manifests/human_data_sources.md — fill it while the archive copies
+Phase tag complete. Next: ./step1_freeze.zsh archive
+
+== Phase archive (1.4–1.7)  (2026-11-13 15:06:15)
+  FAIL  FIGURES_SRC not found: ~/G/data/MK_myc_2022/paper\ figures/NM_Figs_to_submit
+Stopped. Fix the cause and re-run this phase.
+
+== Phase archive (1.4–1.7)  (2026-11-13 15:28:50)
+  FAIL  FIGURES_SRC not found: ~/G/data/MK_myc_2022/paper\ figures/NM_Figs_to_submit
+Stopped. Fix the cause and re-run this phase.
+
+== Phase archive (1.4–1.7)  (2026-11-13 15:31:24)
+Cloning into '/Users/gs/work/myc_consolidation/src/myc_mouse'...
+warning: refs/tags/paper-final 5e4e803672a8112390db79bb07945325eff1a312 is not a commit!
+  ok    myc_mouse at 76e832f
+Cloning into '/Users/gs/work/myc_consolidation/src/myc_human_exploratory'...
+warning: refs/tags/paper-final 47c9933f9bc3981a79c4531551cafea609c124e3 is not a commit!
+  ok    myc_human_exploratory at 2c49de2
+Cloning into '/Users/gs/work/myc_consolidation/src/myc_human_validation'...
+warning: refs/tags/paper-final 4f0f8244355c44915d9e971390ad50183e2f2caa is not a commit!
+  ok    myc_human_validation at d3ac60e
+Cloning into '/Users/gs/work/myc_consolidation/src/mammary_geneset_library'...
+warning: refs/tags/v1.0 5034006149184cfd7f2ed8dc08e614b9c769dd8c is not a commit!
+  ok    mammary_geneset_library at cbd8f16
+  ok    src locked (touch refused)
+  ok    seed audit: 112 set.seed() calls -> manifests/seed_audit.txt
+  ok    myc_mouse/data archived
+  ok    myc_mouse/outputs archived
+  ok    myc_mouse/results archived
+  ok    myc_human_exploratory/data archived
+  ok    myc_human_exploratory/outputs archived
+  ok    myc_human_exploratory/results archived
+  ok    myc_human_validation/data archived
+  ok    myc_human_validation/outputs archived
+  ok    myc_human_validation/results archived
+  ok    archive locked: 6.5G, 1436 files listed in manifests/archive_files.txt
+  !!    1 symlink(s) inside the archive point outside it (manifests/archive_symlinks.txt); sessions must not follow them
+  ok    Prism file copied: NM_all_figs.prism
+  ok    figures locked: 12 files indexed (PDFs and Prism)
+Phase archive complete. Fill manifests/human_data_sources.md, then: ./step1_freeze.zsh fence
+
+== Phase fence (1.8–1.9)  (2026-11-13 15:52:10)
+  !!    FASTQ_SRC is the placeholder: FASTQ hashing skipped
+  ok    .claude/settings.local.json written (10 deny rules)
+  ok    .gitignore has the fence entries
+  ok    CLAUDE.md states the read-only sources
+  ok    committed in /Users/gs/code/myc_oxphos_paper
+  ok    manifests locked
+
+Launch the fenced session (never with --resume):
+  cd /Users/gs/code/myc_oxphos_paper && claude --model opus --add-dir /Users/gs/work/myc_consolidation
+Then run the fence test and the seed-audit reading, as in the runbook.
+
+== Draft log entry (complete the two open lines after the fenced session)  (2026-11-13 15:52:10)
+Date:                  2026-11-13
+Source commits (name tag commit url):
+  myc_mouse paper-final 76e832ff5565c8e97c36318d1fa7cb4fea542637 https://github.com/gszabadkai/myc_mouse.git
+  myc_human_exploratory paper-final 2c49de2fcf61371871c0aa0e3ce6144777a1bf6e https://github.com/gszabadkai/myc_human_exploratory.git
+  myc_human_validation paper-final d3ac60ec06c8e07df0626cbc063a52186ee167c5 https://github.com/gszabadkai/myc_human_validation.git
+  mammary_geneset_library v1.0 cbd8f16d2b0f95c5d4e86bed6aa112e42538a34b https://github.com/gszabadkai/mammary_geneset_library.git
+Seeds:                 112 set.seed() calls found; decision: 112 calls; 1f, 1i, 3i left, 4g, ED6b, ED5d seeded, ED1c unseeded, 1h deterministic, no parallel resampling; decision per plan v4.4 decision 6.
+Archive:               6.5G, 1436 files, 1 symlinks
+Published figures:     12 files (PDFs and Prism)
+Human cohort sources:  complete, manifests locked
+Fence tested:          src Edit denied by rule / working copy Edit denied by rule / Bash touch denied by rule; file-system lock verified by the script probe
+
+== Phase fence (1.8–1.9)  (2026-11-13 16:20:51)
+  !!    FASTQ_SRC is the placeholder: FASTQ hashing skipped
+  ok    .claude/settings.local.json written (10 deny rules)
+  ok    .gitignore has the fence entries
+  ok    CLAUDE.md states the read-only sources
+  ..    nothing new to commit in /Users/gs/code/myc_oxphos_paper
+  ok    manifests locked
+
+Launch the fenced session (never with --resume):
+  cd /Users/gs/code/myc_oxphos_paper && claude --model opus --add-dir /Users/gs/work/myc_consolidation
+Then run the fence test and the seed-audit reading, as in the runbook.
+
+== Draft log entry (complete the two open lines after the fenced session)  (2026-11-13 16:20:51)
+Date:                  2026-11-13
+Source commits (name tag commit url):
+  myc_mouse paper-final 76e832ff5565c8e97c36318d1fa7cb4fea542637 https://github.com/gszabadkai/myc_mouse.git
+  myc_human_exploratory paper-final 2c49de2fcf61371871c0aa0e3ce6144777a1bf6e https://github.com/gszabadkai/myc_human_exploratory.git
+  myc_human_validation paper-final d3ac60ec06c8e07df0626cbc063a52186ee167c5 https://github.com/gszabadkai/myc_human_validation.git
+  mammary_geneset_library v1.0 cbd8f16d2b0f95c5d4e86bed6aa112e42538a34b https://github.com/gszabadkai/mammary_geneset_library.git
+Seeds:                 112 set.seed() calls found; decision: ____
+Archive:               6.5G, 1436 files, 1 symlinks
+Published figures:     12 files (PDFs and Prism)
+Human cohort sources:  complete, manifests locked
+Fence tested:          ____

@@ -1,0 +1,87 @@
+"where","quoted","printed","shipped","extended","extended_rounded","still_matches"
+"Main (Fig. 1a-c paragraph)","reduced to around half","0.5",0.4872296,0.4872296,"0.5",TRUE
+"Main (Fig. 1d-f paragraph)","Across 885 gene sets","885",885,888,"888",FALSE
+"Main (Fig. 1d-f paragraph)","a single axis carried 77% of the variance","77",76.5384,76.65278,"77",TRUE
+"Main (Fig. 1d-f paragraph)","Myc raised mitochondrial content by 20-33% (lower end)","20",19.98701,19.99266,"20",TRUE
+"Main (Fig. 1d-f paragraph)","Myc raised mitochondrial content by 20-33% (upper end)","33",32.62638,32.62638,"33",TRUE
+"Main (Fig. 1d-f paragraph)","the reduction was five times greater than the decline in the proliferative signature","5",5.398601,5.316895,"5",TRUE
+"Fig. 1b legend","n = 6 mice per group","6",6,6,"6",TRUE
+"Fig. 1d legend","12 mitochondrial mass markers","12",12,12,"12",TRUE
+"Fig. 1d legend","1,126 nuclear MitoCarta3.0 genes","1126",1126,1126,"1126",TRUE
+"Fig. 1d legend","155 nuclear OXPHOS genes","155",155,155,"155",TRUE
+"Fig. 1d legend","314 mitochondrial biogenesis genes","314",314,314,"314",TRUE
+"Fig. 1d legend","each of 143 nuclear MitoPathways","143",143,143,"143",TRUE
+"Fig. 1f legend","2,000 random gene sets","2000",2000,2000,"2000",TRUE
+"Fig. 1f legend","2,000 paired draws of matched sets","2000",2000,2000,"2000",TRUE
+"Fig. 1f legend","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"Fig. 1g legend","z-scored per gene across all 24 mice","24",24,24,"24",TRUE
+"Fig. 1h legend","0.49 times the 6W log2 fold change","0.49",0.4872296,0.4872296,"0.49",TRUE
+"Fig. 1h legend","P = 0.05","0.05",0.05,0.05,"0.05",TRUE
+"Fig. 1h legend","P = 0.01","0.01",0.01,0.01,"0.01",TRUE
+"Fig. 1h legend","among the 8,774 genes","8774",8774,8774,"8774",TRUE
+"Fig. 1h legend","|log2 fold change| >= 0.2","0.2",0.2,0.2,"0.2",TRUE
+"Fig. 1h legend","mean normalised count >= 20","20",20,20,"20",TRUE
+"Fig. 1i legend","Difference in slope, +0.78","+0.78",0.7787931,0.7688173,"0.77",FALSE
+"Fig. 1i legend","(s.e. 0.25)","0.25",0.2452194,0.2460657,"0.25",TRUE
+"Fig. 1i legend","P = 0.0052 (two-sided t-test)","0.0052",0.005232292,0.005857446,"0.0059",FALSE
+"Fig. 1i legend","P = 0.081 (one-sided, against 5,000 permutations)","0.081",0.0814,0.084,"0.084",FALSE
+"Fig. 1i legend","5,000 permutations","5000",5000,5000,"5000",TRUE
+"Fig. 1i legend","n = 12 mice per genotype","12",12,12,"12",TRUE
+"ED Fig. 1a legend","No comparison reached P < 0.05 (independent hypothesis weighting-adjusted)","No comparison reached P < 0.05 (independent hypothesis weighting-adjusted)",NA,NA,"smallest IHW-adjusted P 0.061 over 20 of 20 comparisons with a P",TRUE
+"ED Fig. 1b legend","the 2,648 genes changed by Myc at 6W","2648",2648,2648,"2648",TRUE
+"ED Fig. 1b legend","IHW-adjusted P < 0.1","0.1",0.1,0.1,"0.1",TRUE
+"ED Fig. 1b legend","|log2 fold change| >= 0.2","0.2",0.2,0.2,"0.2",TRUE
+"ED Fig. 1b legend","mean normalised count >= 20","20",20,20,"20",TRUE
+"ED Fig. 1c legend","866 gene sets","866",866,866,"866",TRUE
+"ED Fig. 1c legend","816 from the custom gene-set library","816",816,816,"816",TRUE
+"ED Fig. 1c legend","50 MSigDB Hallmarks","50",50,50,"50",TRUE
+"ED Fig. 2b legend","number of gene sets per category (986 sets)","986",986,986,"986",TRUE
+"ED Fig. 2c legend","885 sets (PCA)","885",885,888,"888",FALSE
+"ED Fig. 2c legend","of the 885 sets, ranked","885",885,888,"888",FALSE
+"ED Fig. 2d legend","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"ED Fig. 2e legend","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"ED Fig. 2f legend","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"ED Fig. 2g legend","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"ED Fig. 2f legend","the seven top-level MitoPathways","7",7,7,"7",TRUE
+"ED Fig. 2g legend","no WT change reached it (adjusted P < 0.05)","no WT change reached it (adjusted P < 0.05)",NA,NA,"smallest WT adjusted P 0.107",TRUE
+"ED Fig. 3b legend","multiplied by 0.43","0.43",0.4291171,0.4291171,"0.43",TRUE
+"ED Fig. 3b legend","excluding Bbc3:Bcl2l1 (the ratios fitted)","8",8,8,"8",TRUE
+"ED Fig. 3b legend","across 24 mice","24",24,24,"24",TRUE
+"Fig. 3g legend","n = 7 randomly chosen tumours per group","7",7,7,"7",TRUE
+"Fig. 3h legend","Cdkn2a mRNA (n = 7 tumours per group","7",7,7,"7",TRUE
+"Fig. 3h legend","in the four groups shown","4",4,4,"4",TRUE
+"Fig. 3i legend","5,000 bootstrap resamples","5000",5000,5000,"5000",TRUE
+"Fig. 3i legend","n = 7 tumours per arm in both","7",7,7,"7",TRUE
+"ED Fig. 5d legend","Expression of 35 genes","35",35,35,"35",TRUE
+"ED Fig. 5d legend","z-scored per gene across the 21 tumours","21",21,21,"21",TRUE
+"ED Fig. 5d legend","normalised enrichment score +0.90 against Bcl-xL + EV","+0.90",0.8984969,0.8984969,"0.90",TRUE
+"ED Fig. 5d legend","(P = 0.61) against Bcl-xL + EV","0.61",0.6078148,0.6078148,"0.61",TRUE
+"ED Fig. 5d legend","normalised enrichment score +0.84 against EV + EV","+0.84",0.8393698,0.8393698,"0.84",TRUE
+"ED Fig. 5d legend","(P = 0.70) against EV + EV","0.70",0.6980057,0.6980057,"0.70",TRUE
+"Methods, RNA-seq","The 24 MEC samples","24",24,24,"24",TRUE
+"Methods, RNA-seq","(six mice per age and genotype)","6",6,6,"6",TRUE
+"Methods, RNA-seq","retaining genes with at least 10 counts in at least four samples","retaining genes with at least 10 counts in at least four samples",NA,NA,"R/m01_load_data.R:25",TRUE
+"Methods, gene sets","986 sets","986",986,986,"986",TRUE
+"Methods, gene sets","in nine categories","9",9,9,"9",TRUE
+"Methods, gene sets","multilevel method (eps = 0, sets of 10 to 500 genes)","multilevel method (eps = 0, sets of 10 to 500 genes)",NA,NA,"R/m20_fgsea_percategory.R:50, 57",TRUE
+"Methods, gene sets","the 50 MSigDB Hallmark sets","50",50,50,"50",TRUE
+"Methods, PCA","(885 sets)","885",885,888,"888",FALSE
+"Methods, PCA","four mitochondrial gene sets","4",4,4,"4",TRUE
+"Methods, mitoPPS","the 13 mtDNA-encoded genes","13",13,13,"13",TRUE
+"Methods, mitoPPS","143 nuclear MitoPathways","143",143,143,"143",TRUE
+"Methods, random sets","2,000 random gene sets","2000",2000,2000,"2000",TRUE
+"Methods, random sets","20 equal-sized bins","20",20,20,"20",TRUE
+"Methods, random sets","2,000 paired draws","2000",2000,2000,"2000",TRUE
+"Methods, attenuation","IHW-adjusted P < 0.1","0.1",0.1,0.1,"0.1",TRUE
+"Methods, attenuation","absolute log2 fold change of at least 0.2","0.2",0.2,0.2,"0.2",TRUE
+"Methods, attenuation","mean normalised count of at least 20","20",20,20,"20",TRUE
+"Methods, ratios","nine pro-apoptotic to anti-apoptotic Bcl-2 family gene pairs","9",9,9,"9",TRUE
+"Methods, ratios","over the eight ratios other than Bbc3:Bcl2l1","8",8,8,"8",TRUE
+"Methods, ratios","epithelial (7 genes) and immune (8 genes) marker composites","epithelial (7 genes) and immune (8 genes) marker composites",NA,NA,"R/m48:25-26, the same 7 and 8 genes",TRUE
+"Methods, ratios","5,000 permutations","5000",5000,5000,"5000",TRUE
+"Methods, orthotopic","seven randomly selected tumours per group","7",7,7,"7",TRUE
+"Methods, orthotopic","The analyses used 49 tumours","49",49,49,"49",TRUE
+"Methods, orthotopic","5,000 bootstrap resamples","5000",5000,5000,"5000",TRUE
+"Methods, orthotopic","the 21 tumours of the vector series","21",21,21,"21",TRUE
+"Methods, orthotopic","at least 10 counts in at least two tumours","at least 10 counts in at least two tumours",NA,NA,"R/m58:8-9",TRUE
+"Methods, orthotopic","the 22-gene signature","22",22,22,"22",TRUE

@@ -1,0 +1,61 @@
+Step 6b — the final pass, part 2: against the manuscript as submitted, 2026-11-27
+References:             manuscript/2026-11-27_nat_metab_tab.md; figures/final_2026-11-27/ (Figs. 1-4,
+                        ED Figs. 1-6, NM_all_figs.prism); figures/prism_csv/fig3i_left_2026-11-27.csv
+Item 1, data:           the MYC compendium cut to MYC_UP.V1_UP, the one signature of 16 whose scores a
+                        script reads; the 15 RCDdb lists removed, with R/x02's block that read them and
+                        x00's DIR_TANG and MIN_GSVA_N; the Felsher signature kept (67 rows, its Symbol
+                        column read by R/v04); data/checksums.txt 59 -> 44 lines (entry points 39 -> 24)
+Run from empty:         3828aaf, 15 min 32 s, exit 0; against output/reference_final_b/: source_data 34
+                        and panels 29 identical (PDF dates aside), derived 79 of 82 identical and x02's
+                        three identical in every element kept (gone: the cut sets' 72 score rows in each
+                        cohort and 60 definitions); frozen as output/reference_final/
+Item 2, Methods:        102 sentences and the 11 rows of Supplementary Table 4: 88 + 11 match, 6 differ,
+                        8 not checkable; with two legend points, 8 differences worded for the manuscript
+                        (docs/2026-11-27_methods_check.md, read only)
+Item 3, final gate:     33 panels at four levels: exact 31; ED1c and 4h not the shipped version in the
+                        final figure files (ED Fig. 1 of 16 October, byte-identical to the earlier file;
+                        Fig. 4 of 23 November); 1f, 1i, 3i left and ED6a the shipped versions; Prism 5 of
+                        5 equal to the digit, 3i left in distances and drawn so; quoted values 172 of 173
+                        (the text's pooled interval 1.56-2.39, the code 1.56-2.38) (docs/gate_final.md)
+Item 4, container:      image sha256:093cd62cc23dde621fbd2deb40ea4f772151e7c0d7f8f7599ef469de5b9e22c1,
+                        built with --no-cache on base sha256:780bc872...; run from empty exit 0, 21 min;
+                        source_data 5 byte-identical + 29 within 1e-8 (max 1.8e-9); panels pixel-identical
+                        (docs/gate_container.md)
+Item 5, records:        README: Reproducibility rewritten to gate_final and the container, the
+                        container paragraph, provenance, the archived environment, version 1.0.0;
+                        CITATION.cff version 1.0.0; the DOIs the only placeholders; CLAUDE.md fig4hi.R;
+                        docs/panels.md v5.2; the length-offset sensitivity note of 26 November not found
+                        under output/ (nothing filed)
+Item 6, close:          gate/check_lockfile.R: renv.lock 174 packages, no r-universe field; pushed; not
+                        tagged
+Open:                   re-export ED1c and 4h from the shipped code and correct the text's 2.39; the
+                        Methods differences; the Zenodo DOIs; the tag and the release
+Commits:                3828aaf and 87122b3 (1), 10ea7d4 (2), 20ce1d0 (3), 0c5c44e (4), the records (5)
+
+Closing session, 2026-11-27: the re-exported figures and the snapshot of 09:51
+References:             manuscript/2026-11-27_nat_metab_tab_v2.md (saved 09:51 UTC); figures/final_2026-11-27/
+                        NM_Extended_Data_Fig1.pdf (09:57) and NM_Fig4.pdf (09:58), re-exported; the other
+                        figure files as item 3 read them
+Item 1, two panels:     ED1c and 4h are the shipped versions. 4h: 45 of 45 marks within 0.3 pt, every
+                        label the code's, I2 53%, 0%, 67%, pooled 1.93 (1.56, 2.38). ED1c: the shipped row
+                        order; its rasterised points closer to the shipped panel than to the archived export
+                        in all 13 rows (2.4% of pixels against 3.3%). ED1a-b, 4e-g and 4i as before
+                        (gate/final/run_reexports.sh; docs/gate_final/edfig1c_rows.csv, fig4h_labels.csv)
+Item 2, text:           quoted values 182 of 182 (171 unchanged, 2 changed with the text, 9 new); the eight
+                        items marked "differs" and the pooled interval now match, two with the caveat the
+                        check gave (BioMart "no symbol-based analysis"; ED6d's TCGA-BRCA medians over the
+                        1,040 with a copy-number call); the immune composite of six genes and OXPHOS level
+                        in the signature rule match, the rule recomputed by another route
+                        (docs/2026-11-27_methods_check.md, k)
+Item 3, mouse symbols:  the sensitivity note and its 16 tables filed in
+                        docs/sensitivity/2026-11-27_mouse_symbols/; README "Known limits": the symbol
+                        table's gap (4,400 of 18,523; three OXPHOS subunits; six immune genes), Nudt8's
+                        identifier; no code or data changed
+Item 4, records:        docs/gate_final.md: the 33 panels exact at every level; README: the statement that
+                        ED1c and 4h deviate removed
+Item 5, close:          gate/check_lockfile.R: renv.lock 174 packages, no r-universe field; pushed; not
+                        tagged
+Open:                   in the text, a doubled parenthesis after Ms4a1 and a roman n in Fig. 4g's
+                        "(n = 35)"; the repository URL and the Zenodo DOIs (this repository, the gene-set
+                        library); the tag and the release
+Commits:                e390b90 (1), 396410a (2), e3f4d30 (3), the records (4)

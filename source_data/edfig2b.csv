@@ -1,0 +1,28 @@
+"layer","category","class3","Freq","n"
+"sets","Apoptosis","construction_MITO",4,NA
+"sets","Biogenesis ×
+apoptosis","construction_MITO",26,NA
+"sets","Biogenesis
+discrimination","construction_MITO",12,NA
+"sets","TF regulons","construction_MITO",218,NA
+"sets","Metabolism","mitocarta_proper",6,NA
+"sets","MitoCarta","mitocarta_proper",127,NA
+"sets","Apoptosis","non_mito",32,NA
+"sets","Biogenesis
+discrimination","non_mito",4,NA
+"sets","Mammary development","non_mito",203,NA
+"sets","Metabolism","non_mito",97,NA
+"sets","MYC signatures","non_mito",17,NA
+"sets","Proliferation","non_mito",14,NA
+"sets","TF regulons","non_mito",226,NA
+"totals","Apoptosis",NA,NA,36
+"totals","Biogenesis ×
+apoptosis",NA,NA,26
+"totals","Biogenesis
+discrimination",NA,NA,16
+"totals","Mammary development",NA,NA,203
+"totals","Metabolism",NA,NA,103
+"totals","MitoCarta",NA,NA,127
+"totals","MYC signatures",NA,NA,17
+"totals","Proliferation",NA,NA,14
+"totals","TF regulons",NA,NA,444

@@ -1,0 +1,5 @@
+"order","route","arm","control","value","ci_low","ci_high","err_minus","err_plus","excludes_zero"
+1,"no transgene","BclxL","EV",-0.0207,-0.0502,0.0609,0.0295,0.0815,"no"
+2,"checkpoint disrupted","KOPgc1a","KOEV",0.0711,-0.0644,0.1054,0.1355,0.0343,"no"
+3,"pathway intact","NTPgc1a","NTEV",0.053,0.0304,0.1155,0.0226,0.0625,"yes"
+4,"effector blocked","Pgc1a_BclxL","BclxL",0.5699,0.4746,0.6218,0.0953,0.0519,"yes"

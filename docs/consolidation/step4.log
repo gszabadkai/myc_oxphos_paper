@@ -1,0 +1,19 @@
+Step 4 — gate, 2026-11-16
+Panels:                 33; pass 28, pass with deviation 4 (3i left, 4f, 4g, ED6c), fail 1 (ED1c)
+Objects compared:       225; identical 128, within tolerance 62, differ 16 (none reaching a drawn value
+                        except ED1c), missing 19 (X41's tables, not run; the nine guard-blocked outputs,
+                        compared from the item-1 sandboxes)
+Quoted values:          65 of 65 match to the printed precision
+Seeded resampling:      1f, 1i, 3i left, 4g, ED6b, ED5d reproduce exactly
+E49:                    a. binding codes of BID, BIK, BMF (NA -> TRUE/FALSE), nothing else of substance;
+                        b. both states give identical source data and pixel-identical panels;
+                        c. the published 4f shows no binding codes. Decision: tagged state; guard removed in step 5.
+ED1c:                   fgsea multilevel, no seed; regenerated vs archived median 1.66 SD (max 19.3) over five
+                        seeded reruns, 435 of 1,732 NES beyond 3 SD; runs shift as a whole; three near-tied row
+                        pairs reorder. Step 5 seeds; Methods states the spread; nPermSimple decision pending.
+Deviations:             4f/4g/ED6c accepted (guard removal);
+                        3i left returned to the manuscript: the Bcl-xL error bar is misdrawn in Prism
+                        (interval ends entered as distances); fix in Prism and re-export the panel.
+Environment:            DESeq2 1.48.2 archived vs 1.52.0 regenerated and a newer MSigDB release account for
+                        the remaining object differences; none drawn.
+Commits:                gate commit (see git log), a6379b1 (3i right re-check), 503c6b4 (counts)

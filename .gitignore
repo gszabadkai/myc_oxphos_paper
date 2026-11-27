@@ -1,0 +1,12 @@
+.claude/settings.local.json
+.DS_Store
+output/
+data/external/
+renv/library/
+renv/local/
+renv/staging/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user
+container_run/

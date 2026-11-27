@@ -1,0 +1,5 @@
+set,full,TCGA,I-SPY2,BrighTNess,Hatzis,int3
+OXPHOS subunits,89,88,69 -> 88,70 -> 89,57 -> 74,57 -> 74
+OXPHOS assembly factors,68,68,57 -> 68,65 -> 68,34 -> 35,33 -> 33
+Felsher M-a,61,61,57 -> 61,58 -> 61,44 -> 47,44 -> 47
+PROLIF_DISJOINT,318,316,305 -> 317,311 -> 316,293 -> 302,not scored

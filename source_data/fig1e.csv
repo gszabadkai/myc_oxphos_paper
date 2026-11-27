@@ -1,0 +1,27 @@
+"pathway","label","group","n_genes","p_m6","p_m6_padj","p_m12","p_m12_padj","label_n"
+"Translation","Mitochondrial translation","Biogenesis and
+biosynthesis",155,0.117077811687211,0.0417863974722994,0.0482800836707007,0.290107966815296,"Mitochondrial translation (155)"
+"Transcription","Mitochondrial transcription","Biogenesis and
+biosynthesis",9,0.192494107023919,0.0301280010366251,0.103220055498339,0.158059460790094,"Mitochondrial transcription (9)"
+"Chaperones","Chaperones","Biogenesis and
+biosynthesis",17,0.264882733833308,0.0386939058710761,0.189426984318828,0.0147359091424034,"Chaperones (17)"
+"Serine metabolism","Serine metabolism","Biogenesis and
+biosynthesis",4,0.211557756384719,0.015840189944176,0.167148701014949,0.0317442081335084,"Serine metabolism (4)"
+"Folate and 1-C metabolism","Folate and 1C metabolism","Biogenesis and
+biosynthesis",21,0.0898976606697294,0.0304042900742999,0.056379229398384,0.171061284801622,"Folate and 1C metabolism (21)"
+"OXPHOS subunits","OXPHOS subunits","OXPHOS",87,0.112343903211445,0.273924296549829,0.0685310636218175,0.175104048753167,"OXPHOS subunits (87)"
+"Mitochondrial dynamics and surveillance","Dynamics and surveillance","Dynamics,
+surveillance and
+signalling",100,-0.156402538567264,0.0275610015127313,-0.142626307003265,0.049106750440704,"Dynamics and surveillance (100)"
+"Fission","Fission","Dynamics,
+surveillance and
+signalling",15,-0.201683927699544,0.015840189944176,-0.112941623532545,0.0798780622395509,"Fission (15)"
+"Apoptosis","Apoptosis","Dynamics,
+surveillance and
+signalling",32,-0.247186120680993,0.0426425390707016,-0.235514198998364,0.0558383332605372,"Apoptosis (32)"
+"Calcium homeostasis","Calcium homeostasis","Dynamics,
+surveillance and
+signalling",22,-0.0752098221589664,0.0264598242624289,-0.0492604758937647,0.0203589542232008,"Calcium homeostasis (22)"
+"SLC25A family","SLC25A carriers","Dynamics,
+surveillance and
+signalling",47,-0.113258514079365,0.0310647811575129,-0.101881849221766,0.049106750440704,"SLC25A carriers (47)"

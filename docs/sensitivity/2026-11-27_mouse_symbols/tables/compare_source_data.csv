@@ -1,0 +1,26 @@
+"file","control_vs_reference_final","rows_shipped","rows_extended","only_shipped","only_extended","identical_files","cells_changed","max_abs_change","max_rel_change","where_max","rows_moved"
+"fig1b_ii","byte-identical",24,24,0,0,TRUE,0,0,0,"",0
+"fig1d","byte-identical",388,388,0,0,FALSE,52,0.139852108400766,0.731933442798158,"pathway_lfc | NA | NA | NA | NA | NA | myc_12W | myc_12W | 90 / lfc",0
+"fig1e","byte-identical",11,11,0,0,FALSE,44,0.019522013398583,0.77758310068587,"Folate and 1-C metabolism | Biogenesis and
+biosynthesis / p_m12_padj",0
+"fig1f","byte-identical",294,294,0,0,FALSE,324,1,166.628749158035,"rows | Proliferation | PROLIF_* pooled | NA | dev | NA | NA / n",0
+"fig1g","byte-identical",64,64,0,0,TRUE,0,0,0,"",0
+"fig1h","byte-identical",16,16,0,0,TRUE,0,0,0,"",0
+"fig1i","byte-identical",26,26,0,0,FALSE,56,0.166730296473557,10.839297793506,"mice | MYCF53_6d | neg / y_adjusted",0
+"edfig1a","byte-identical",20,20,0,0,TRUE,0,0,0,"",0
+"edfig1b","byte-identical",2648,2648,0,0,FALSE,127,0,0,"",0
+"edfig1c","byte-identical",1732,1732,0,0,FALSE,6312,35,2215.73177104271,"myc_6W | 03_mammary_development | MG_ALV_SAEKI_GSVA / size",0
+"edfig2b","byte-identical",22,22,0,0,TRUE,0,0,0,"",0
+"edfig2c","byte-identical",913,916,0,3,FALSE,1667,65,1.29163738854832,"loadings | NA | APOP_MITO_RELEASE_REACTOME | NA / rank",694
+"edfig2d","byte-identical",143,143,0,0,FALSE,1022,0.330092331081178,746.297390663468,"Cristae formation / p_m12_padj",0
+"edfig2e","byte-identical",143,143,0,0,FALSE,1022,0.330092331081178,746.297390663468,"Cristae formation / p_m12_padj",0
+"edfig2f","byte-identical",143,143,0,0,FALSE,513,23,11.5,"Immune response / rank",81
+"edfig2g","byte-identical",143,143,0,0,FALSE,668,76,166.628749158035,"Immune response / rank",94
+"edfig3a","byte-identical",7,7,0,0,TRUE,0,0,0,"",0
+"edfig3b","byte-identical",9,9,0,0,FALSE,36,0.069312628539091,4.50865209021667,"Bcl2l11:Bcl2l1 / int_p_adj",0
+"edfig3c","byte-identical",20,20,0,0,TRUE,0,0,0,"",0
+"fig3g_right","byte-identical",7,7,0,0,TRUE,0,0,0,"",0
+"fig3h_right","byte-identical",7,7,0,0,TRUE,0,0,0,"",0
+"fig3i_left","byte-identical",4,4,0,0,FALSE,18,5e-04,0.0145772594752187,"KOPgc1a / ci_high",0
+"fig3i_right","byte-identical",7,7,0,0,TRUE,0,0,0,"",0
+"edfig5d","byte-identical",105,105,0,0,TRUE,0,0,0,"",0

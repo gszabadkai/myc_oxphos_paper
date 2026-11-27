@@ -1,0 +1,81 @@
+file,row,id,column,shipped,harmonised
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",ratio,1.0549234423288,1.08335623499715
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",ratio,0.85081958115073,0.852390729571977
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",ratio,1.7198227071645,1.71925890055296
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",ratio,1.30940089119468,1.32911765779416
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",ratio,0.950535004108338,0.959649992978343
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",ratio,2.28088556513582,2.2800998602484
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",ratio,1.05502480117748,1.0470959181107
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",ratio,0.814374317383877,0.807370992981397
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",ratio,1.68915679756638,1.69618869069231
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",ratio,0.979836877108584,0.984760653998439
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",ratio,0.841020955117365,0.845262665018566
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",ratio,1.44413830573539,1.44030408811502
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",lo,0.951408596884659,0.925622501964828
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",lo,0.754826674555941,0.756332065330163
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",lo,1.35891923539212,1.35742609270884
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",lo,1.02153027328992,1.03957438678295
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",lo,0.713485184055893,0.721345260997926
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",lo,1.65801851783209,1.65164351615057
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",lo,0.878973666103337,0.872385416266728
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",lo,0.655043101810872,0.649604605025548
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",lo,1.3543042266803,1.36025523845323
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",lo,0.847528840475603,0.851920134913167
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",lo,0.712774316777752,0.716358566393536
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",lo,1.20340941432238,1.20009299460447
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",hi,1.16970087596313,1.2679691012436
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",hi,0.959020108948011,0.960649414676181
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",hi,2.17657537478683,2.17754114423421
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",hi,1.6783944036623,1.69930480273469
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",hi,1.26634275556934,1.27668144343154
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",hi,3.13774478710124,3.14768612104722
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",hi,1.26633751843109,1.25679526649592
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",hi,1.01246090063542,1.00345335495602
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",hi,2.10680187697463,2.1150854583027
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",hi,1.13279956963251,1.13831509072417
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",hi,0.99234249929781,0.997362223880758
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",hi,1.733022378977,1.72859593012169
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",x_mm,26.1965570382595,26.5519110054704
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",x_mm,23.3235529330427,23.3482036536543
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",x_mm,32.7269604482965,32.7225794987948
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",x_mm,29.0839663048051,29.2836599240587
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",x_mm,24.8043238452493,24.9318398125687
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",x_mm,36.4994402282473,36.4948368004592
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",x_mm,26.1978407586138,26.097046224866
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",x_mm,22.7385928831781,22.6231931370924
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",x_mm,32.4865663860826,32.5420737304302
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",x_mm,25.2099895731994,25.2769635737604
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",x_mm,23.1687813683688,23.2360003328664
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",x_mm,30.3926192583431,30.3570973977938
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",lo_mm,24.8165980111981,24.4494662207979
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",lo_mm,21.7240389067862,21.750659631047
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",lo_mm,29.5799399575191,29.5652507984499
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",lo_mm,25.7667699291063,26.0007221438301
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",lo_mm,20.9714406880424,21.1178305896615
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",lo_mm,32.2379617374921,32.1864889422742
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",lo_mm,23.758529772653,23.6580039883704
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",lo_mm,19.8295706591204,19.7181748898547
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",lo_mm,29.5344863936444,29.5930695417582
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",lo_mm,23.2717746111203,23.3408249723548
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",lo_mm,20.9581217202194,21.0251421342281
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",lo_mm,27.9561209308295,27.9192481609549
+fig4i.csv,1,"marks | pcr | Pooled | OXPHOS, m0",hi_mm,27.5765160653208,28.6543557901428
+fig4i.csv,2,"marks | pcr | Pooled | OXPHOS, m1",hi_mm,24.9230669592993,24.9457476762617
+fig4i.csv,3,"marks | pcr | Pooled | Proliferation, m1",hi_mm,35.8739809390738,35.8799081991398
+fig4i.csv,4,"marks | pcr | GSE25066 | OXPHOS, m0",hi_mm,32.4011626805038,32.5665977042872
+fig4i.csv,5,"marks | pcr | GSE25066 | OXPHOS, m1",hi_mm,28.6372070024562,28.7458490354758
+fig4i.csv,6,"marks | pcr | GSE25066 | Proliferation, m1",hi_mm,40.7609187190025,40.8031846586442
+fig4i.csv,7,"marks | pcr | GSE164458 | OXPHOS, m0",hi_mm,28.6371517445746,28.5360884613616
+fig4i.csv,8,"marks | pcr | GSE164458 | OXPHOS, m1",hi_mm,25.6476151072358,25.52821138433
+fig4i.csv,9,"marks | pcr | GSE164458 | Proliferation, m1",hi_mm,35.4386463785207,35.4910779191023
+fig4i.csv,10,"marks | pcr | GSE194040 | OXPHOS, m0",hi_mm,27.1482045352785,27.2131021751659
+fig4i.csv,11,"marks | pcr | GSE194040 | OXPHOS, m1",hi_mm,25.3794410165182,25.4468585315047
+fig4i.csv,12,"marks | pcr | GSE194040 | Proliferation, m1",hi_mm,32.8291175858568,32.7949466346327
+fig4i.csv,13,contrast | pcr | NA | NA,label,"2.40 (1.44, 4.00)","2.38 (1.42, 3.98)"
+fig4i.csv,14,contrast | pcr | NA | NA,label,"1.72 (1.28, 2.31)","1.70 (1.27, 2.29)"
+fig4i.csv,15,contrast | pcr | NA | NA,label,"2.07 (1.42, 3.04)","2.10 (1.44, 3.07)"
+fig4i.csv,16,contrast | pcr | NA | NA,label,"1.93 (1.56, 2.39)","1.93 (1.56, 2.38)"
+edfig6a.csv,43,ed_a_e39 | GSE25066,rho,0.779717313122679,0.778558010051931
+edfig6a.csv,44,ed_a_e39 | GSE194040,rho,0.785147357678119,0.780257020897345
+edfig6a.csv,45,ed_a_e39 | GSE164458,rho,0.823553425573992,0.821770780818228
+edfig6a.csv,44,ed_a_e39 | GSE194040,label,0.79,0.78

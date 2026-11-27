@@ -1,0 +1,13 @@
+"layer","panel","row_key","key","term","rung","ratio","lo","hi","y","x_mm","lo_mm","hi_mm","paint","key_text","label","base_mm"
+"marks","metabric","METABRIC / ER-neg (IHC)","OXPHOS, m1","OX","m1",1.0669452845506,0.908992313808885,1.25234528711769,7.504,34.0385744844139,28.999522110591,39.0776268582367,"dark slate","OXPHOS, adjusted for proliferation",NA,NA
+"marks","metabric","METABRIC / ER-neg (IHC)","Proliferation, m1","PROLIF","m1",0.96311483597209,0.76545237845581,1.21181958979711,5.936,30.8185318467158,23.5940227349,38.0430409585316,"mid slate","Proliferation, adjusted for OXPHOS",NA,NA
+"marks","metabric","METABRIC / pooled","OXPHOS, m1","OX","m1",0.95258858552804,0.871982925339208,1.04064539213921,15.344,30.47289784708,27.6921981688554,33.2535975253046,"dark slate","OXPHOS, adjusted for proliferation",NA,NA
+"marks","metabric","METABRIC / pooled","Proliferation, m1","PROLIF","m1",1.13364621908556,1.00907198008779,1.27359967911821,13.776,35.9457567567771,32.2845868741821,39.6069266393721,"mid slate","Proliferation, adjusted for OXPHOS",NA,NA
+"marks","metabric","METABRIC / ER-pos (ER.Expr)","OXPHOS, m1","OX","m1",0.929182942352049,0.833267524189301,1.03613895333075,20.944,29.6904727965797,26.2638407666299,33.1171048265295,"dark slate","OXPHOS, adjusted for proliferation",NA,NA
+"marks","metabric","METABRIC / ER-pos (ER.Expr)","Proliferation, m1","PROLIF","m1",1.18133107170126,1.02957263122667,1.35545862296683,19.376,37.2416278618299,32.9171551882144,41.5661005354454,"mid slate","Proliferation, adjusted for OXPHOS",NA,NA
+"marks","metabric","METABRIC / ER-pos (IHC)","OXPHOS, m1","OX","m1",0.896161497504392,0.80340513990109,0.999626949994602,26.544,28.5524124526775,25.1160109184432,31.9888139869118,"dark slate","OXPHOS, adjusted for proliferation",NA,NA
+"marks","metabric","METABRIC / ER-pos (IHC)","Proliferation, m1","PROLIF","m1",1.22922130572528,1.07448557249207,1.40624039738803,24.976,38.4914672204458,34.2600635706939,42.7228708701978,"mid slate","Proliferation, adjusted for OXPHOS",NA,NA
+"contrast","metabric",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"1.19 (1.01, 1.41)",13.9267638888889
+"contrast","metabric",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"1.37 (1.13, 1.67)",25.1267638888889
+"contrast","metabric",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"1.27 (1.04, 1.56)",19.5267638888889
+"contrast","metabric",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"0.90 (0.65, 1.25)",6.08676388888889

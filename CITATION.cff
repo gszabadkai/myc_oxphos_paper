@@ -1,0 +1,17 @@
+# Citation metadata for this repository (Citation File Format 1.2.0). The code's author is
+# the author of every commit of the four source repositories and of this one.
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the paper it accompanies and this repository, at the
+  version you used.
+type: software
+title: >-
+  Mitochondrial respiration constrains MYC-driven mammary tumourigenesis: analysis code
+authors:
+  - family-names: Szabadkai
+    given-names: Gyorgy
+repository-code: "https://github.com/gszabadkai/myc_oxphos_paper"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24609229"

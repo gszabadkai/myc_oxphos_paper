@@ -1,0 +1,49 @@
+"layer","cohort","var_row","var_col","rho","band","x","y","label","n"
+"ed_a","TCGA","OX_mitopps","OX_gsva",0.879672383011674,"0.80 or above","OXPHOS level","OXPHOS priority","0.88",NA
+"ed_a","TCGA","MYC_clean","OX_gsva",0.478688627349529,"below 0.60","OXPHOS level","MYC_UP.V1_UP (1.5%)","0.48",NA
+"ed_a","TCGA","MYC_M_a","OX_gsva",0.385546389652329,"below 0.60","OXPHOS level","Felsher, reference (14.8%)","0.39",NA
+"ed_a","TCGA","MYC_entangled","OX_gsva",0.56379482192315,"below 0.60","OXPHOS level","Hallmark MYC targets (23.5%)","0.56",NA
+"ed_a","TCGA","MYC_regulon","OX_gsva",0.247349302362815,"below 0.60","OXPHOS level","CollecTRI MYC regulon","0.25",NA
+"ed_a","TCGA","PROLIF","OX_gsva",0.239711503385173,"below 0.60","OXPHOS level","Proliferation","0.24",NA
+"ed_a","TCGA","MYC_clean","OX_mitopps",0.389949685416714,"below 0.60","OXPHOS priority","MYC_UP.V1_UP (1.5%)","0.39",NA
+"ed_a","TCGA","MYC_M_a","OX_mitopps",0.296797269512856,"below 0.60","OXPHOS priority","Felsher, reference (14.8%)","0.30",NA
+"ed_a","TCGA","MYC_entangled","OX_mitopps",0.494086291083232,"below 0.60","OXPHOS priority","Hallmark MYC targets (23.5%)","0.49",NA
+"ed_a","TCGA","MYC_regulon","OX_mitopps",0.286623497644897,"below 0.60","OXPHOS priority","CollecTRI MYC regulon","0.29",NA
+"ed_a","TCGA","PROLIF","OX_mitopps",0.232684382266717,"below 0.60","OXPHOS priority","Proliferation","0.23",NA
+"ed_a","TCGA","MYC_M_a","MYC_clean",0.839538478234076,"0.80 or above","MYC_UP.V1_UP (1.5%)","Felsher, reference (14.8%)","0.84",NA
+"ed_a","TCGA","MYC_entangled","MYC_clean",0.737750450133007,"0.60 to 0.80","MYC_UP.V1_UP (1.5%)","Hallmark MYC targets (23.5%)","0.74",NA
+"ed_a","TCGA","MYC_regulon","MYC_clean",0.522288109712111,"below 0.60","MYC_UP.V1_UP (1.5%)","CollecTRI MYC regulon","0.52",NA
+"ed_a","TCGA","PROLIF","MYC_clean",0.52151631084153,"below 0.60","MYC_UP.V1_UP (1.5%)","Proliferation","0.52",NA
+"ed_a","TCGA","MYC_entangled","MYC_M_a",0.880049950857801,"0.80 or above","Felsher, reference (14.8%)","Hallmark MYC targets (23.5%)","0.88",NA
+"ed_a","TCGA","MYC_regulon","MYC_M_a",0.630482126600184,"0.60 to 0.80","Felsher, reference (14.8%)","CollecTRI MYC regulon","0.63",NA
+"ed_a","TCGA","PROLIF","MYC_M_a",0.696305243370772,"0.60 to 0.80","Felsher, reference (14.8%)","Proliferation","0.70",NA
+"ed_a","TCGA","MYC_regulon","MYC_entangled",0.597217115448396,"below 0.60","Hallmark MYC targets (23.5%)","CollecTRI MYC regulon","0.60",NA
+"ed_a","TCGA","PROLIF","MYC_entangled",0.821440041903968,"0.80 or above","Hallmark MYC targets (23.5%)","Proliferation","0.82",NA
+"ed_a","TCGA","PROLIF","MYC_regulon",0.521773136076102,"below 0.60","CollecTRI MYC regulon","Proliferation","0.52",NA
+"ed_a","SCAN-B","OX_mitopps","OX_gsva",0.824948540429265,"0.80 or above","OXPHOS level","OXPHOS priority","0.82",NA
+"ed_a","SCAN-B","MYC_clean","OX_gsva",0.43055672254573,"below 0.60","OXPHOS level","MYC_UP.V1_UP (1.5%)","0.43",NA
+"ed_a","SCAN-B","MYC_M_a","OX_gsva",0.428396276978909,"below 0.60","OXPHOS level","Felsher, reference (14.8%)","0.43",NA
+"ed_a","SCAN-B","MYC_entangled","OX_gsva",0.578095750278291,"below 0.60","OXPHOS level","Hallmark MYC targets (23.5%)","0.58",NA
+"ed_a","SCAN-B","MYC_regulon","OX_gsva",0.116554832183204,"below 0.60","OXPHOS level","CollecTRI MYC regulon","0.12",NA
+"ed_a","SCAN-B","PROLIF","OX_gsva",0.397642157979674,"below 0.60","OXPHOS level","Proliferation","0.40",NA
+"ed_a","SCAN-B","MYC_clean","OX_mitopps",0.339423830983717,"below 0.60","OXPHOS priority","MYC_UP.V1_UP (1.5%)","0.34",NA
+"ed_a","SCAN-B","MYC_M_a","OX_mitopps",0.307027854271086,"below 0.60","OXPHOS priority","Felsher, reference (14.8%)","0.31",NA
+"ed_a","SCAN-B","MYC_entangled","OX_mitopps",0.485260700233507,"below 0.60","OXPHOS priority","Hallmark MYC targets (23.5%)","0.49",NA
+"ed_a","SCAN-B","MYC_regulon","OX_mitopps",0.17413221314995,"below 0.60","OXPHOS priority","CollecTRI MYC regulon","0.17",NA
+"ed_a","SCAN-B","PROLIF","OX_mitopps",0.419010877595873,"below 0.60","OXPHOS priority","Proliferation","0.42",NA
+"ed_a","SCAN-B","MYC_M_a","MYC_clean",0.791425707534322,"0.60 to 0.80","MYC_UP.V1_UP (1.5%)","Felsher, reference (14.8%)","0.79",NA
+"ed_a","SCAN-B","MYC_entangled","MYC_clean",0.572429063761562,"below 0.60","MYC_UP.V1_UP (1.5%)","Hallmark MYC targets (23.5%)","0.57",NA
+"ed_a","SCAN-B","MYC_regulon","MYC_clean",0.426528710151802,"below 0.60","MYC_UP.V1_UP (1.5%)","CollecTRI MYC regulon","0.43",NA
+"ed_a","SCAN-B","PROLIF","MYC_clean",0.413438284984372,"below 0.60","MYC_UP.V1_UP (1.5%)","Proliferation","0.41",NA
+"ed_a","SCAN-B","MYC_entangled","MYC_M_a",0.824551138500773,"0.80 or above","Felsher, reference (14.8%)","Hallmark MYC targets (23.5%)","0.82",NA
+"ed_a","SCAN-B","MYC_regulon","MYC_M_a",0.542801291539223,"below 0.60","Felsher, reference (14.8%)","CollecTRI MYC regulon","0.54",NA
+"ed_a","SCAN-B","PROLIF","MYC_M_a",0.614848928913584,"0.60 to 0.80","Felsher, reference (14.8%)","Proliferation","0.61",NA
+"ed_a","SCAN-B","MYC_regulon","MYC_entangled",0.480110000819795,"below 0.60","Hallmark MYC targets (23.5%)","CollecTRI MYC regulon","0.48",NA
+"ed_a","SCAN-B","PROLIF","MYC_entangled",0.837549459458783,"0.80 or above","Hallmark MYC targets (23.5%)","Proliferation","0.84",NA
+"ed_a","SCAN-B","PROLIF","MYC_regulon",0.421176374701976,"below 0.60","CollecTRI MYC regulon","Proliferation","0.42",NA
+"ed_a_e39","GSE25066",NA,NA,0.778558010051931,"0.60 to 0.80","Reference MYC score
+vs proliferation","GSE25066","0.78",508
+"ed_a_e39","GSE194040",NA,NA,0.780257020897345,"0.60 to 0.80","Reference MYC score
+vs proliferation","GSE194040","0.78",988
+"ed_a_e39","GSE164458",NA,NA,0.821770780818228,"0.80 or above","Reference MYC score
+vs proliferation","GSE164458","0.82",482

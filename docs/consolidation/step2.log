@@ -1,0 +1,16 @@
+Step 2 — inventory, run 2026-11-13, closed 2026-11-14
+Manuscript read:        snapshot 2026-11-13_nat_metab_tab.md, Doc revision 2026-11-13T10:59:51Z
+Panels:                 33 code; 33 resolved, 0 ambiguous, 0 not found
+Drawn:                  28 in R, 5 in Prism (1b ii, 3g right, 3h right Cdkn2a, 3i left, 3i right)
+Analysis scripts:       48 (22 mouse, 13 exploratory, 13 validation)
+Self-check failures:    undeclared entry points (ortholog table, msigdbr Hallmark,
+                        org.Mm.eg.db, CollecTRI); absolute paths into the validation
+                        working copy (E34, E39, E40, E41, E43); 1b ii has no values table
+Decisions:              panels.md v4 (? rows settled, entry points added); plan v4.8
+Hashes:                 entry_points_sha256.txt 264 files; checkpoints_sha256.txt 18, none missing;
+                        readme_hash_check.txt: pinned 42, not pinned 191; every raw download on a
+                        chain is pinned in the repos and matches (the one raw/ line,
+                        mc3_brca_subset.rds, is a local derivative outside the chains).
+                        FULL.DAT.csv first hashed here.
+Methods:                hand-off recorded in METHODS_HANDOFF.md; writing follows the consolidation
+Commits:                inventory (2026-11-13); manifest v4 and plan v4.8 (2026-11-14); this one

@@ -1,0 +1,85 @@
+# The analysis from scratch on a machine that is not the author's: builds the image of
+# ./Dockerfile (renv::restore() from the lockfile, on rocker/r-ver:4.6.1), then runs
+# run_all.R in it from an empty source_data/ on the checkpoint route. data/fetch_external.R
+# fetches the open downloads inside the container; METABRIC is controlled access and
+# absent, so R/x41_metabric_ladder.R is skipped by design and Fig. 4i is drawn from
+# data/checkpoints/. The plotted data the run writes are then compared with the committed
+# source_data/ (git diff --stat: a determinism check across machines, reported, never a
+# failure), and run_all.log and source_data/ are uploaded as artifacts.
+#
+# Resources: the first build compiles the 174 packages of renv.lock from source (an hour
+# or more on a 2-core runner); later builds reuse the cached environment layer until
+# renv.lock, DESCRIPTION, .Rprofile or renv/ change. A runner of a private repository has
+# 2 cores and 7 to 8 GB of memory; if the run stops with exit code 137 it ran out of
+# memory, and a larger runner is needed.
+name: reproduce
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reproduce-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      # The image, its build cache, the downloads (about 0.6 GB) and the outputs (about
+      # 0.8 GB) need more disk than a runner leaves free.
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build the image (renv::restore() from scratch)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          load: true
+          tags: myc_oxphos_paper:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Run the checkpoint route from an empty source_data/
+        shell: bash
+        run: |
+          rm -f source_data/*.csv
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE/data/external:/myc_oxphos_paper/data/external" \
+            -v "$GITHUB_WORKSPACE/source_data:/myc_oxphos_paper/source_data" \
+            myc_oxphos_paper:ci 2>&1 | tee run_all.log
+
+      - name: source_data/ against the committed files (a report, not a failure)
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### source_data/ from this run against the committed files"
+            if [ ! -f run_all.log ]; then
+              echo "No run, nothing to compare."
+            elif [ -z "$(git status --porcelain -- source_data/)" ]; then
+              echo "All $(ls source_data/*.csv | wc -l) files byte-identical to the committed ones."
+            else
+              echo '```'
+              git status --short -- source_data/
+              git diff --stat -- source_data/
+              echo '```'
+            fi
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload run_all.log and source_data/
+        if: always() && hashFiles('run_all.log') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reproduce-${{ github.run_number }}
+          path: |
+            run_all.log
+            source_data/
+          if-no-files-found: warn

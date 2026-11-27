@@ -1,0 +1,5 @@
+"dataset","tested","no_table_symbol","pct","with_org","org_multiple","with_own_annotation","own_and_org_differ","with_mitocarta_id","mitocarta_without_org_or_own","assigned","still_none","collide_table","collide_added"
+"MEC_ensembl95",18523,4400,23.8,1620,21,0,0,23,3,1620,2780,12,4
+"tumour_m52_scored_49",15788,3041,19.3,1509,32,3010,95,21,0,3015,26,7,28
+"tumour_m58_tested_21",17973,4470,24.9,1996,38,4419,126,20,0,4430,40,9,46
+"tumour_union",17985,4476,24.9,1998,38,4425,127,21,0,4436,40,9,46

@@ -1,0 +1,268 @@
+"panel","what","shipped","extended","printed_shipped","printed_extended","abs_change"
+"1d","bracket P, Mass markers",0.00295765348942637,0.00295765348942637,"italic(P)=='0.0030'","italic(P)=='0.0030'",0
+"1d","bracket P, Nuclear MitoCarta",0.00738807582240284,0.00739383840123129,"italic(P)=='0.0074'","italic(P)=='0.0074'",5.76257882844988e-06
+"1d","bracket P, Nuclear OXPHOS",0.00620955970486158,0.00620955970486158,"italic(P)=='0.0062'","italic(P)=='0.0062'",0
+"1d","bracket P, Mitochondrial biogenesis",0.000492495467940233,0.000492495467940233,"italic(P)=='4.9'%*%10^scriptstyle('-4')","italic(P)=='4.9'%*%10^scriptstyle('-4')",0
+"1d","median pathway LFC, myc_6W",0.428669414480608,0.430012720071871,NA,NA,0.001343305591263
+"1d","median pathway LFC, myc_12W",0.22700319568479,0.229102604611602,NA,NA,0.00209940892681201
+"1d","largest change in a mouse's share (%)",0,0.00059817544322982,NA,NA,0.00059817544322982
+"1d (pathway LFC), 1f/ED2 expression","Protein import, sorting and homeostasis: genes (expression measure)",87,87,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Protein import, sorting and homeostasis: LFC 6W",0.514654870636811,0.514654870636811,NA,NA,1.11022302462516e-16
+"1d (pathway LFC), 1f/ED2 expression","Protein import, sorting and homeostasis: LFC 12W",0.285779643177656,0.285779643177656,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Proteases: genes (expression measure)",29,29,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Proteases: LFC 6W",0.487222329853397,0.487222329853397,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Proteases: LFC 12W",0.2334635111771,0.2334635111771,NA,NA,2.77555756156289e-17
+"1d (pathway LFC), 1f/ED2 expression","Metabolism: genes (expression measure)",424,424,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Metabolism: LFC 6W",0.384988891663733,0.385775347210065,NA,NA,0.000786455546331721
+"1d (pathway LFC), 1f/ED2 expression","Metabolism: LFC 12W",0.213226087824365,0.214875287215883,NA,NA,0.00164919939151845
+"1d (pathway LFC), 1f/ED2 expression","Lipid metabolism: genes (expression measure)",111,111,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Lipid metabolism: LFC 6W",0.336861109184505,0.336861109184505,NA,NA,5.55111512312578e-17
+"1d (pathway LFC), 1f/ED2 expression","Lipid metabolism: LFC 12W",0.187306864489233,0.187306864489233,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Cholesterol, bile acid, steroid synthesis: genes (expression measure)",11,11,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Cholesterol, bile acid, steroid synthesis: LFC 6W",0.184886327550033,0.184886327550033,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Cholesterol, bile acid, steroid synthesis: LFC 12W",0.0520596608059938,0.0520596608059938,NA,NA,6.93889390390723e-18
+"1d (pathway LFC), 1f/ED2 expression","Metals and cofactors: genes (expression measure)",114,114,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Metals and cofactors: LFC 6W",0.367308727172677,0.370233789906402,NA,NA,0.00292506273372506
+"1d (pathway LFC), 1f/ED2 expression","Metals and cofactors: LFC 12W",0.179426568506219,0.185560432909761,NA,NA,0.00613386440354238
+"1d (pathway LFC), 1f/ED2 expression","Coenzyme A metabolism: genes (expression measure)",5,5,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Coenzyme A metabolism: LFC 6W",0.378561710380921,0.445253140709852,NA,NA,0.0666914303289303
+"1d (pathway LFC), 1f/ED2 expression","Coenzyme A metabolism: LFC 12W",0.191072166160513,0.330924274561279,NA,NA,0.139852108400766
+"1d (pathway LFC), 1f/ED2 expression","Fe-S cluster biosynthesis: genes (expression measure)",23,23,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Fe-S cluster biosynthesis: LFC 6W",0.451099530879161,0.45109953087916,NA,NA,5.55111512312578e-17
+"1d (pathway LFC), 1f/ED2 expression","Fe-S cluster biosynthesis: LFC 12W",0.255910899539777,0.255910899539777,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Vitamin metabolism: genes (expression measure)",48,48,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Vitamin metabolism: LFC 6W",0.407547965177515,0.407547965177515,NA,NA,5.55111512312578e-17
+"1d (pathway LFC), 1f/ED2 expression","Vitamin metabolism: LFC 12W",0.248232243295846,0.248232243295846,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Detoxification: genes (expression measure)",47,47,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Detoxification: LFC 6W",0.176279066298953,0.176279066298953,NA,NA,2.77555756156289e-17
+"1d (pathway LFC), 1f/ED2 expression","Detoxification: LFC 12W",0.121150519196077,0.121150519196077,NA,NA,1.38777878078145e-17
+"1d (pathway LFC), 1f/ED2 expression","Immune response: genes (expression measure)",5,5,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Immune response: LFC 6W",0.244687609612365,0.244687609612365,NA,NA,2.77555756156289e-17
+"1d (pathway LFC), 1f/ED2 expression","Immune response: LFC 12W",0.0330624872611804,0.0330624872611804,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Apoptosis: genes (expression measure)",32,32,NA,NA,0
+"1d (pathway LFC), 1f/ED2 expression","Apoptosis: LFC 6W",0.116617922749289,0.116617922749289,NA,NA,1.38777878078145e-17
+"1d (pathway LFC), 1f/ED2 expression","Apoptosis: LFC 12W",0.0249972902797839,0.0249972902797839,NA,NA,3.46944695195361e-18
+"1e","Translation genes in label",155,155,"Mitochondrial translation (155)","Mitochondrial translation (155)",0
+"1e","Translation priority change 6W",0.117077811687211,0.115219551602823,NA,NA,0.001858260084388
+"1e","Translation BH P 6W",0.0417863974722994,0.0421008161143532,NA,NA,0.000314418642053803
+"1e","Translation priority change 12W",0.0482800836707007,0.0477347597983342,NA,NA,0.000545323872366499
+"1e","Translation BH P 12W",0.290107966815296,0.297013042484957,NA,NA,0.00690507566966103
+"1e","Transcription genes in label",9,9,"Mitochondrial transcription (9)","Mitochondrial transcription (9)",0
+"1e","Transcription priority change 6W",0.192494107023919,0.193751732791603,NA,NA,0.00125762576768398
+"1e","Transcription BH P 6W",0.0301280010366251,0.0287890465267615,NA,NA,0.0013389545098636
+"1e","Transcription priority change 12W",0.103220055498339,0.105878686960658,NA,NA,0.002658631462319
+"1e","Transcription BH P 12W",0.158059460790094,0.143498619242024,NA,NA,0.01456084154807
+"1e","Chaperones genes in label",17,17,"Chaperones (17)","Chaperones (17)",0
+"1e","Chaperones priority change 6W",0.264882733833308,0.265579313476392,NA,NA,0.000696579643084005
+"1e","Chaperones BH P 6W",0.0386939058710761,0.0386917154345664,NA,NA,2.19043650970252e-06
+"1e","Chaperones priority change 12W",0.189426984318828,0.191317610674562,NA,NA,0.00189062635573398
+"1e","Chaperones BH P 12W",0.0147359091424034,0.0261943030647787,NA,NA,0.0114583939223753
+"1e","Serine metabolism genes in label",4,4,"Serine metabolism (4)","Serine metabolism (4)",0
+"1e","Serine metabolism priority change 6W",0.211557756384719,0.212832682403551,NA,NA,0.001274926018832
+"1e","Serine metabolism BH P 6W",0.015840189944176,0.0179375890924285,NA,NA,0.0020973991482525
+"1e","Serine metabolism priority change 12W",0.167148701014949,0.169802328270694,NA,NA,0.002653627255745
+"1e","Serine metabolism BH P 12W",0.0317442081335084,0.0349066686500284,NA,NA,0.00316246051652
+"1e","Folate and 1-C metabolism genes in label",21,21,"Folate and 1C metabolism (21)","Folate and 1C metabolism (21)",0
+"1e","Folate and 1-C metabolism priority change 6W",0.0898976606697294,0.0912065905061537,NA,NA,0.00130892983642431
+"1e","Folate and 1-C metabolism BH P 6W",0.0304042900742999,0.0287890465267615,NA,NA,0.0016152435475384
+"1e","Folate and 1-C metabolism priority change 12W",0.056379229398384,0.0590089254576517,NA,NA,0.0026296960592677
+"1e","Folate and 1-C metabolism BH P 12W",0.171061284801622,0.151539271403039,NA,NA,0.019522013398583
+"1e","OXPHOS subunits genes in label",87,87,"OXPHOS subunits (87)","OXPHOS subunits (87)",0
+"1e","OXPHOS subunits priority change 6W",0.112343903211445,0.113223141171972,NA,NA,0.00087923796052701
+"1e","OXPHOS subunits BH P 6W",0.273924296549829,0.281928005921577,NA,NA,0.00800370937174799
+"1e","OXPHOS subunits priority change 12W",0.0685310636218175,0.0705430350861711,NA,NA,0.0020119714643536
+"1e","OXPHOS subunits BH P 12W",0.175104048753167,0.167989936277989,NA,NA,0.00711411247517801
+"1e","Mitochondrial dynamics and surveillance genes in label",100,100,"Dynamics and surveillance (100)","Dynamics and surveillance (100)",0
+"1e","Mitochondrial dynamics and surveillance priority change 6W",-0.156402538567264,-0.158733014976476,NA,NA,0.002330476409212
+"1e","Mitochondrial dynamics and surveillance BH P 6W",0.0275610015127313,0.0257674871178252,NA,NA,0.0017935143949061
+"1e","Mitochondrial dynamics and surveillance priority change 12W",-0.142626307003265,-0.140525280123737,NA,NA,0.00210102687952801
+"1e","Mitochondrial dynamics and surveillance BH P 12W",0.049106750440704,0.0539774994303216,NA,NA,0.0048707489896176
+"1e","Fission genes in label",15,15,"Fission (15)","Fission (15)",0
+"1e","Fission priority change 6W",-0.201683927699544,-0.200444252652744,NA,NA,0.0012396750468
+"1e","Fission BH P 6W",0.015840189944176,0.0179375890924285,NA,NA,0.0020973991482525
+"1e","Fission priority change 12W",-0.112941623532545,-0.11038260341576,NA,NA,0.00255902011678499
+"1e","Fission BH P 12W",0.0798780622395509,0.0859571537032346,NA,NA,0.0060790914636837
+"1e","Apoptosis genes in label",32,32,"Apoptosis (32)","Apoptosis (32)",0
+"1e","Apoptosis priority change 6W",-0.247186120680993,-0.253324763574782,NA,NA,0.00613864289378901
+"1e","Apoptosis BH P 6W",0.0426425390707016,0.0421008161143532,NA,NA,0.000541722956348398
+"1e","Apoptosis priority change 12W",-0.235514198998364,-0.232334750503027,NA,NA,0.00317944849533702
+"1e","Apoptosis BH P 12W",0.0558383332605372,0.055784440212508,NA,NA,5.3893048029198e-05
+"1e","Calcium homeostasis genes in label",22,22,"Calcium homeostasis (22)","Calcium homeostasis (22)",0
+"1e","Calcium homeostasis priority change 6W",-0.0752098221589664,-0.073825152640645,NA,NA,0.0013846695183214
+"1e","Calcium homeostasis BH P 6W",0.0264598242624289,0.0257674871178252,NA,NA,0.000692337144603702
+"1e","Calcium homeostasis priority change 12W",-0.0492604758937647,-0.0467931245673051,NA,NA,0.0024673513264596
+"1e","Calcium homeostasis BH P 12W",0.0203589542232008,0.0322902222204719,NA,NA,0.0119312679972711
+"1e","SLC25A family genes in label",47,47,"SLC25A carriers (47)","SLC25A carriers (47)",0
+"1e","SLC25A family priority change 6W",-0.113258514079365,-0.111897662559686,NA,NA,0.001360851519679
+"1e","SLC25A family BH P 6W",0.0310647811575129,0.0302259584289252,NA,NA,0.0008388227285877
+"1e","SLC25A family priority change 12W",-0.101881849221766,-0.0993430300419852,NA,NA,0.0025388191797808
+"1e","SLC25A family BH P 12W",0.049106750440704,0.0539774994303216,NA,NA,0.0048707489896176
+"1f","TEB vs ductal genes in label",148,148,"TEB vs ductal (148)","TEB vs ductal (148)",0
+"1f","TEB vs ductal expression change neg",-0.421997263771516,-0.421997263771516,NA,NA,0
+"1f","TEB vs ductal percentile among random sets neg",0,0,NA,NA,0
+"1f","TEB vs ductal expression change pos",-0.22046711167353,-0.22046711167353,NA,NA,0
+"1f","TEB vs ductal percentile among random sets pos",0,0,NA,NA,0
+"1f","Proliferation genes in label",731,732,"Proliferation (731)","Proliferation (732)",1
+"1f","Proliferation expression change neg",-0.0472016465241323,-0.0479270044343757,NA,NA,0.000725357910243397
+"1f","Proliferation percentile among random sets neg",1.7,0.95,NA,NA,0.75
+"1f","Proliferation expression change pos",-0.14939838245036,-0.150139796918301,NA,NA,0.000741414467941015
+"1f","Proliferation percentile among random sets pos",0,0,NA,NA,0
+"1f","OXPHOS subunits genes in label",87,87,"OXPHOS subunits (87)","OXPHOS subunits (87)",0
+"1f","OXPHOS subunits expression change neg",-0.254822849375377,-0.254822849375377,NA,NA,0
+"1f","OXPHOS subunits percentile among random sets neg",0,0,NA,NA,0
+"1f","OXPHOS subunits expression change pos",-0.404678543127511,-0.404678543127511,NA,NA,0
+"1f","OXPHOS subunits percentile among random sets pos",0,0,NA,NA,0
+"1f","Mitochondrial ribosome genes in label",83,83,"Mitochondrial ribosome (83)","Mitochondrial ribosome (83)",0
+"1f","Mitochondrial ribosome expression change neg",-0.0243966019564802,-0.0243966019564802,NA,NA,0
+"1f","Mitochondrial ribosome percentile among random sets neg",25.5,25.5,NA,NA,0
+"1f","Mitochondrial ribosome expression change pos",-0.251966551447862,-0.251966551447862,NA,NA,0
+"1f","Mitochondrial ribosome percentile among random sets pos",0,0,NA,NA,0
+"1f","OXPHOS assembly factors genes in label",66,66,"OXPHOS assembly factors (66)","OXPHOS assembly factors (66)",0
+"1f","OXPHOS assembly factors expression change neg",0.000715450544927961,0.000715450544927961,NA,NA,0
+"1f","OXPHOS assembly factors percentile among random sets neg",51.95,51.95,NA,NA,0
+"1f","OXPHOS assembly factors expression change pos",-0.175368251260735,-0.175368251260735,NA,NA,0
+"1f","OXPHOS assembly factors percentile among random sets pos",1.7,1.7,NA,NA,0
+"1f","TCA cycle genes in label",20,20,"TCA cycle (20)","TCA cycle (20)",0
+"1f","TCA cycle expression change neg",0.0406035515480692,0.0406035515480692,NA,NA,0
+"1f","TCA cycle percentile among random sets neg",73.85,73.85,NA,NA,0
+"1f","TCA cycle expression change pos",-0.239775942023028,-0.239775942023028,NA,NA,0
+"1f","TCA cycle percentile among random sets pos",3.2,3.2,NA,NA,0
+"1f","Carnitine shuttle genes in label",5,5,"Carnitine shuttle (5)","Carnitine shuttle (5)",0
+"1f","Carnitine shuttle expression change neg",0.19962623343251,0.19962623343251,NA,NA,0
+"1f","Carnitine shuttle percentile among random sets neg",85.45,85.45,NA,NA,0
+"1f","Carnitine shuttle expression change pos",0.103701960960878,0.103701960960878,NA,NA,0
+"1f","Carnitine shuttle percentile among random sets pos",77.4,77.4,NA,NA,0
+"1f","Fatty acid oxidation genes in label",39,39,"Fatty acid oxidation (39)","Fatty acid oxidation (39)",0
+"1f","Fatty acid oxidation expression change neg",0.226777674191865,0.226777674191865,NA,NA,0
+"1f","Fatty acid oxidation percentile among random sets neg",100,100,NA,NA,0
+"1f","Fatty acid oxidation expression change pos",-0.0195476936819743,-0.0195476936819743,NA,NA,0
+"1f","Fatty acid oxidation percentile among random sets pos",72.25,72.25,NA,NA,0
+"1f","bracket P (OXPHOS minus proliferation, WT, 2,000 paired draws)",0,0,"P<0.0005","P<0.0005",0
+"1f","scatter r (expression vs priority, 143 pathways), neg",0.792123013995256,0.790631196599373,"0.79","0.79",0.00149181739588233
+"1f","scatter r (expression vs priority, 143 pathways), pos",0.858178711145246,0.862311334271581,"0.86","0.86",0.00413262312633522
+"1i","interaction, interaction",0.778793107509111,0.768817313442351,NA,NA,0.00997579406675975
+"1i","interaction, se",0.245219383393753,0.246065657990811,NA,NA,0.000846274597058133
+"1i","interaction, p",0.00523229185564579,0.00585744625302553,NA,NA,0.000625154397379733
+"1i","interaction, df_resid",18,18,NA,NA,0
+"1i","permutation P (one-sided, 5,000)",0.0814,0.084,NA,NA,0.0026
+"1i","drawn fit line neg, x",-1.3965455501166,-1.36258077039094,NA,NA,0.0339647797256599
+"1i","drawn fit line neg, xend",1.44810802368858,1.44776357083607,NA,NA,0.000344452852509836
+"1i","drawn fit line neg, y",-0.383645058970186,-0.370426134149347,NA,NA,0.013218924820839
+"1i","drawn fit line neg, yend",-0.237445671252624,-0.223104069436128,NA,NA,0.014341601816496
+"1i","drawn fit line pos, x",-0.747999022512928,-0.723590777809868,NA,NA,0.02440824470306
+"1i","drawn fit line pos, xend",2.93571698760597,2.94862674011088,NA,NA,0.01290975250491
+"1i","drawn fit line pos, y",-0.584424719077229,-0.567261739578543,NA,NA,0.0171629794986861
+"1i","drawn fit line pos, yend",2.47375045441874,2.44850529334002,NA,NA,0.0252451610787197
+"1i","MYC+ R2 (printed)",0.730620658911065,0.735396292917618,"0.73","0.74",0.0047756340065529
+"1i","largest change in a mouse's x (OXPHOS priority, z)",0,0.061616919003039,NA,NA,0.061616919003039
+"1i","largest change in a mouse's y (adjusted ratio)",0,0.166730296473557,NA,NA,0.166730296473557
+"ED1c","largest |NES change|, myc_6W",0,2.29542202802848,NA,NA,2.29542202802848
+"ED1c","median |NES change|, myc_6W",0,0.027258185207215,NA,NA,0.027258185207215
+"ED1c","sets whose size changes, myc_6W",0,292,NA,NA,292
+"ED1c","sets with BH P < 0.05 (within category), myc_6W",697,705,NA,NA,8
+"ED1c","sets whose NES changes sign, myc_6W",0,2,NA,NA,2
+"ED1c","largest |NES change|, myc_12W",0,1.88687151565818,NA,NA,1.88687151565818
+"ED1c","median |NES change|, myc_12W",0,0.0277801529918701,NA,NA,0.0277801529918701
+"ED1c","sets whose size changes, myc_12W",0,292,NA,NA,292
+"ED1c","sets with BH P < 0.05 (within category), myc_12W",653,660,NA,NA,7
+"ED1c","sets whose NES changes sign, myc_12W",0,3,NA,NA,3
+"ED1c","median NES, Apoptosis, myc_12W",-0.923347124691101,-0.907138828885977,NA,NA,0.0162082958051241
+"ED1c","median NES, Apoptosis, myc_6W",0.733589591375876,0.643334128271242,NA,NA,0.090255463104634
+"ED1c","median NES, Biosynthetic metabolism, myc_12W",2.02384123610994,2.04625936490096,NA,NA,0.0224181287910201
+"ED1c","median NES, Biosynthetic metabolism, myc_6W",1.83205235254275,1.8618544015212,NA,NA,0.029802048978455
+"ED1c","median NES, Curated mitochondrial, myc_12W",2.79305771043567,2.81976392675416,NA,NA,0.0267062163184852
+"ED1c","median NES, Curated mitochondrial, myc_6W",2.43242860850745,2.4268190582939,NA,NA,0.00560955021355003
+"ED1c","median NES, E2F / cell cycle, myc_12W",2.33860933380968,2.34310560967873,NA,NA,0.00449627586904544
+"ED1c","median NES, E2F / cell cycle, myc_6W",2.09271332883542,2.12486643226314,NA,NA,0.0321531034277149
+"ED1c","median NES, Mammary development, myc_12W",-0.808010235061955,0.0405861772926155,NA,NA,0.848596412354571
+"ED1c","median NES, Mammary development, myc_6W",-1.40439165976916,-1.40869060352066,NA,NA,0.00429894375150996
+"ED1c","median NES, Metabolism, other, myc_12W",1.21316958340826,1.23394299810384,NA,NA,0.0207734146955798
+"ED1c","median NES, Metabolism, other, myc_6W",1.3255760289434,1.34383163278104,NA,NA,0.01825560383764
+"ED1c","median NES, Mitochondrial biogenesis, myc_12W",2.44835203089337,2.49374667561847,NA,NA,0.0453946447251097
+"ED1c","median NES, Mitochondrial biogenesis, myc_6W",2.3488903683559,2.37647410819889,NA,NA,0.0275837398429806
+"ED1c","median NES, Mitochondrial metabolism & dynamics, myc_12W",2.1768737409528,2.15666858162986,NA,NA,0.02020515932294
+"ED1c","median NES, Mitochondrial metabolism & dynamics, myc_6W",2.06908238668715,2.08767003437093,NA,NA,0.0185876476837796
+"ED1c","median NES, MSigDB Hallmarks, myc_12W",-0.96119473927916,-0.956679622534935,NA,NA,0.004515116744225
+"ED1c","median NES, MSigDB Hallmarks, myc_6W",-1.18659503180548,-1.1811556497409,NA,NA,0.00543938206458483
+"ED1c","median NES, MYC signatures, myc_12W",2.78757833638157,2.80109782287238,NA,NA,0.0135194864908148
+"ED1c","median NES, MYC signatures, myc_6W",2.38942719655088,2.38823074396946,NA,NA,0.00119645258142009
+"ED1c","median NES, OXPHOS, myc_12W",2.50842567336047,2.55278686991331,NA,NA,0.0443611965528401
+"ED1c","median NES, OXPHOS, myc_6W",2.41540238480023,2.44345800865226,NA,NA,0.0280556238520298
+"ED1c","median NES, TCA cycle, myc_12W",2.48166705693651,2.51997572235435,NA,NA,0.0383086654178402
+"ED1c","median NES, TCA cycle, myc_6W",2.32111043071231,2.32535260108775,NA,NA,0.00424217037544006
+"ED1c","median NES, TF target sets, myc_12W",-0.95991037377431,-0.913549984977677,NA,NA,0.046360388796633
+"ED1c","median NES, TF target sets, myc_6W",-1.12414263016184,-1.11363412193959,NA,NA,0.01050850822225
+"ED2c","sets in the PCA",885,888,NA,NA,3
+"ED2c","PC1 share (%)",76.5383954610801,76.6527825323634,"77","77",0.114387071283289
+"ED2c","PC2 share (%)",8.02686580419716,7.91353852265498,"8","8",0.113327281542177
+"ED2c","|PC1 loading|, OXPHOS",0.98339232398002,0.983014348974404,NA,NA,0.000377975005615983
+"ED2c","|PC1 loading|, MYC (Felsher)",0.944272531442046,0.944317832789708,NA,NA,4.53013476620079e-05
+"ED2c","|PC1 loading|, MYC V1",0.919524537702947,0.919813269960432,NA,NA,0.000288732257485047
+"ED2c","|PC1 loading|, Cell cycle",0.895303161473171,0.896037089547979,NA,NA,0.000733928074807988
+"ED2c","|PC1 loading|, E2F targets",0.872449838988574,0.874506148755826,NA,NA,0.00205630976725202
+"ED2c","|PC1 loading|, Glutathione",0.670156981624403,0.669614066340841,NA,NA,0.000542915283561984
+"ED2c","sets new to the PCA",NA,NA,"","MITOCARTA_COENZYME_A_METABOLISM, CORE_MITO_AND_MITOCARTA_APOPTOSIS_PRO, MITOCARTA_IMMUNE_RESPONSE",NA
+"ED2c","group mean 6W_neg, PC1",-8.42757516004019,-8.43193502498392,NA,NA,0.00435986494372997
+"ED2c","group mean 6W_neg, PC2",-1.87589616667657,-1.84723249083808,NA,NA,0.0286636758384902
+"ED2c","group mean 6W_pos, PC1",15.1607627659376,15.1663677543912,NA,NA,0.0056049884535998
+"ED2c","group mean 6W_pos, PC2",1.97205452464244,1.93406132858972,NA,NA,0.03799319605272
+"ED2c","group mean 12W_neg, PC1",-11.1806740685243,-11.1805727119133,NA,NA,0.00010135661100108
+"ED2c","group mean 12W_neg, PC2",-0.447854999889085,-0.437770251605459,NA,NA,0.010084748283626
+"ED2c","group mean 12W_pos, PC1",4.44748646262692,4.44613998250602,NA,NA,0.00134648012090022
+"ED2c","group mean 12W_pos, PC2",0.351696641923218,0.350941413853812,NA,NA,0.000755228069405978
+"ED2d","slope (printed)",0.644317558396519,0.643423964416551,"0.64","0.64",0.000893593979968133
+"ED2d","R2 (printed)",0.789024564694882,0.82069327220576,"0.79","0.82",0.0316687075108778
+"ED2e","r, left (Myc 6W vs WT 6W->12W; printed)",-0.0217680011441645,-0.0396102706165458,"-0.02","-0.04",0.0178422694723813
+"ED2e","r, right (WT vs MYC+ 6W->12W; printed)",0.691096358920055,0.719096740899678,"0.69","0.72",0.0280003819796227
+"ED2d-e","largest change in a pathway's priority change",0,0.243903515069717,NA,NA,0.243903515069717
+"ED2F","stars",33,36,NA,NA,3
+"ED2G","stars",10,8,NA,NA,2
+"ED2g","smallest WT BH P (legend: none < 0.05)",0.119538291118024,0.107138417534546,NA,NA,0.012399873583478
+"ED3b (source data only)","Bax:Bcl2l1 d6_adj",0.850773704875849,0.853603568434554,NA,NA,0.00282986355870496
+"ED3b (source data only)","Bax:Bcl2l1 p6_adj",6.09912267619155e-05,7.678939726099e-05,NA,NA,1.57981704990745e-05
+"ED3b (source data only)","Bax:Bcl2l1 int_adj",-0.318760553416378,-0.330798548148738,NA,NA,0.01203799473236
+"ED3b (source data only)","Bax:Bcl2l1 int_p_adj",0.184564326657952,0.176616286368303,NA,NA,0.00794804028964899
+"ED3b (source data only)","Bbc3:Bcl2l1 d6_adj",0.605069866767275,0.602416756936363,NA,NA,0.00265310983091205
+"ED3b (source data only)","Bbc3:Bcl2l1 p6_adj",0.0017799823918585,0.00225019221430581,NA,NA,0.00047020982244731
+"ED3b (source data only)","Bbc3:Bcl2l1 int_adj",-0.613119617333594,-0.62157530561687,NA,NA,0.00845568828327603
+"ED3b (source data only)","Bbc3:Bcl2l1 int_p_adj",0.0169556750507463,0.0174146528089697,NA,NA,0.0004589777582234
+"ED3b (source data only)","Bcl2l11:Bcl2l1 d6_adj",0.0530065901706074,0.0652719728329407,NA,NA,0.0122653826623333
+"ED3b (source data only)","Bcl2l11:Bcl2l1 p6_adj",0.786203742825496,0.752071519633803,NA,NA,0.034132223191693
+"ED3b (source data only)","Bcl2l11:Bcl2l1 int_adj",-0.0683248044962024,-0.0980969572927045,NA,NA,0.0297721527965021
+"ED3b (source data only)","Bcl2l11:Bcl2l1 int_p_adj",0.804225940812292,0.734913312273201,NA,NA,0.069312628539091
+"ED3b (source data only)","Bak1:Bcl2l1 d6_adj",0.590352325346243,0.59203166891023,NA,NA,0.00167934356398691
+"ED3b (source data only)","Bak1:Bcl2l1 p6_adj",0.0190306282149799,0.0201022302457628,NA,NA,0.0010716020307829
+"ED3b (source data only)","Bak1:Bcl2l1 int_adj",-0.373330007028177,-0.38297834934555,NA,NA,0.00964834231737299
+"ED3b (source data only)","Bak1:Bcl2l1 int_p_adj",0.263273525485873,0.254665840778397,NA,NA,0.00860768470747603
+"ED3b (source data only)","Bid:Bcl2l1 d6_adj",0.847924949419682,0.873345166874092,NA,NA,0.02542021745441
+"ED3b (source data only)","Bid:Bcl2l1 p6_adj",0.0131783774173789,0.0125016226330546,NA,NA,0.0006767547843243
+"ED3b (source data only)","Bid:Bcl2l1 int_adj",-0.417082930748211,-0.458394190750281,NA,NA,0.04131126000207
+"ED3b (source data only)","Bid:Bcl2l1 int_p_adj",0.350364931062114,0.312667791182218,NA,NA,0.037697139879896
+"ED3b (source data only)","Bmf:Bcl2l1 d6_adj",0.188415668082757,0.166453669139713,NA,NA,0.021961998943044
+"ED3b (source data only)","Bmf:Bcl2l1 p6_adj",0.509449817344671,0.557269985614303,NA,NA,0.047820168269632
+"ED3b (source data only)","Bmf:Bcl2l1 int_adj",-0.350263332754641,-0.330635448324667,NA,NA,0.019627884429974
+"ED3b (source data only)","Bmf:Bcl2l1 int_p_adj",0.386799613090676,0.407925502462604,NA,NA,0.021125889371928
+"ED3b (source data only)","Pmaip1:Bcl2l1 d6_adj",0.00151460425618108,-0.00531421938930081,NA,NA,0.00682882364548189
+"ED3b (source data only)","Pmaip1:Bcl2l1 p6_adj",0.994016068174576,0.980773753389365,NA,NA,0.013242314785211
+"ED3b (source data only)","Pmaip1:Bcl2l1 int_adj",0.523226503693035,0.500964493936138,NA,NA,0.0222620097568971
+"ED3b (source data only)","Pmaip1:Bcl2l1 int_p_adj",0.0789782718935415,0.117702753044026,NA,NA,0.0387244811504845
+"ED3b (source data only)","Bax:Mcl1 d6_adj",0.403616683930205,0.402146291209992,NA,NA,0.00147039272021299
+"ED3b (source data only)","Bax:Mcl1 p6_adj",0.0217609734619824,0.0235718532611377,NA,NA,0.0018108797991553
+"ED3b (source data only)","Bax:Mcl1 int_adj",0.0313270696426734,0.0269651229827654,NA,NA,0.004361946659908
+"ED3b (source data only)","Bax:Mcl1 int_p_adj",0.891613485193467,0.90713586450168,NA,NA,0.0155223793082131
+"ED3b (source data only)","Bbc3:Mcl1 d6_adj",0.157912845821632,0.150959479711802,NA,NA,0.00695336610983
+"ED3b (source data only)","Bbc3:Mcl1 p6_adj",0.316105810894141,0.341396595634923,NA,NA,0.0252907847407819
+"ED3b (source data only)","Bbc3:Mcl1 int_adj",-0.263031994274543,-0.263811634485367,NA,NA,0.000779640210823995
+"ED3b (source data only)","Bbc3:Mcl1 int_p_adj",0.239108304942935,0.238869545537619,NA,NA,0.000238759405316008
+"3i left","BclxL value",-0.0207,-0.0206,NA,NA,9.99999999999994e-05
+"3i left","BclxL ci_low",-0.0502,-0.0499,NA,NA,0.000300000000000002
+"3i left","BclxL ci_high",0.0609,0.0606,NA,NA,0.000300000000000002
+"3i left","KOPgc1a value",0.0711,0.0711,NA,NA,0
+"3i left","KOPgc1a ci_low",-0.0644,-0.0645,NA,NA,0.000100000000000003
+"3i left","KOPgc1a ci_high",0.1054,0.1049,NA,NA,5e-04
+"3i left","NTPgc1a value",0.053,0.0531,NA,NA,0.000100000000000003
+"3i left","NTPgc1a ci_low",0.0304,0.0305,NA,NA,9.99999999999994e-05
+"3i left","NTPgc1a ci_high",0.1155,0.1155,NA,NA,0
+"3i left","Pgc1a_BclxL value",0.5699,0.5703,NA,NA,0.000400000000000067
+"3i left","Pgc1a_BclxL ci_low",0.4746,0.4747,NA,NA,9.9999999999989e-05
+"3i left","Pgc1a_BclxL ci_high",0.6218,0.6219,NA,NA,9.9999999999989e-05
